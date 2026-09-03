@@ -6,6 +6,7 @@ import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
 import { useLanguage } from "@/lib/LanguageContext";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -211,6 +212,17 @@ export default function Contact() {
                     <span>{errorMsg}</span>
                   </div>
                 )}
+
+                <p className="text-xs text-slate-500 leading-relaxed">
+                  {t.contact.form.privacy_notice_before}
+                  <Link
+                    href="/privacy-policy"
+                    className="font-semibold text-accent-primary hover:underline"
+                  >
+                    {t.contact.form.privacy_notice_link}
+                  </Link>
+                  {t.contact.form.privacy_notice_after}
+                </p>
 
                 <button
                   type="submit"

@@ -34,6 +34,7 @@ export default function Footer() {
               <li><Link href="/#contact" className="text-slate-600 hover:text-accent-primary text-sm transition-colors">{t.nav.contact}</Link></li>
               <li><Link href="/privacy-policy" className="text-slate-600 hover:text-accent-primary text-sm transition-colors">{t.nav.privacy_policy}</Link></li>
               <li><Link href="/terms-of-service" className="text-slate-600 hover:text-accent-primary text-sm transition-colors">{t.nav.terms_of_service}</Link></li>
+              <li><Link href="/imprint" className="text-slate-600 hover:text-accent-primary text-sm transition-colors">{t.nav.imprint}</Link></li>
             </ul>
           </div>
         </div>

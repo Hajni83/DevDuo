@@ -1,10 +1,28 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend("re_Mb21WNeR_Ay6T2xYUgRjTKHNTDTqUvT4P");
+// A látogató által beírt szöveg HTML-ként kerülne a levélbe, ezért a HTML-ben
+// jelentéssel bíró karaktereket ártalmatlanítjuk, mielőtt beillesztjük.
+function escapeHtml(value: string) {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
 
 export async function POST(req: NextRequest) {
   try {
+    const apiKey = process.env.RESEND_API_KEY;
+
+    if (!apiKey) {
+      console.error("RESEND_API_KEY is not set");
+      return NextResponse.json({ error: "Szerverhiba." }, { status: 500 });
+    }
+
+    const resend = new Resend(apiKey);
+
     const { name, email, subject, message } = await req.json();
 
     if (!name || !email || !subject || !message) {
@@ -14,6 +32,11 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const safeName = escapeHtml(name);
+    const safeEmail = escapeHtml(email);
+    const safeSubject = escapeHtml(subject);
+    const safeMessage = escapeHtml(message).replace(/\n/g, "<br>");
+
     const html = `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
         <h2 style="color: #3b82f6; border-bottom: 2px solid #3b82f6; padding-bottom: 8px;">
@@ -22,20 +45,20 @@ export async function POST(req: NextRequest) {
         <table style="width: 100%; border-collapse: collapse;">
           <tr>
             <td style="padding: 8px 0; font-weight: bold; color: #475569; width: 120px;">Feladó neve:</td>
-            <td style="padding: 8px 0; color: #1e293b;">${name}</td>
+            <td style="padding: 8px 0; color: #1e293b;">${safeName}</td>
           </tr>
           <tr>
             <td style="padding: 8px 0; font-weight: bold; color: #475569;">Email cím:</td>
-            <td style="padding: 8px 0; color: #1e293b;"><a href="mailto:${email}" style="color: #3b82f6;">${email}</a></td>
+            <td style="padding: 8px 0; color: #1e293b;"><a href="mailto:${encodeURIComponent(email)}" style="color: #3b82f6;">${safeEmail}</a></td>
           </tr>
           <tr>
             <td style="padding: 8px 0; font-weight: bold; color: #475569;">Tárgy:</td>
-            <td style="padding: 8px 0; color: #1e293b;">${subject}</td>
+            <td style="padding: 8px 0; color: #1e293b;">${safeSubject}</td>
           </tr>
         </table>
         <div style="margin-top: 16px; padding: 16px; background: #f8fafc; border-radius: 8px; border-left: 4px solid #3b82f6;">
           <p style="margin: 0; font-weight: bold; color: #475569; margin-bottom: 8px;">Üzenet:</p>
-          <p style="margin: 0; color: #1e293b; line-height: 1.6;">${message.replace(/\n/g, "<br>")}</p>
+          <p style="margin: 0; color: #1e293b; line-height: 1.6;">${safeMessage}</p>
         </div>
         <p style="margin-top: 24px; font-size: 12px; color: #94a3b8;">
           Ez az email a DevDuo Studio weboldalának kapcsolatfelvételi űrlapján keresztül érkezett.
@@ -52,11 +75,15 @@ export async function POST(req: NextRequest) {
     });
 
     if (error) {
+      // A részletes hiba a szerver logjába megy, a látogató csak általános üzenetet kap.
       console.error("Resend error details:", JSON.stringify(error));
-      return NextResponse.json({ error: `Email küldési hiba: ${JSON.stringify(error)}` }, { status: 500 });
+      return NextResponse.json(
+        { error: "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra, vagy írj közvetlenül: hajnalka@devduo.eu" },
+        { status: 500 }
+      );
     }
 
-    console.log("Email sent successfully:", data);
+    console.log("Email sent successfully:", data?.id);
 
     return NextResponse.json({ success: true });
   } catch (err) {
