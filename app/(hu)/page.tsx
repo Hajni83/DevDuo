@@ -6,3 +6,5 @@ const LOCALE = "hu" as const;
 export default function Page() {
   return <HomePage locale={LOCALE} dictionary={getDictionary(LOCALE).site.home} />;
 }
+
+
