@@ -23,7 +23,10 @@ export type CaseStudyContent =
 export type LegalSection = {
   title: string;
   content?: string[];
+  /** A felsorolás a bekezdések után jelenik meg. */
   list?: string[];
+  /** Záró bekezdés a felsorolás alatt, például kivételek megfogalmazására. */
+  note?: string;
 };
 
 export type LegalDocument = {

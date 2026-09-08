@@ -23,7 +23,7 @@ export const enLegal: LegalDictionary = {
       {
         title: "3. Activity and Tax Status",
         content: [
-          "Activity: web development, web design and related digital services.",
+          "Activity: web development, system integration, technical operations and related digital services, including white label development capacity for agencies.",
           "The Service Provider has opted for the personal exemption from value added tax under Chapter XIII of Hungarian Act CXXVII of 2007 on Value Added Tax, and therefore does not charge VAT on its services. Invoices bear the notation Alanyi adómentes (AAM, VAT-exempt).",
           "The Service Provider has not subjected itself to any code of conduct."
         ]
@@ -58,8 +58,9 @@ export const enLegal: LegalDictionary = {
       {
         title: "2. Scope and Definitions",
         content: [
-          "These General Terms and Conditions (the Terms) govern, on the one hand, the visiting and use of the Website and, on the other hand, the web development, web design and related digital services provided by the Service Provider.",
+          "These General Terms and Conditions (the Terms) govern, on the one hand, the visiting and use of the Website and, on the other hand, the web development and related digital services provided by the Service Provider.",
           "Client: the natural or legal person entering into a contract with the Service Provider for the provision of services. Consumer: a natural person acting outside the scope of their trade, independent occupation or business activity. Business: a person acting within the scope of their trade, independent occupation or business activity.",
+          "Agency engagement (white label cooperation): an engagement in which the Client is itself a service provider, typically a marketing or web agency, and the Service Provider's work forms part of a service delivered to the Client's own customer. End Client: the Client's customer for whom the work is ultimately intended. For agency engagements, Sections 4, 10, 15 and 19 contain differing or additional provisions.",
           "Section 17 of these Terms applies exclusively to Clients qualifying as Consumers. Sole traders, companies and other organisations do not qualify as Consumers, and the benefits set out in that section do not apply to them.",
           "The parties may depart from these Terms in a written individual contract. In the event of a discrepancy, the individual contract prevails; these Terms supplement the parties' agreement on matters not covered by it."
         ]
@@ -76,15 +77,19 @@ export const enLegal: LegalDictionary = {
       },
       {
         title: "4. Scope of Services",
-        content: ["The Service Provider offers in particular the following services. The subject matter and scope of each contract are determined in every case by the individual quotation."],
+        content: [
+          "The Service Provider offers in particular the following services. The subject matter and scope of each contract are determined in every case by the individual quotation."
+        ],
         list: [
-          "design and development of corporate websites and landing pages",
-          "development of custom web applications and online stores",
-          "further development, redesign and modernisation of existing websites",
-          "web design and user interface design",
-          "maintenance, technical support and operational consultancy",
+          "development of web applications and client portals, with authentication, permissions and admin interfaces",
+          "system integration and custom API work, including connections to payment, invoicing, shipping, CRM and ERP systems",
+          "further development of existing codebases, bug fixing and performance work",
+          "development of corporate and multilingual websites",
+          "technical operations, maintenance and availability",
+          "providing development capacity under an agency (white label) cooperation",
           "consultancy on digital solutions"
-        ]
+        ],
+        note: "The Service Provider does not take on development inside WordPress or WooCommerce. It does take on a separate application or API layer built alongside an existing WordPress site. Graphic design is not among the Service Provider's services; in agency engagements, providing the design is the Client's responsibility."
       },
       {
         title: "5. Formation of the Contract",
@@ -138,7 +143,11 @@ export const enLegal: LegalDictionary = {
       },
       {
         title: "10. Use as a Reference",
-        content: ["The Service Provider is entitled to present the completed work as a reference on its Website, in its portfolio and on its professional social media channels, using the Client's name, logo and images of the work. The Client may prohibit or withdraw this right at any time in writing and without giving reasons, in which case the Service Provider removes the reference within a reasonable time."]
+        content: [
+          "For direct engagements, the Service Provider is entitled to present the completed work as a reference on its Website, in its portfolio and on its professional social media channels, using the Client's name, logo and images of the work. The Client may prohibit or withdraw this right at any time in writing and without giving reasons, in which case the Service Provider removes the reference within a reasonable time.",
+          "For agency engagements the opposite rule applies. Without the Client's prior written consent, the Service Provider does not present such work as a reference on its Website, in its portfolio or on its professional social media channels, and does not name the Client or the End Client. The absence of consent is the default position; the Client does not have to request it.",
+          "In work delivered under an agency engagement, the Service Provider places no marking indicating its own involvement, in particular no built by line or equivalent reference in the footer, in the source code or in the metadata."
+        ]
       },
       {
         title: "11. Third-Party Services",
@@ -180,7 +189,10 @@ export const enLegal: LegalDictionary = {
         content: [
           "The parties must keep confidential any business secret or confidential information that comes to their knowledge in the course of performing the contract, must not disclose it to third parties, and must not use it for their own purposes other than for the performance of the contract.",
           "The obligation of confidentiality survives termination of the contract, without time limit, for as long as the information concerned qualifies as a business secret.",
-          "Presentation as a reference under Section 10 does not constitute a breach of confidentiality, nor does disclosure of information required by law or by a decision of an authority."
+          "For agency engagements, the Service Provider signs a separate non-disclosure agreement with the Client before work starts. If the Client does not provide its own template, the Service Provider supplies one. The Client does not have to ask for this separately.",
+          "For agency engagements, the Service Provider has no direct contact with the End Client. All communication goes through the Client, unless the Client directs otherwise in writing.",
+          "During the cooperation and after it, the Service Provider will not approach the End Client on its own initiative with an offer of its own services in respect of the subject matter of the cooperation. This does not prevent the Service Provider from responding to an enquiry the End Client makes on its own initiative; in such a case the Service Provider informs the Client without delay.",
+          "Presentation as a reference where permitted under Section 10 does not constitute a breach of confidentiality, nor does disclosure of information required by law or by a decision of an authority."
         ]
       },
       {

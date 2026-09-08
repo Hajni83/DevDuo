@@ -37,31 +37,27 @@ export default function Services() {
           </motion.h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {services.map((service, i) => {
-            // Páratlan elemszámnál az utolsó kártya kitölti a sort, hogy ne maradjon lyuk.
-            const fillsRow = i === services.length - 1 && services.length % 2 === 1;
-
-            return (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                whileHover={{ y: -5 }}
-                className={`p-8 rounded-3xl bg-white border border-black/5 shadow-sm transition-all duration-300 group hover:shadow-xl ${i % 2 === 0 ? 'hover:border-accent-primary/30' : 'hover:border-accent-secondary/30'} ${fillsRow ? 'md:col-span-2' : ''}`}
-              >
-                <div className={`w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center mb-6 transition-colors ${i % 2 === 0 ? 'group-hover:bg-accent-primary/10' : 'group-hover:bg-accent-secondary/10'}`}>
-                  <service.icon className={`w-7 h-7 ${i % 2 === 0 ? 'text-accent-primary-text' : 'text-accent-secondary-text'}`} aria-hidden="true" />
-                </div>
-                <h3 className="text-xl font-bold mb-4 text-slate-900 text-balance">{service.title}</h3>
-                <p className="text-slate-600 leading-relaxed text-sm max-w-prose">
-                  {service.desc}
-                </p>
-              </motion.div>
-            );
-          })}
+        {/* items-stretch: minden kártya azonos magasságú, a szövegek eltérő hossza ellenére. */}
+        <div className="grid md:grid-cols-2 gap-8 items-stretch">
+          {services.map((service, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              whileHover={{ y: -5 }}
+              className={`h-full p-8 rounded-3xl bg-white border border-black/5 shadow-sm transition-all duration-300 group hover:shadow-xl ${i % 2 === 0 ? 'hover:border-accent-primary/30' : 'hover:border-accent-secondary/30'}`}
+            >
+              <div className={`w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center mb-6 transition-colors ${i % 2 === 0 ? 'group-hover:bg-accent-primary/10' : 'group-hover:bg-accent-secondary/10'}`}>
+                <service.icon className={`w-7 h-7 ${i % 2 === 0 ? 'text-accent-primary-text' : 'text-accent-secondary-text'}`} aria-hidden="true" />
+              </div>
+              <h3 className="text-xl font-bold mb-4 text-slate-900 text-balance">{service.title}</h3>
+              <p className="text-slate-600 leading-relaxed text-sm max-w-prose">
+                {service.desc}
+              </p>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

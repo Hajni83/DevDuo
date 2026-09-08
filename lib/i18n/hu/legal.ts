@@ -23,7 +23,7 @@ export const huLegal: LegalDictionary = {
       {
         title: "3. Tevékenység és adójogi státusz",
         content: [
-          "Tevékenység: webfejlesztés, webdesign és kapcsolódó digitális szolgáltatások.",
+          "Tevékenység: webfejlesztés, rendszerintegráció, technikai üzemeltetés és kapcsolódó digitális szolgáltatások, ideértve az ügynökségeknek nyújtott white label fejlesztői kapacitást.",
           "A Szolgáltató az általános forgalmi adóról szóló 2007. évi CXXVII. törvény XIII. fejezete szerinti alanyi adómentességet választotta, ezért a szolgáltatásai után általános forgalmi adót nem számít fel. A számla az Alanyi adómentes (AAM) megjelölést tartalmazza.",
           "A Szolgáltató magatartási kódexnek nem vetette alá magát."
         ]
@@ -58,8 +58,9 @@ export const huLegal: LegalDictionary = {
       {
         title: "2. Az ÁSZF hatálya és fogalmak",
         content: [
-          "A jelen Általános Szerződési Feltételek (a továbbiakban: ÁSZF) egyrészt a Weboldal látogatására és használatára, másrészt a Szolgáltató által nyújtott webfejlesztési, webdesign és kapcsolódó digitális szolgáltatásokra vonatkozó feltételeket tartalmazzák.",
+          "A jelen Általános Szerződési Feltételek (a továbbiakban: ÁSZF) egyrészt a Weboldal látogatására és használatára, másrészt a Szolgáltató által nyújtott webfejlesztési és kapcsolódó digitális szolgáltatásokra vonatkozó feltételeket tartalmazzák.",
           "Megrendelő: az a természetes vagy jogi személy, aki a Szolgáltatóval szolgáltatás nyújtására irányuló szerződést köt. Fogyasztó: a szakmája, önálló foglalkozása vagy üzleti tevékenysége körén kívül eljáró természetes személy. Vállalkozás: a szakmája, önálló foglalkozása vagy üzleti tevékenysége körében eljáró személy.",
+          "Ügynökségi megbízás (white label együttműködés): olyan megbízás, amelyben a Megrendelő maga is szolgáltatásnyújtó, jellemzően marketing- vagy webügynökség, és a Szolgáltató teljesítése a Megrendelő saját ügyfele részére nyújtott szolgáltatás részeként hasznosul. Végügyfél: a Megrendelő azon ügyfele, akinek a részére a teljesítés végső soron irányul. Ügynökségi megbízás esetén a 4., a 10., a 15. és a 19. pont eltérő vagy kiegészítő rendelkezéseket tartalmaz.",
           "A jelen ÁSZF 17. pontja kizárólag a Fogyasztónak minősülő Megrendelőkre alkalmazandó. Az egyéni vállalkozók, gazdasági társaságok és egyéb szervezetek nem minősülnek Fogyasztónak, így az ott foglalt kedvezmények őket nem illetik meg.",
           "Az ÁSZF-től a felek egyedi szerződésben írásban eltérhetnek. Eltérés esetén az egyedi szerződés rendelkezései az irányadók; az ÁSZF a szerződés által nem szabályozott kérdésekben egészíti ki a felek megállapodását."
         ]
@@ -76,15 +77,19 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "4. A szolgáltatások köre",
-        content: ["A Szolgáltató különösen az alábbi szolgáltatásokat nyújtja. A konkrét szerződés tárgyát és terjedelmét minden esetben az egyedi ajánlat határozza meg."],
+        content: [
+          "A Szolgáltató különösen az alábbi szolgáltatásokat nyújtja. A konkrét szerződés tárgyát és terjedelmét minden esetben az egyedi ajánlat határozza meg."
+        ],
         list: [
-          "céges bemutatkozó weboldalak és landing oldalak tervezése és fejlesztése",
-          "egyedi webalkalmazások és webshopok fejlesztése",
-          "meglévő weboldalak továbbfejlesztése, átalakítása, felújítása",
-          "webdesign és felhasználói felület tervezése",
-          "karbantartás, technikai támogatás és üzemeltetési tanácsadás",
+          "webalkalmazások és ügyfélportálok fejlesztése, azonosítással, jogosultságkezeléssel és adminisztrációs felülettel",
+          "rendszerintegráció és egyedi API-bekötés, ideértve a fizetési, számlázási, szállítási, CRM és ERP rendszerekhez való kapcsolódást",
+          "meglévő kódbázis továbbfejlesztése, hibajavítás és teljesítményoptimalizálás",
+          "céges és többnyelvű weboldalak fejlesztése",
+          "technikai üzemeltetés, karbantartás és rendelkezésre állás",
+          "fejlesztői kapacitás biztosítása ügynökségi (white label) együttműködés keretében",
           "digitális megoldásokkal kapcsolatos konzultáció"
-        ]
+        ],
+        note: "A Szolgáltató nem vállal WordPress vagy WooCommerce rendszeren belüli fejlesztést. Meglévő WordPress oldal mellé épített különálló alkalmazás vagy API-réteg fejlesztését viszont vállalja. A grafikai tervezés nem tartozik a Szolgáltató szolgáltatásai közé; ügynökségi megbízás esetén a design biztosítása a Megrendelő feladata."
       },
       {
         title: "5. A szerződés létrejötte",
@@ -138,7 +143,11 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "10. Referenciaként való feltüntetés",
-        content: ["A Szolgáltató jogosult az elkészült munkát referenciaként feltüntetni a Weboldalán, portfóliójában és szakmai közösségi felületein, a Megrendelő nevének, logójának és a munka képi megjelenítésének felhasználásával. A Megrendelő ezt a jogot bármikor, indokolás nélkül, írásban megtilthatja vagy visszavonhatja; ilyen esetben a Szolgáltató a hivatkozást ésszerű időn belül eltávolítja."]
+        content: [
+          "Közvetlen megbízás esetén a Szolgáltató jogosult az elkészült munkát referenciaként feltüntetni a Weboldalán, portfóliójában és szakmai közösségi felületein, a Megrendelő nevének, logójának és a munka képi megjelenítésének felhasználásával. A Megrendelő ezt a jogot bármikor, indokolás nélkül, írásban megtilthatja vagy visszavonhatja; ilyen esetben a Szolgáltató a hivatkozást ésszerű időn belül eltávolítja.",
+          "Ügynökségi megbízás esetén ezzel ellentétes szabály érvényes. A Szolgáltató az ilyen munkát a Megrendelő előzetes írásbeli hozzájárulása nélkül nem tünteti fel referenciaként, sem a Weboldalán, sem a portfóliójában, sem szakmai közösségi felületein, és a Megrendelőt vagy a Végügyfelet nem nevezi meg. A hozzájárulás hiánya az alapértelmezett állapot, azt a Megrendelőnek nem kell külön kérnie.",
+          "A Szolgáltató az ügynökségi megbízás keretében átadott műben nem helyez el a saját közreműködésére utaló megjelölést, így különösen built by vagy ezzel egyenértékű hivatkozást a lábléceben, a forráskódban vagy a metaadatokban."
+        ]
       },
       {
         title: "11. Harmadik felek szolgáltatásai",
@@ -180,7 +189,10 @@ export const huLegal: LegalDictionary = {
         content: [
           "A felek kötelesek a szerződés teljesítése során tudomásukra jutott üzleti titkot és bizalmas információt megőrizni, azokat harmadik személy részére nem adhatják át, és saját céljaikra a szerződés teljesítésén kívül nem használhatják fel.",
           "A titoktartási kötelezettség a szerződés megszűnését követően is fennmarad, időbeli korlátozás nélkül, amíg az adott információ üzleti titoknak minősül.",
-          "Nem minősül a titoktartási kötelezettség megsértésének a 10. pont szerinti referenciaként való feltüntetés, valamint az olyan információ nyilvánosságra kerülése, amelyet jogszabály vagy hatósági határozat tesz kötelezővé."
+          "Ügynökségi megbízás esetén a Szolgáltató a munka megkezdése előtt külön titoktartási megállapodást (NDA) köt a Megrendelővel. Ha a Megrendelő nem bocsát rendelkezésre saját mintát, a Szolgáltató biztosít ilyet. A megállapodás megkötését a Megrendelőnek nem kell külön kérnie.",
+          "Ügynökségi megbízás esetén a Szolgáltató a Végügyféllel nem tart közvetlen kapcsolatot. Minden kommunikáció a Megrendelőn keresztül történik, kivéve, ha a Megrendelő írásban másként rendelkezik.",
+          "A Szolgáltató az együttműködés ideje alatt és azt követően sem keresi meg önállóan, saját szolgáltatásaira vonatkozó ajánlattal a Végügyfelet az együttműködés tárgyát képező szolgáltatások vonatkozásában. Ez nem korlátozza a Szolgáltatót abban, hogy a Végügyfél saját kezdeményezésére hozzá intézett megkeresésre válaszoljon; ilyen esetben a Szolgáltató erről a Megrendelőt haladéktalanul tájékoztatja.",
+          "Nem minősül a titoktartási kötelezettség megsértésének a 10. pont szerint megengedett referenciaként való feltüntetés, valamint az olyan információ nyilvánosságra kerülése, amelyet jogszabály vagy hatósági határozat tesz kötelezővé."
         ]
       },
       {
@@ -216,7 +228,13 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "19. Adatkezelés",
-        content: ["A Szolgáltató a szerződés teljesítése során tudomására jutott személyes adatokat a hatályos adatvédelmi jogszabályoknak megfelelően kezeli. Az adatkezelés részleteit – az adatkezelő személyét, a kezelt adatok körét, a célokat, a jogalapokat, a megőrzési időt, az igénybe vett adatfeldolgozókat és az érintetti jogokat – a Weboldalon elérhető Adatvédelmi tájékoztató tartalmazza, amely a jelen ÁSZF elválaszthatatlan mellékletét képezi."]
+        content: [
+          "A Szolgáltató a szerződés teljesítése során tudomására jutott személyes adatokat a hatályos adatvédelmi jogszabályoknak megfelelően kezeli. Az adatkezelés részleteit – az adatkezelő személyét, a kezelt adatok körét, a célokat, a jogalapokat, a megőrzési időt, az igénybe vett adatfeldolgozókat és az érintetti jogokat – a Weboldalon elérhető Adatvédelmi tájékoztató tartalmazza, amely a jelen ÁSZF elválaszthatatlan mellékletét képezi.",
+          "Ha a Szolgáltató a teljesítés során olyan személyes adatokhoz fér hozzá, amelyek tekintetében az adatkezelő a Megrendelő vagy a Végügyfél, a Szolgáltató a GDPR 4. cikk 8. pontja szerinti adatfeldolgozónak minősül. Ez a helyzet jellemzően ügynökségi megbízásnál, valamint meglévő rendszeren végzett munka esetén áll elő.",
+          "Ilyen esetben a felek a munka megkezdése előtt a GDPR 28. cikke szerinti adatfeldolgozói szerződést kötnek. Ennek hiányában a Szolgáltató nem kezd meg olyan munkát, amely éles személyes adatokhoz való hozzáféréssel jár.",
+          "Adatfeldolgozóként a Szolgáltató a személyes adatokat kizárólag az adatkezelő írásbeli utasítása szerint kezeli, azokat saját céljára nem használja fel, további adatfeldolgozót csak az adatkezelő előzetes írásbeli engedélyével vesz igénybe, a hozzáférésre jogosult személyeket titoktartásra kötelezi, és a szerződés megszűnésekor az adatkezelő döntése szerint törli vagy visszaadja az adatokat.",
+          "A Szolgáltató fejlesztési és tesztelési célra elsősorban anonimizált vagy álnevesített adatok rendelkezésre bocsátását kéri. Éles adatokon végzett munkára csak akkor kerül sor, ha az a feladat jellege miatt elkerülhetetlen."
+        ]
       },
       {
         title: "20. Vis maior és az ÁSZF módosítása",
@@ -257,7 +275,8 @@ export const huLegal: LegalDictionary = {
         title: "2. A tájékoztató célja és hatálya",
         content: [
           "A jelen tájékoztató az Európai Parlament és a Tanács (EU) 2016/679 rendelete (GDPR), valamint az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény (Infotv.) alapján készült.",
-          "Hatálya a Weboldal látogatására, a Weboldalon elérhető kapcsolatfelvételi űrlap használatára, az adatkezelővel folytatott e-mailes kapcsolattartásra, továbbá a megrendelőkkel fennálló szerződéses kapcsolatra terjed ki. Nem terjed ki azon külső weboldalak adatkezelésére, amelyekre a Weboldal hivatkozik (például LinkedIn)."
+          "Hatálya a Weboldal látogatására, a Weboldalon elérhető kapcsolatfelvételi űrlap használatára, az adatkezelővel folytatott e-mailes kapcsolattartásra, továbbá a megrendelőkkel fennálló szerződéses kapcsolatra terjed ki. Nem terjed ki azon külső weboldalak adatkezelésére, amelyekre a Weboldal hivatkozik (például LinkedIn).",
+          "A jelen tájékoztató azokat az adatkezeléseket írja le, amelyek tekintetében az 1. pontban megnevezett személy adatkezelőnek minősül. Ügynökségi (white label) megbízás és meglévő rendszeren végzett munka esetén az adatkezelő rendszerint a megrendelő vagy annak ügyfele, az 1. pontban megnevezett személy pedig adatfeldolgozóként jár el. Erre a helyzetre a 4.5. pont vonatkozik, és a részleteket nem ez a tájékoztató, hanem a felek között kötött adatfeldolgozói szerződés rendezi."
         ]
       },
       {
@@ -301,6 +320,16 @@ export const huLegal: LegalDictionary = {
           "Az adatkezelés célja: a Weboldal biztonságos és zavartalan működésének biztosítása, üzemzavarok és visszaélések (például automatizált támadások) felderítése és elhárítása.",
           "Az adatkezelés jogalapja: GDPR 6. cikk (1) bekezdés f) pontja szerinti jogos érdek, amely a Weboldal üzembiztonságához és az informatikai rendszer védelméhez fűződik. E jogos érdek fennállását az adatkezelő megvizsgálta, és megállapította, hogy az adatkezelés az érintettek jogaihoz képest arányos, mivel az adatok köre minimális, azokat profilalkotásra vagy az érintettek azonosítására nem használjuk fel.",
           "Megőrzési idő: a naplóállományokat a tárhelyszolgáltató a saját rendszerében, jellemzően legfeljebb 30 napig tárolja, ezt követően automatikusan törli. Az adatkezelő ezekhez az adatokhoz kizárólag hibaelhárítás céljából, eseti jelleggel fér hozzá."
+        ]
+      },
+      {
+        title: "4.5. Adatfeldolgozás ügynökségi megbízás és meglévő rendszeren végzett munka esetén",
+        content: [
+          "Ez a pont az előzőektől eltérő helyzetet ír le. Ügynökségi (white label) megbízásnál, valamint amikor egy már működő rendszeren végzünk fejlesztést vagy hibajavítást, előfordul, hogy hozzáférünk a megrendelő vagy a megrendelő ügyfele által kezelt személyes adatokhoz. Ezekben az esetekben nem mi döntünk az adatkezelés céljáról és eszközeiről, ezért nem adatkezelőnek, hanem a GDPR 4. cikk 8. pontja szerinti adatfeldolgozónak minősülünk.",
+          "Ilyenkor az adatkezelő a megrendelő vagy annak ügyfele. Az érintettek felé az adatkezelési tájékoztatást ő adja, és az érintetti kérelmeket is ő teljesíti. Ha ilyen kérelem hozzánk érkezik, azt továbbítjuk az adatkezelőnek, és önállóan nem intézkedünk.",
+          "A munka megkezdése előtt a GDPR 28. cikke szerinti adatfeldolgozói szerződést kötünk. Ennek hiányában nem kezdünk olyan munkába, amely éles személyes adatokhoz való hozzáféréssel jár.",
+          "Adatfeldolgozóként az adatokat kizárólag az adatkezelő írásbeli utasítása szerint kezeljük, saját célra nem használjuk fel, további adatfeldolgozót csak az adatkezelő előzetes írásbeli engedélyével veszünk igénybe, a hozzáférésre jogosultakat titoktartásra kötelezzük, a megbízás végén pedig az adatkezelő döntése szerint töröljük vagy visszaadjuk az adatokat.",
+          "Fejlesztéshez és teszteléshez elsősorban anonimizált vagy álnevesített adatok rendelkezésre bocsátását kérjük. Éles adatokon csak akkor dolgozunk, ha az a feladat jellege miatt elkerülhetetlen."
         ]
       },
       {

@@ -52,6 +52,11 @@ export default function LegalPageLayout({ title, lastUpdated, sections }: LegalP
                     ))}
                   </ul>
                 )}
+                {section.note && (
+                  <p className="text-slate-600 leading-relaxed text-lg mt-4">
+                    {section.note}
+                  </p>
+                )}
               </div>
             ))}
           </div>

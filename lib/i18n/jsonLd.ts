@@ -55,6 +55,76 @@ export function organizationJsonLd(locale: Locale) {
   };
 }
 
+/**
+ * Morzsamenü. Csak létező, megnyitható URL-eket veszünk fel, mert a Google
+ * hibásnak jelöli a nem elérhető hivatkozásokat.
+ */
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: absolute(item.path),
+    })),
+  };
+}
+
+/**
+ * Service séma az ügynökségi oldalhoz. Szándékosan nem tartalmaz `offers`
+ * mezőt: az árazás külön dokumentum, ami a megkeresés után megy ki, ezért az
+ * oldalon és a strukturált adatban sem szerepel ár.
+ */
+export function serviceJsonLd(locale: Locale) {
+  const { site } = getDictionary(locale);
+  const meta = site.meta;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: meta.agencies_title,
+    serviceType: meta.service_type,
+    description: meta.agencies_description,
+    url: absolute(pathFor("agencies", locale)),
+    provider: {
+      "@type": "Organization",
+      name: "DEV DUO",
+      legalName: "Tar József e.v.",
+      url: absolute(pathFor("home", locale)),
+    },
+    areaServed: [
+      { "@type": "Country", name: "Magyarország" },
+      { "@type": "AdministrativeArea", name: "Európai Unió" },
+    ],
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: meta.service_audience,
+    },
+  };
+}
+
+/**
+ * FAQPage séma az ügynökségi oldal GYIK-jéhez. Feltétele, hogy a kérdések és a
+ * válaszok az oldalon is láthatók legyenek, ezért ugyanabból a szótárból jönnek,
+ * mint a megjelenített accordion.
+ */
+export function faqPageJsonLd(items: readonly { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.a,
+      },
+    })),
+  };
+}
+
 /** A `<` escape-elése megakadályozza, hogy a JSON kitörjön a script elemből. */
 export function serializeJsonLd(value: unknown) {
   return JSON.stringify(value).replace(/</g, "\\u003c");

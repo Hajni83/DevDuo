@@ -1,10 +1,12 @@
 // A magyar szótár a típusforrás: az angolnak ezt a szerkezetet kell kielégítenie.
 export const huSite = {
   meta: {
-    default_title: "DEV DUO | Fejlesztői kapacitás ügynökségeknek és egyedi rendszerekhez",
+    // A címek 60, a leírások 155 karakter alatt maradnak, mert a Google
+    // nagyjából ott vágja el őket a találati listában.
+    default_title: "DEV DUO | White label fejlesztés és egyedi webalkalmazások",
     title_template: "%s | DEV DUO",
     description:
-      "Fejlesztői alvállalkozó marketing- és webügynökségeknek, white label alapon. Vállalkozásoknak egyedi webalkalmazás, ügyfélportál és rendszerintegráció. Next.js, React, TypeScript, Node.js.",
+      "White label fejlesztői alvállalkozó marketing- és webügynökségeknek. Vállalkozásoknak egyedi webalkalmazás és rendszerintegráció Next.js alapon.",
     short_description:
       "Fejlesztői kapacitás ügynökségeknek white label alapon, és egyedi webalkalmazások vállalkozásoknak.",
     keywords: [
@@ -20,9 +22,13 @@ export const huSite = {
       "egyedi webalkalmazás",
     ],
     twitter_title: "DEV DUO | Next.js fejlesztés ügynökségeknek",
-    agencies_title: "Ügynökségeknek",
+    // A cím és a leírás a kötőjeles, a H1 és a törzsszöveg a kötőjel nélküli
+    // alakot használja, így az oldal mindkét írásmódra illeszkedik.
+    agencies_title: "White-label webfejlesztés ügynökségeknek",
     agencies_description:
-      "Fejlesztői kapacitás marketing- és webügynökségeknek white label alapon. Next.js, React, TypeScript és Node.js. A végügyféllel nem tartunk kapcsolatot, a forráskód bármikor átadható.",
+      "White-label fejlesztői kapacitás ügynökségeknek. A végügyféllel nem tartunk kapcsolatot, a forráskód bármikor átadható. Next.js, React, Node.js.",
+    service_type: "White-label webfejlesztés",
+    service_audience: "Marketing- és webügynökségek",
     privacy_description:
       "A devduo.eu adatkezelési tájékoztatója: az adatkezelő adatai, a kezelt adatok köre, a jogalapok, a megőrzési idők és az érintetti jogok.",
     terms_description:
@@ -37,6 +43,7 @@ export const huSite = {
       portfolio: "Referenciák",
       contact: "Kapcsolat",
       cta: "Projekt indítása",
+      home: "Főoldal",
       privacy_policy: "Adatvédelmi tájékoztató",
       terms_of_service: "Általános Szerződési Feltételek",
       imprint: "Impresszum",
@@ -190,7 +197,7 @@ export const huSite = {
       title_part1: "Beszéljük át ",
       title_accent: "a feladatot",
       description:
-        "Írja le röviden, mire van szüksége, és jelentkezünk. Ha még csak tájékozódik, egy rövid hívás is elég.",
+        "Írja le röviden, mire van szüksége, és jelentkezünk.",
       email_label: "Írjon nekünk",
       avatar_alt_first: "Maró Hajnalka LinkedIn profilja",
       avatar_alt_second: "Tar József LinkedIn profilja",
@@ -244,8 +251,8 @@ export const huSite = {
     },
     split: {
       badge: "Szerepmegosztás",
-      title_part1: "Ki mit ",
-      title_accent: "csinál",
+      title_part1: "Mit csinál az ügynökség, ",
+      title_accent: "és mit csinálunk mi",
       yours_title: "Az ügynökség dolga",
       yours: [
         "Ügyfélkapcsolat és kommunikáció",
@@ -285,7 +292,7 @@ export const huSite = {
     whitelabel: {
       badge: "White label",
       title_part1: "Hogyan működik ",
-      title_accent: "a háttérben",
+      title_accent: "a white label együttműködés",
       items: [
         {
           title: "A végügyféllel nem tartunk kapcsolatot",
@@ -308,7 +315,7 @@ export const huSite = {
     process: {
       badge: "Indulás",
       title_part1: "Hogyan indul ",
-      title_accent: "egy projekt",
+      title_accent: "egy fejlesztési projekt",
       steps: [
         {
           number: "1",
@@ -366,8 +373,8 @@ export const huSite = {
     },
     faq: {
       badge: "Gyakori kérdések",
-      title_part1: "Amit a leggyakrabban ",
-      title_accent: "megkérdeznek",
+      title_part1: "Gyakori kérdések ",
+      title_accent: "a white label együttműködésről",
       items: [
         {
           q: "Megjelennek az ügyfelem előtt?",
@@ -382,11 +389,11 @@ export const huSite = {
           a: "Az ügynökség. Minden kérdés és visszajelzés az ügynökségen keresztül jut el hozzánk, és a válasz is ezen az úton megy vissza.",
         },
         {
-          q: "Mi van hibával élesítés után?",
+          q: "Mi történik a hibával élesítés után?",
           a: "Az átadástól számított 6 hónapig díjmentesen javítjuk a nekünk felróható működési hibákat. A pontos feltételeket az Általános Szerződési Feltételek 12. pontja tartalmazza.",
         },
         {
-          q: "Mennyi kapacitást tudtok adni?",
+          q: "Mekkorra kapacitást tudtok vállalni?",
           a: "Fejlesztőnként heti 30 órát, tehát ketten összesen heti 60 órát. A konkrét projektre lekötött óraszámot az ajánlat rögzíti.",
         },
         {
@@ -400,7 +407,7 @@ export const huSite = {
       description:
         "Nem kell kész briefel érkezni. Egy rövid hívásból is kiderül, hogy tudunk-e segíteni, és hogy van-e rá szabad kapacitásunk.",
       primary: "Írjon nekünk",
-      secondary_before: "Vagy írjon közvetlenül: ",
+      // secondary_before: "Vagy írjon közvetlenül: ",
     },
   },
   case_studies: {
@@ -416,7 +423,7 @@ export const huSite = {
         title: "Vibe-Vaults",
         category: "Saját SaaS termék",
         summary:
-          "A DEV DUO saját fejlesztésű terméke: visszajelzés-gyűjtő widget ügynökségeknek, azonosítással, jogosultságkezeléssel, valós idejű funkciókkal és előfizetés-kezeléssel.",
+          "Saját SaaS termékünk: visszajelzés-gyűjtő widget ügynökségeknek, azonosítással, jogosultságkezeléssel és előfizetés-kezeléssel.",
         task: [
           "A Vibe-Vaults a DEV DUO saját terméke, nem ügyfélmegbízás. A fejlesztést mi kezdeményeztük, mi terveztük és mi is üzemeltetjük.",
           "A termék egy beágyazható visszajelzés-gyűjtő widget, amelyet ügynökségek helyeznek el az általuk készített oldalakon. A beérkező visszajelzések egy közös kezelőfelületre futnak be.",
@@ -457,7 +464,7 @@ export const huSite = {
         ],
         features: [] as { title: string; desc: string }[],
         result: [
-          "Az oldal elkészült és él a tarengineering.hu címen. A tartalom mindkét nyelven elérhető, a megvalósítás Next.js alapon készült.",
+          "Az oldal elkészült és él a tarengineering.hu címen. A tartalom mindkét nyelven elérhető, a megvalósítás Nuxt.js alapon készült.",
         ],
         tech: [] as string[],
       },

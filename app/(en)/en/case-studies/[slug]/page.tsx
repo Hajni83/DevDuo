@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import CaseStudyPage from "@/components/CaseStudyPage";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { pageMetadata } from "@/lib/i18n/metadata";
-import { caseStudyRouteKey, caseStudySlugs, isCaseStudySlug } from "@/lib/i18n/routes";
+import { caseStudyRouteKey, caseStudySlugs, isCaseStudySlug, pathFor } from "@/lib/i18n/routes";
+import { breadcrumbJsonLd, serializeJsonLd } from "@/lib/i18n/jsonLd";
 
 const LOCALE = "en" as const;
 
@@ -28,7 +29,24 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   if (!isCaseStudySlug(slug)) notFound();
 
-  const { items, ...labels } = getDictionary(LOCALE).site.case_studies;
+  const { site } = getDictionary(LOCALE);
+  const { items, ...labels } = site.case_studies;
+  const study = items[slug];
 
-  return <CaseStudyPage slug={slug} study={items[slug]} labels={labels} />;
+  // Két szint, mert nincs önálló referencia-gyűjtőoldal; a Google hibásnak
+  // jelölné a nem létező köztes URL-t.
+  const breadcrumb = breadcrumbJsonLd([
+    { name: site.shell.nav.home, path: pathFor("home", LOCALE) },
+    { name: study.title, path: pathFor(caseStudyRouteKey[slug], LOCALE) },
+  ]);
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumb) }}
+      />
+      <CaseStudyPage slug={slug} study={study} labels={labels} />
+    </>
+  );
 }

@@ -269,13 +269,13 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
           </Link>
           <p className="mt-6 text-slate-600">
-            {a.cta.secondary_before}
-            <a
+            {/* {a.cta.secondary_before} */}
+            {/* <a
               href="mailto:jozsef@devduo.eu"
               className="font-semibold text-accent-primary-text hover:underline"
             >
               jozsef@devduo.eu
-            </a>
+            </a> */}
           </p>
         </div>
       </section>

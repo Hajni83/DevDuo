@@ -2,10 +2,10 @@ import type { SiteDictionary } from "../types";
 
 export const enSite: SiteDictionary = {
   meta: {
-    default_title: "DEV DUO | Development capacity for agencies and custom systems",
+    default_title: "DEV DUO | White label development and custom web apps",
     title_template: "%s | DEV DUO",
     description:
-      "A development subcontractor for marketing and web agencies, working white label. For businesses we build custom web applications, client portals and system integrations. Next.js, React, TypeScript, Node.js.",
+      "White label development subcontractor for marketing and web agencies. Custom web applications and system integration for businesses, on Next.js.",
     short_description:
       "White label development capacity for agencies, and custom web applications for businesses.",
     keywords: [
@@ -21,9 +21,11 @@ export const enSite: SiteDictionary = {
       "custom web application",
     ],
     twitter_title: "DEV DUO | Next.js development for agencies",
-    agencies_title: "For agencies",
+    agencies_title: "White-label web development for agencies",
     agencies_description:
-      "White label development capacity for marketing and web agencies. Next.js, React, TypeScript and Node.js. We stay off your client calls, and the source code is yours to take at any point.",
+      "White-label development capacity for agencies. We never contact your end client, and the source code is yours at any time. Next.js, React, Node.js.",
+    service_type: "White-label web development",
+    service_audience: "Marketing and web agencies",
     privacy_description:
       "The devduo.eu privacy policy: the data controller, the categories of data processed, the legal bases, retention periods and your rights as a data subject.",
     terms_description:
@@ -38,6 +40,7 @@ export const enSite: SiteDictionary = {
       portfolio: "Work",
       contact: "Contact",
       cta: "Start a Project",
+      home: "Home",
       privacy_policy: "Privacy Policy",
       terms_of_service: "Terms & Conditions",
       imprint: "Imprint",
@@ -191,7 +194,7 @@ export const enSite: SiteDictionary = {
       title_part1: "Let us talk ",
       title_accent: "about the work",
       description:
-        "Tell us briefly what you need and we will get back to you. If you are still gathering information, a short call works too.",
+        "Tell us briefly what you need and we will get back to you.",
       email_label: "Email us",
       avatar_alt_first: "Hajnalka Maró on LinkedIn",
       avatar_alt_second: "József Tar on LinkedIn",
@@ -245,8 +248,8 @@ export const enSite: SiteDictionary = {
     },
     split: {
       badge: "Division of work",
-      title_part1: "Who does ",
-      title_accent: "what",
+      title_part1: "What the agency does, ",
+      title_accent: "and what we do",
       yours_title: "The agency handles",
       yours: [
         "Client relationship and communication",
@@ -285,8 +288,8 @@ export const enSite: SiteDictionary = {
     },
     whitelabel: {
       badge: "White label",
-      title_part1: "How this works ",
-      title_accent: "in the background",
+      title_part1: "How the ",
+      title_accent: "white label partnership works",
       items: [
         {
           title: "We have no contact with your client",
@@ -308,8 +311,8 @@ export const enSite: SiteDictionary = {
     },
     process: {
       badge: "Getting started",
-      title_part1: "How a project ",
-      title_accent: "starts",
+      title_part1: "How a ",
+      title_accent: "development project starts",
       steps: [
         {
           number: "1",
@@ -367,8 +370,8 @@ export const enSite: SiteDictionary = {
     },
     faq: {
       badge: "Common questions",
-      title_part1: "What agencies ",
-      title_accent: "ask most often",
+      title_part1: "Common questions ",
+      title_accent: "about white label work",
       items: [
         {
           q: "Will you appear in front of my client?",
@@ -401,7 +404,7 @@ export const enSite: SiteDictionary = {
       description:
         "You do not need a finished brief. A short call is enough to establish whether we can help and whether we have capacity for it.",
       primary: "Send us a message",
-      secondary_before: "Or email us directly: ",
+      // secondary_before: "Or email us directly: ",
     },
   },
   case_studies: {
@@ -417,7 +420,7 @@ export const enSite: SiteDictionary = {
         title: "Vibe-Vaults",
         category: "Our own SaaS product",
         summary:
-          "A product we built and run ourselves: a feedback collection widget for agencies, with authentication, permissions, real time features and subscription management.",
+          "Our own SaaS product: a feedback collection widget for agencies, with authentication, permissions and subscription management.",
         task: [
           "Vibe-Vaults is our own product, not client work. We initiated it, designed it and we operate it.",
           "It is an embeddable feedback widget that agencies place on the sites they build. Incoming feedback lands in a shared management interface.",
@@ -458,7 +461,7 @@ export const enSite: SiteDictionary = {
         ],
         features: [] as { title: string; desc: string }[],
         result: [
-          "The site is built and live at tarengineering.hu. The content is available in both languages, and the implementation is built on Next.js.",
+          "The site is built and live at tarengineering.hu. The content is available in both languages, and the implementation is built on Nuxt.js.",
         ],
         tech: [] as string[],
       },
