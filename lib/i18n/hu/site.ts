@@ -1,0 +1,466 @@
+// A magyar szótár a típusforrás: az angolnak ezt a szerkezetet kell kielégítenie.
+export const huSite = {
+  meta: {
+    default_title: "DEV DUO | Fejlesztői kapacitás ügynökségeknek és egyedi rendszerekhez",
+    title_template: "%s | DEV DUO",
+    description:
+      "Fejlesztői alvállalkozó marketing- és webügynökségeknek, white label alapon. Vállalkozásoknak egyedi webalkalmazás, ügyfélportál és rendszerintegráció. Next.js, React, TypeScript, Node.js.",
+    short_description:
+      "Fejlesztői kapacitás ügynökségeknek white label alapon, és egyedi webalkalmazások vállalkozásoknak.",
+    keywords: [
+      "white label webfejlesztés",
+      "fejlesztői alvállalkozó",
+      "ügynökségi fejlesztés",
+      "Next.js fejlesztés",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "rendszerintegráció",
+      "API integráció",
+      "egyedi webalkalmazás",
+    ],
+    twitter_title: "DEV DUO | Next.js fejlesztés ügynökségeknek",
+    agencies_title: "Ügynökségeknek",
+    agencies_description:
+      "Fejlesztői kapacitás marketing- és webügynökségeknek white label alapon. Next.js, React, TypeScript és Node.js. A végügyféllel nem tartunk kapcsolatot, a forráskód bármikor átadható.",
+    privacy_description:
+      "A devduo.eu adatkezelési tájékoztatója: az adatkezelő adatai, a kezelt adatok köre, a jogalapok, a megőrzési idők és az érintetti jogok.",
+    terms_description:
+      "A DEV DUO általános szerződési feltételei: a szolgáltatások köre, a szerződéskötés menete, a díjazás, a szerzői jogok és a panaszkezelés.",
+    imprint_description:
+      "A devduo.eu üzemeltetőjének adatai: név, székhely, adószám, nyilvántartási szám és elérhetőség.",
+  },
+  shell: {
+    nav: {
+      services: "Szolgáltatások",
+      about: "Rólunk",
+      portfolio: "Referenciák",
+      contact: "Kapcsolat",
+      cta: "Projekt indítása",
+      privacy_policy: "Adatvédelmi tájékoztató",
+      terms_of_service: "Általános Szerződési Feltételek",
+      imprint: "Impresszum",
+      agencies: "Ügynökségeknek",
+      language_switch: "Váltás angol nyelvre",
+      menu_open: "Menü megnyitása",
+      menu_close: "Menü bezárása",
+    },
+    footer: {
+      description:
+        "Webalkalmazások, rendszerintegráció és technikai üzemeltetés Next.js, React és Node.js alapon.",
+      nav_title: "Navigáció",
+      connect_title: "Kapcsolat",
+      built_with: "Készült",
+      by: "által - DevDuo",
+      copyright: "DevDuo Studio. Minden jog fenntartva.",
+    },
+  },
+  home: {
+    hero: {
+      title_part1: "Fejlesztői kapacitás ",
+      title_gradient: "ügynökségeknek, ",
+      title_part2: "egyedi rendszer vállalkozásoknak.",
+      description:
+        "Marketing- és webügynökségek fejlesztői alvállalkozójaként dolgozunk, white label alapon. Vállalkozásoknak egyedi webalkalmazást, ügyfélportált és rendszerintegrációt építünk. Next.js, React, TypeScript és Node.js alapon.",
+      cta_primary: "Munkáink megtekintése",
+      cta_secondary: "Beszéljük át",
+      avatar_alt_first: "Maró Hajnalka, frontend fejlesztő",
+      avatar_alt_second: "Tar József, fullstack fejlesztő",
+    },
+    about: {
+      badge: "Rólunk",
+      title_part1: "Mit kap, ",
+      title_accent: "ha velünk dolgozik?",
+      description1:
+        "Nem űrlapot tölt ki, majd hetek múlva átvesz valamit. Végig tudja, hol tart a projekt, mi történik és miért. Ketten dolgozunk a feladaton, így mindig van konkrét ember, akit megkérdezhet.",
+      description2:
+        "Az átadás nem zárja le a munkát. Ha kérdése van, ha módosítani kell, vagy ha a rendszer tovább nő, elérhetők vagyunk. Nem ügyfélszolgálat válaszol, hanem az, aki a kódot írta.",
+      reasons_title: "Miért minket válasszon?",
+      reasons: [
+        {
+          title: "Kiszámítható határidő",
+          desc: "A becslést írásban adjuk meg, a szállítást kétheti ciklusokra bontjuk. Ha csúszás várható, azt előre jelezzük, nem a határidő napján.",
+        },
+        {
+          title: "Közvetlen kapcsolat a fejlesztőkkel",
+          desc: "Nincs projektmenedzsment-réteg a kérdés és a válasz között. Azzal egyeztet, aki a feladatot elvégzi.",
+        },
+        {
+          title: "Átadható kód és infrastruktúra",
+          desc: "A forráskódot és a fiókokat bármikor átadjuk. Nem kötünk ki kizárólagosságot, és hozzáférést nem tartunk vissza.",
+        },
+        {
+          title: "Folyamatos elérhetőség",
+          desc: "Az átadás után is válaszolunk. A hibajavítás feltételeit az Általános Szerződési Feltételek rögzítik, nem szóbeli ígéret.",
+        },
+      ],
+    },
+    services: {
+      badge: "Szolgáltatások",
+      title_part1: "Miben ",
+      title_accent: "segítünk?",
+      items: [
+        {
+          title: "Webalkalmazások és ügyfélportálok",
+          desc: "Bejelentkezéssel védett felületek, jogosultságkezelés és saját adminisztrációs felület. Olyan funkciók, amelyeket sablonmegoldás nem fed le.",
+        },
+        {
+          title: "Rendszerintegráció és egyedi API-bekötés",
+          desc: "Fizetési, számlázási, szállítási, CRM és ERP rendszerek összekötése. REST és GraphQL API-k tervezése, valamint meglévő API-k bekötése.",
+        },
+        {
+          title: "Meglévő kódbázis fejlesztése",
+          desc: "Futó projektet is átveszünk. Hibajavítás, továbbfejlesztés, teljesítményoptimalizálás és a függőségek frissítése.",
+        },
+        {
+          title: "Céges és többnyelvű weboldalak Next.js-en",
+          desc: "Szerveroldali renderelés, több nyelv, strukturált adat és mérhető betöltési idő.",
+        },
+        {
+          title: "Technikai üzemeltetés és rendelkezésre állás",
+          desc: "Frissítés, monitorozás és hibaelhárítás az átadás után. A feltételeket külön karbantartási szerződés rögzíti.",
+        },
+      ],
+    },
+    process: {
+      badge: "Hogyan dolgozunk",
+      title_part1: "Így fogunk ",
+      title_accent: "dolgozni Önnel",
+      subheading: "VÉGIG LÁTJA, HOL TART A MUNKA",
+      steps: [
+        {
+          number: "1",
+          title: "Konzultáció",
+          desc: "Először a feladatot értjük meg, csak utána javaslunk megoldást. Egy rövid beszélgetésből kiderül, mire van szükség, és közösen kijelöljük az irányt.",
+        },
+        {
+          number: "2",
+          title: "Fejlesztés",
+          desc: "Tervezünk és építünk, közben végig látható, hol tart a munka. Ha valami változik, arról időben szólunk, nem az átadáskor.",
+        },
+        {
+          number: "3",
+          title: "Tesztelés",
+          desc: "Az átadás előtt mi nézzük át. Telefonon, tableten és asztali böngészőben is ellenőrizzük a működést.",
+        },
+        {
+          number: "4",
+          title: "Élesítés",
+          desc: "Elindítjuk a rendszert, és megmutatjuk, hogyan kezelhető. Az átadás után is elérhetők maradunk.",
+        },
+      ],
+    },
+    background: {
+      badge: "Szakmai háttér",
+      title_part1: "Hol szereztük ",
+      title_accent: "a tapasztalatot",
+      description:
+        "Ketten vagyunk, összesen több mint 20 év fejlesztői tapasztalattal. Ez a tapasztalat korábbi munkaviszonyainkban gyűlt össze, olyan projekteken, amelyeken fejlesztőként dolgoztunk.",
+      items: [
+        "OTP",
+        "K&H",
+        "Porsche",
+        "Osztrák és dán megbízók",
+        "Állami projektek",
+      ],
+      disclaimer:
+        "A felsorolt szervezetek korábbi munkahelyeink megbízói voltak. Nem a DEV DUO ügyfelei, és a DEV DUO nem volt ezeknek a projekteknek a beszállítója.",
+    },
+    portfolio: {
+      badge: "Referenciák",
+      title_part1: "Eddigi ",
+      title_accent: "munkáink",
+      projects: [
+        {
+          title: "VibeVaults",
+          category: "Saját SaaS termék",
+          description:
+            "Visszajelzés-gyűjtő widget ügynökségeknek. Authentikáció, jogosultságkezelés, valós idejű funkciók és előfizetés-kezelés.",
+        },
+        {
+          title: "Tar Engineering",
+          category: "Ipari weboldal",
+          description:
+            "Gépgyártó vállalat kétnyelvű bemutatkozó oldala Next.js alapon.",
+        },
+      ],
+    },
+    contact: {
+      badge: "Kapcsolatfelvétel",
+      title_part1: "Beszéljük át ",
+      title_accent: "a feladatot",
+      description:
+        "Írja le röviden, mire van szüksége, és jelentkezünk. Ha még csak tájékozódik, egy rövid hívás is elég.",
+      email_label: "Írjon nekünk",
+      avatar_alt_first: "Maró Hajnalka LinkedIn profilja",
+      avatar_alt_second: "Tar József LinkedIn profilja",
+      write_to_first: "Írjon nekem",
+      write_to_second: "Vagy nekem",
+      linkedin_label: "LinkedIn",
+      success: {
+        title: "Elküldve",
+        body: "Köszönjük az üzenetet. Hamarosan jelentkezünk.",
+        again: "Új üzenet küldése",
+      },
+      errors: {
+        missing_fields: "Minden mező kitöltése kötelező.",
+        send_failed:
+          "Az üzenetet nem sikerült elküldeni. Kérjük, próbálja újra, vagy írjon közvetlenül: hajnalka@devduo.eu",
+        server_error: "Szerverhiba. Kérjük, próbálja újra később.",
+        network: "Hálózati hiba. Kérjük, próbálja újra.",
+      },
+      form: {
+        name: "Név",
+        email: "Email",
+        subject: "Tárgy",
+        message: "Üzenet",
+        choose: "Válasszon",
+        submit: "Üzenet küldése",
+        sending: "Küldés...",
+        options: [
+          "Ügynökségi együttműködés",
+          "Egyedi alkalmazás vagy portál",
+          "Rendszerintegráció",
+          "Meglévő projekt átvétele",
+          "Üzemeltetés",
+          "Egyéb",
+        ],
+        privacy_notice_before:
+          "Az űrlap elküldésével tudomásul veszi, hogy a megadott adatokat a megkeresés megválaszolása céljából kezeljük. Részletek: ",
+        privacy_notice_link: "Adatvédelmi tájékoztató",
+        privacy_notice_after: ".",
+      },
+    },
+  },
+  agencies: {
+    hero: {
+      badge: "Ügynökségeknek",
+      title_part1: "Fejlesztői kapacitás ",
+      title_accent: "white label alapon",
+      description:
+        "A DEV DUO marketing- és webügynökségek fejlesztői alvállalkozója. A fejlesztést mi végezzük, az ügyfélkapcsolat és a márka az ügynökségé marad.",
+      cta_primary: "Beszéljünk egy feladatról",
+      cta_secondary: "Gyakori kérdések",
+    },
+    split: {
+      badge: "Szerepmegosztás",
+      title_part1: "Ki mit ",
+      title_accent: "csinál",
+      yours_title: "Az ügynökség dolga",
+      yours: [
+        "Ügyfélkapcsolat és kommunikáció",
+        "Márka és arculat",
+        "Design és felhasználói élmény",
+        "Árazás és ajánlatadás",
+        "A projekt szervezése az ügyfél felé",
+      ],
+      ours_title: "A mi dolgunk",
+      ours: [
+        "Fejlesztés és kódminőség",
+        "Technikai döntések és architektúra",
+        "Szállítás a megbeszélt ütemben",
+        "Tesztelés élesítés előtt",
+        "Üzemeltetés és hibajavítás",
+      ],
+    },
+    scope: {
+      badge: "Hatókör",
+      title_part1: "Mit vállalunk ",
+      title_accent: "és mit nem",
+      yes_title: "Vállaljuk",
+      yes: [
+        "Next.js, React és TypeScript alapú fejlesztést",
+        "Node.js backendet, PostgreSQL és Supabase adatréteget",
+        "Rendszerintegrációt és egyedi API-bekötést",
+        "Munkát meglévő kódbázison",
+        "Fejlesztői kapacitáspótlást futó projektben",
+      ],
+      no_title: "Nem vállaljuk",
+      no: [
+        "WordPress rendszeren belüli fejlesztést",
+        "WooCommerce rendszeren belüli fejlesztést",
+      ],
+      note: "Meglévő WordPress oldal mellé épített különálló alkalmazást vagy API-réteget viszont vállalunk. Ilyenkor a WordPress a helyén marad, az új funkció pedig önálló rendszerként fut mellette.",
+    },
+    whitelabel: {
+      badge: "White label",
+      title_part1: "Hogyan működik ",
+      title_accent: "a háttérben",
+      items: [
+        {
+          title: "A végügyféllel nem tartunk kapcsolatot",
+          desc: "Minden kommunikáció az ügynökségen keresztül megy. Nem írunk és nem telefonálunk a közös ügyfélnek.",
+        },
+        {
+          title: "Nem jelenünk meg referenciaként",
+          desc: "A közös munka nem kerül fel a weboldalunkra és a portfóliónkba. A kész oldal láblécében nincs built by megjelölés.",
+        },
+        {
+          title: "Nem keressük meg a közös ügyfelet",
+          desc: "Az együttműködés alatt és utána sem fordulunk önállóan ajánlattal az ügynökség ügyfeléhez.",
+        },
+        {
+          title: "NDA alapból",
+          desc: "Titoktartási megállapodást a munka megkezdése előtt aláírunk. Nem kell külön kérni.",
+        },
+      ],
+    },
+    process: {
+      badge: "Indulás",
+      title_part1: "Hogyan indul ",
+      title_accent: "egy projekt",
+      steps: [
+        {
+          number: "1",
+          title: "Brief átvétele",
+          desc: "Megkapjuk a feladatot és a designt. Ha valami hiányzik a becsléshez, azt egyben kérdezzük vissza, nem apránként.",
+        },
+        {
+          number: "2",
+          title: "Becslés írásban",
+          desc: "Napokban megadott becslést és szállítási határidőt küldünk írásban. Ez az ajánlat része, nem szóbeli tájékoztatás.",
+        },
+        {
+          number: "3",
+          title: "Kétheti szállítási ciklusok",
+          desc: "Kéthetente működő állapotot adunk át, amit tesztelni lehet. Az eredményt nem a projekt végén látja először.",
+        },
+        {
+          number: "4",
+          title: "Átadás",
+          desc: "Átadjuk a forráskódot, a fiókokat és a dokumentációt. Az élesítést az ügynökség ütemezi.",
+        },
+      ],
+      highlight:
+        "Ha a becsléshez képest több mint 20 százalékos csúszás várható, azt akkor jelezzük, amikor kiderül. Nem a számlázáskor.",
+      lead_time: "A szokásos indulási átfutási idő a megrendeléstől számított egy hét.",
+    },
+    ownership: {
+      badge: "Tulajdon",
+      title_part1: "A kód és a fiókok ",
+      title_accent: "az ügynökségé",
+      items: [
+        "A forráskódot bármikor átadjuk, a munka közben is.",
+        "A fiókokat és a hozzáféréseket hiánytalanul átadjuk.",
+        "Nem kötünk ki kizárólagosságot. Az ügynökség bármikor másik fejlesztőre válthat.",
+        "A továbbfejlesztéshez nem szükséges a részvételünk.",
+      ],
+    },
+    team: {
+      badge: "Kik vagyunk",
+      title_part1: "Kikkel fog ",
+      title_accent: "dolgozni",
+      members: [
+        {
+          name: "Maró Hajnalka",
+          role: "Frontend fejlesztő",
+          alt: "Maró Hajnalka, frontend fejlesztő",
+        },
+        {
+          name: "Tar József",
+          role: "Fullstack fejlesztő",
+          alt: "Tar József, fullstack fejlesztő",
+        },
+      ],
+      linkedin_label: "LinkedIn profil megnyitása",
+    },
+    faq: {
+      badge: "Gyakori kérdések",
+      title_part1: "Amit a leggyakrabban ",
+      title_accent: "megkérdeznek",
+      items: [
+        {
+          q: "Megjelennek az ügyfelem előtt?",
+          a: "Nem. A végügyféllel nem tartunk kapcsolatot, és a közös munka nem kerül fel referenciaként a weboldalunkra. A kész oldal láblécében sincs built by megjelölés.",
+        },
+        {
+          q: "Mi történik, ha csúszik a becslés?",
+          a: "Ha a becsléshez képest több mint 20 százalékos csúszás várható, azt akkor jelezzük, amikor kiderül. Így az ügynökség időben tud egyeztetni az ügyféllel. A csúszás nem a számlán jelenik meg először.",
+        },
+        {
+          q: "Ki kommunikál a végügyféllel?",
+          a: "Az ügynökség. Minden kérdés és visszajelzés az ügynökségen keresztül jut el hozzánk, és a válasz is ezen az úton megy vissza.",
+        },
+        {
+          q: "Mi van hibával élesítés után?",
+          a: "Az átadástól számított 6 hónapig díjmentesen javítjuk a nekünk felróható működési hibákat. A pontos feltételeket az Általános Szerződési Feltételek 12. pontja tartalmazza.",
+        },
+        {
+          q: "Mennyi kapacitást tudtok adni?",
+          a: "Fejlesztőnként heti 30 órát, tehát ketten összesen heti 60 órát. A konkrét projektre lekötött óraszámot az ajánlat rögzíti.",
+        },
+        {
+          q: "Miben más ez, mint felvenni egy szabadúszót?",
+          a: "A szabadúszó feladatokat szállít. A partner a technikai eredményért felel: beépül az ügynökség folyamatába, maga adja és tartja a becslést, és karbantartható kódot ad át, amelyen utána más is tud dolgozni.",
+        },
+      ],
+    },
+    cta: {
+      title: "Beszéljünk egy konkrét feladatról",
+      description:
+        "Nem kell kész briefel érkezni. Egy rövid hívásból is kiderül, hogy tudunk-e segíteni, és hogy van-e rá szabad kapacitásunk.",
+      primary: "Írjon nekünk",
+      secondary_before: "Vagy írjon közvetlenül: ",
+    },
+  },
+  case_studies: {
+    badge: "Referencia",
+    back_label: "Vissza a referenciákhoz",
+    visit_label: "Az oldal megtekintése",
+    task_title: "A feladat",
+    features_title: "Mit tartalmaz a rendszer",
+    result_title: "Az eredmény",
+    tech_title: "Technikai megvalósítás",
+    items: {
+      "vibe-vaults": {
+        title: "Vibe-Vaults",
+        category: "Saját SaaS termék",
+        summary:
+          "A DEV DUO saját fejlesztésű terméke: visszajelzés-gyűjtő widget ügynökségeknek, azonosítással, jogosultságkezeléssel, valós idejű funkciókkal és előfizetés-kezeléssel.",
+        task: [
+          "A Vibe-Vaults a DEV DUO saját terméke, nem ügyfélmegbízás. A fejlesztést mi kezdeményeztük, mi terveztük és mi is üzemeltetjük.",
+          "A termék egy beágyazható visszajelzés-gyűjtő widget, amelyet ügynökségek helyeznek el az általuk készített oldalakon. A beérkező visszajelzések egy közös kezelőfelületre futnak be.",
+        ],
+        features: [
+          {
+            title: "Azonosítás és jogosultságkezelés",
+            desc: "Felhasználói fiókok, bejelentkezés és szerepkör alapú jogosultságkezelés.",
+          },
+          {
+            title: "Valós idejű funkciók",
+            desc: "A beérkező visszajelzések oldalfrissítés nélkül, azonnal megjelennek a felületen.",
+          },
+          {
+            title: "Kezelőfelület",
+            desc: "Összesítő felület, ahol a visszajelzések áttekinthetők és kezelhetők.",
+          },
+          {
+            title: "Előfizetés-kezelés",
+            desc: "Előfizetési csomagok kezelése a terméken belül.",
+          },
+        ],
+        result: [
+          "A termék elkészült és elérhető a vibe-vaults.com címen.",
+          "A rendszer több, egymásra épülő réteget tartalmaz: azonosítást, jogosultságkezelést, valós idejű adatfrissítést, kezelőfelületet és előfizetés-kezelést. Ügynökségi szempontból ez azt mutatja meg, hogy nem csak bemutatkozó oldalt, hanem több rétegű alkalmazást is végig tudunk vinni.",
+        ],
+        // A technikai megvalósítás pontjait kézzel töltjük ki. Amíg a tömb üres,
+        // a szekció nem jelenik meg az oldalon.
+        tech: [] as string[],
+      },
+      "tar-engineering": {
+        title: "Tar Engineering",
+        category: "Ipari weboldal",
+        summary:
+          "Gépgyártással foglalkozó vállalat kétnyelvű bemutatkozó weboldala Next.js alapon.",
+        task: [
+          "A Tar Engineering gépgyártással foglalkozó vállalat. A feladat egy kétnyelvű bemutatkozó weboldal elkészítése volt, amely magyar és angol nyelven is elérhető.",
+        ],
+        features: [] as { title: string; desc: string }[],
+        result: [
+          "Az oldal elkészült és él a tarengineering.hu címen. A tartalom mindkét nyelven elérhető, a megvalósítás Next.js alapon készült.",
+        ],
+        tech: [] as string[],
+      },
+    },
+  },
+};

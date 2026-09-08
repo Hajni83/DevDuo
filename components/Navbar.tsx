@@ -3,18 +3,24 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Code2, Globe } from "lucide-react";
-import { useLanguage } from "@/lib/LanguageContext";
+import { Menu, X, Code2 } from "lucide-react";
+import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { pathFor } from "@/lib/i18n/routes";
+import LocaleSwitcher from "@/components/LocaleSwitcher";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const { language, setLanguage, t } = useLanguage();
+  const { locale, shell } = useDictionary();
+
+  const home = pathFor("home", locale);
+  const anchor = (hash: string) => (home === "/" ? `/#${hash}` : `${home}#${hash}`);
 
   const navLinks = [
-    { name: t.nav.services, href: "/#services" },
-    { name: t.nav.about, href: "/#about" },
-    { name: t.nav.portfolio, href: "/#portfolio" },
+    { name: shell.nav.agencies, href: pathFor("agencies", locale) },
+    { name: shell.nav.services, href: anchor("services") },
+    { name: shell.nav.about, href: anchor("about") },
+    { name: shell.nav.portfolio, href: anchor("portfolio") },
   ];
 
   useEffect(() => {
@@ -31,12 +37,12 @@ export default function Navbar() {
         }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <Link href="/" className="flex items-center space-x-2 group">
+        <Link href={home} className="flex items-center space-x-2 group">
           <div className="bg-gradient-duo p-1.5 rounded-lg group-hover:scale-110 transition-transform shadow-lg shadow-accent-primary/20">
             <Code2 className="w-6 h-6 text-white" />
           </div>
           <span className="text-xl font-bold tracking-tight text-slate-900">
-            Dev<span className="text-accent-primary">Duo</span>
+            Dev<span className="text-accent-primary-text">Duo</span>
           </span>
         </Link>
 
@@ -46,7 +52,7 @@ export default function Navbar() {
             <Link
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-slate-600 hover:text-accent-primary transition-colors relative group"
+              className="text-sm font-medium text-slate-600 hover:text-accent-primary-text transition-colors relative group"
             >
               {link.name}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent-primary transition-all group-hover:w-full"></span>
@@ -54,35 +60,30 @@ export default function Navbar() {
           ))}
 
           {/* Language Switcher */}
-          <button
-            onClick={() => setLanguage(language === "en" ? "hu" : "en")}
-            className="flex items-center space-x-1 text-sm font-bold text-slate-600 hover:text-accent-primary transition-colors glass px-3 py-1.5 rounded-full border-black/5"
-          >
-            <Globe className="w-4 h-4" />
-            <span>{language.toUpperCase()}</span>
-          </button>
+          <LocaleSwitcher className="flex items-center space-x-1 text-sm font-bold text-slate-600 hover:text-accent-primary-text transition-colors glass px-3 py-1.5 rounded-full border-black/5" />
 
           <Link
-            href="/#contact"
+            href={anchor("contact")}
             className="px-5 py-2.5 bg-slate-900 text-white text-sm font-semibold rounded-full hover:bg-accent-primary transition-all duration-300 transform hover:-translate-y-0.5 shadow-md shadow-accent-primary/20"
           >
-            {t.nav.cta}
+            {shell.nav.cta}
           </Link>
         </div>
 
         {/* Mobile Menu Button */}
         <div className="flex items-center space-x-4 md:hidden">
-          <button
-            onClick={() => setLanguage(language === "en" ? "hu" : "en")}
+          <LocaleSwitcher
             className="text-xs font-bold text-slate-600 glass px-2 py-1 rounded-md"
-          >
-            {language.toUpperCase()}
-          </button>
+            showIcon={false}
+          />
           <button
             className="text-slate-600"
             onClick={() => setIsOpen(!isOpen)}
+            aria-expanded={isOpen}
+            aria-controls="mobile-nav"
+            aria-label={isOpen ? shell.nav.menu_close : shell.nav.menu_open}
           >
-            {isOpen ? <X /> : <Menu />}
+            {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </button>
         </div>
       </div>
@@ -91,6 +92,7 @@ export default function Navbar() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
+            id="mobile-nav"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
@@ -108,11 +110,11 @@ export default function Navbar() {
                 </Link>
               ))}
               <Link
-                href="/#contact"
+                href={anchor("contact")}
                 className="w-full py-3 bg-slate-900 text-white text-center font-bold rounded-xl"
                 onClick={() => setIsOpen(false)}
               >
-                {t.nav.cta}
+                {shell.nav.cta}
               </Link>
             </div>
           </motion.div>

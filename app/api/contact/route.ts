@@ -18,7 +18,7 @@ export async function POST(req: NextRequest) {
 
     if (!apiKey) {
       console.error("RESEND_API_KEY is not set");
-      return NextResponse.json({ error: "Szerverhiba." }, { status: 500 });
+      return NextResponse.json({ error: "server_error" }, { status: 500 });
     }
 
     const resend = new Resend(apiKey);
@@ -26,10 +26,7 @@ export async function POST(req: NextRequest) {
     const { name, email, subject, message } = await req.json();
 
     if (!name || !email || !subject || !message) {
-      return NextResponse.json(
-        { error: "Minden mező kitöltése kötelező." },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: "missing_fields" }, { status: 400 });
     }
 
     const safeName = escapeHtml(name);
@@ -77,10 +74,7 @@ export async function POST(req: NextRequest) {
     if (error) {
       // A részletes hiba a szerver logjába megy, a látogató csak általános üzenetet kap.
       console.error("Resend error details:", JSON.stringify(error));
-      return NextResponse.json(
-        { error: "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra, vagy írj közvetlenül: hajnalka@devduo.eu" },
-        { status: 500 }
-      );
+      return NextResponse.json({ error: "send_failed" }, { status: 500 });
     }
 
     console.log("Email sent successfully:", data?.id);
@@ -88,6 +82,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true });
   } catch (err) {
     console.error("API error:", err);
-    return NextResponse.json({ error: "Szerverhiba." }, { status: 500 });
+    return NextResponse.json({ error: "server_error" }, { status: 500 });
   }
 }

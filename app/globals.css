@@ -4,9 +4,18 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-accent-primary: #3b82f6;
-  /* Royal Blue */
+  /* Royal Blue: felületekhez, keretekhez, nagy méretű díszítő elemekhez */
   --color-accent-secondary: #6366f1;
-  /* Indigo */
+  /* Indigo: ugyanígy */
+
+  /*
+   * Szövegre szánt, egy árnyalattal sötétebb változatok. A világos akcentusok
+   * kis méretű szövegen csak 3,3:1 és 4,0:1 közötti kontrasztot adnak, ami a
+   * WCAG AA 4,5:1 küszöbe alatt van. Ezek a tokenek 4,7:1 fölött teljesítenek
+   * fehér és a világos oldalháttér előtt is, miközben a paletta karaktere marad.
+   */
+  --color-accent-primary-text: #2563eb;
+  --color-accent-secondary-text: #4f46e5;
   --color-surface: #ffffff;
   /* Section background */
   --color-card: #ffffff;

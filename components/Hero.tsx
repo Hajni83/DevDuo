@@ -1,12 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, ChevronRight, Sparkles } from "lucide-react";
-import { useLanguage } from "@/lib/LanguageContext";
+import { ArrowRight, ChevronRight } from "lucide-react";
+import { useHome } from "@/lib/i18n/DictionaryProvider";
 import Image from "next/image";
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const t = useHome();
 
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 pb-12 overflow-hidden">
@@ -82,7 +82,7 @@ export default function Hero() {
               <div className="w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl ring-4 ring-white hover:ring-accent-primary transition-all duration-300 relative">
                 <Image
                   src="/avatars/avatar.png"
-                  alt="Maró Hajnalka - Frontend Developer"
+                  alt={t.hero.avatar_alt_first}
                   width={350}
                   height={437}
                   quality={95}
@@ -137,7 +137,7 @@ export default function Hero() {
               <div className="w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl ring-4 ring-white hover:ring-accent-secondary transition-all duration-300 relative">
                 <Image
                   src="/avatars/Jocó.png"
-                  alt="Tar József - Fullstack Developer"
+                  alt={t.hero.avatar_alt_second}
                   width={350}
                   height={437}
                   quality={95}

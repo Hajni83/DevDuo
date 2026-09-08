@@ -1,0 +1,467 @@
+import type { SiteDictionary } from "../types";
+
+export const enSite: SiteDictionary = {
+  meta: {
+    default_title: "DEV DUO | Development capacity for agencies and custom systems",
+    title_template: "%s | DEV DUO",
+    description:
+      "A development subcontractor for marketing and web agencies, working white label. For businesses we build custom web applications, client portals and system integrations. Next.js, React, TypeScript, Node.js.",
+    short_description:
+      "White label development capacity for agencies, and custom web applications for businesses.",
+    keywords: [
+      "white label web development",
+      "development subcontractor",
+      "agency development partner",
+      "Next.js development",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "system integration",
+      "API integration",
+      "custom web application",
+    ],
+    twitter_title: "DEV DUO | Next.js development for agencies",
+    agencies_title: "For agencies",
+    agencies_description:
+      "White label development capacity for marketing and web agencies. Next.js, React, TypeScript and Node.js. We stay off your client calls, and the source code is yours to take at any point.",
+    privacy_description:
+      "The devduo.eu privacy policy: the data controller, the categories of data processed, the legal bases, retention periods and your rights as a data subject.",
+    terms_description:
+      "DEV DUO general terms and conditions: the scope of services, how contracts are formed, fees, copyright and complaint handling.",
+    imprint_description:
+      "Details of the operator of devduo.eu: name, registered seat, tax number, registration number and contact details.",
+  },
+  shell: {
+    nav: {
+      services: "Services",
+      about: "About",
+      portfolio: "Work",
+      contact: "Contact",
+      cta: "Start a Project",
+      privacy_policy: "Privacy Policy",
+      terms_of_service: "Terms & Conditions",
+      imprint: "Imprint",
+      agencies: "For agencies",
+      language_switch: "Switch to Hungarian",
+      menu_open: "Open menu",
+      menu_close: "Close menu",
+    },
+    footer: {
+      description:
+        "Web applications, system integration and technical operations, built on Next.js, React and Node.js.",
+      nav_title: "Navigation",
+      connect_title: "Contact",
+      built_with: "Built with",
+      by: "by DevDuo",
+      copyright: "DevDuo Studio. All rights reserved.",
+    },
+  },
+  home: {
+    hero: {
+      title_part1: "Development capacity ",
+      title_gradient: "for agencies, ",
+      title_part2: "custom systems for businesses.",
+      description:
+        "We work as a development subcontractor for marketing and web agencies, on a white label basis. For businesses we build custom web applications, client portals and system integrations, using Next.js, React, TypeScript and Node.js.",
+      cta_primary: "See our work",
+      cta_secondary: "Talk to us",
+      avatar_alt_first: "Hajnalka Maró, frontend developer",
+      avatar_alt_second: "József Tar, fullstack developer",
+    },
+    about: {
+      badge: "About us",
+      title_part1: "What you get ",
+      title_accent: "when you work with us",
+      description1:
+        "You do not fill in a form and receive something weeks later. You know where the project stands, what is happening and why. Two of us work on it, so there is always a specific person to ask.",
+      description2:
+        "Handover does not end the work. If you have a question, need a change, or the system grows, we are reachable. You do not get a support desk. You get the people who wrote the code.",
+      reasons_title: "Why work with us",
+      reasons: [
+        {
+          title: "Predictable deadlines",
+          desc: "Estimates are given in writing and delivery runs in two week cycles. If a slip is coming, you hear about it in advance, not on the due date.",
+        },
+        {
+          title: "Direct contact with the developers",
+          desc: "No project management layer between the question and the answer. You talk to the person doing the work.",
+        },
+        {
+          title: "Code and accounts you can take with you",
+          desc: "We hand over the source code and the accounts whenever you ask. We do not require exclusivity and we do not withhold access.",
+        },
+        {
+          title: "Reachable after handover",
+          desc: "We keep answering once the project ships. Bug fixing terms are set out in our terms and conditions, not promised verbally.",
+        },
+      ],
+    },
+    services: {
+      badge: "Capabilities",
+      title_part1: "What we ",
+      title_accent: "build",
+      items: [
+        {
+          title: "Web applications and client portals",
+          desc: "Authenticated interfaces, role based permissions and custom admin panels. The functionality template solutions do not cover.",
+        },
+        {
+          title: "System integration and custom APIs",
+          desc: "Connecting payment, invoicing, shipping, CRM and ERP systems. Designing REST and GraphQL APIs, and consuming existing ones.",
+        },
+        {
+          title: "Work on existing codebases",
+          desc: "We take over running projects. Bug fixing, new features, performance work and dependency upgrades.",
+        },
+        {
+          title: "Corporate and multilingual sites on Next.js",
+          desc: "Server side rendering, multiple languages, structured data and measurable load times.",
+        },
+        {
+          title: "Technical operations and availability",
+          desc: "Updates, monitoring and incident handling after launch. Terms are set in a separate maintenance agreement.",
+        },
+      ],
+    },
+    process: {
+      badge: "How we work",
+      title_part1: "How we will ",
+      title_accent: "work with you",
+      subheading: "YOU SEE WHERE THE WORK STANDS",
+      steps: [
+        {
+          number: "1",
+          title: "Consultation",
+          desc: "We start by understanding the task, then propose a solution. A short call is enough to establish what is needed and agree on the direction.",
+        },
+        {
+          number: "2",
+          title: "Development",
+          desc: "We plan and build, and progress stays visible throughout. If something changes, you hear about it at the time, not at handover.",
+        },
+        {
+          number: "3",
+          title: "Testing",
+          desc: "We review the work before handover. We check it on phones, tablets and desktop browsers.",
+        },
+        {
+          number: "4",
+          title: "Launch",
+          desc: "We put the system live and show you how to run it. We stay reachable afterwards.",
+        },
+      ],
+    },
+    background: {
+      badge: "Professional background",
+      title_part1: "Where the ",
+      title_accent: "experience comes from",
+      description:
+        "There are two of us, with more than 20 years of development experience between us. That experience was built during previous employment, on projects we worked on as developers.",
+      items: [
+        "OTP",
+        "K&H",
+        "Porsche",
+        "Austrian and Danish clients",
+        "Public sector projects",
+      ],
+      disclaimer:
+        "These organisations were clients of our previous employers. They are not DEV DUO clients, and DEV DUO was not a supplier on these projects.",
+    },
+    portfolio: {
+      badge: "Selected work",
+      title_part1: "Our ",
+      title_accent: "work",
+      projects: [
+        {
+          title: "VibeVaults",
+          category: "Our own SaaS product",
+          description:
+            "A feedback collection widget for agencies. Authentication, permissions, real time features and subscription management.",
+        },
+        {
+          title: "Tar Engineering",
+          category: "Industrial website",
+          description:
+            "A bilingual site for a machine manufacturing company, built on Next.js.",
+        },
+      ],
+    },
+    contact: {
+      badge: "Get in touch",
+      title_part1: "Let us talk ",
+      title_accent: "about the work",
+      description:
+        "Tell us briefly what you need and we will get back to you. If you are still gathering information, a short call works too.",
+      email_label: "Email us",
+      avatar_alt_first: "Hajnalka Maró on LinkedIn",
+      avatar_alt_second: "József Tar on LinkedIn",
+      write_to_first: "Write to me",
+      write_to_second: "Or to me",
+      linkedin_label: "LinkedIn",
+      success: {
+        title: "Message sent",
+        body: "Thank you for your message. We will get back to you shortly.",
+        again: "Send another message",
+      },
+      errors: {
+        missing_fields: "Please fill in every field.",
+        send_failed:
+          "We could not send your message. Please try again, or email us directly at hajnalka@devduo.eu",
+        server_error: "Server error. Please try again later.",
+        network: "Network error. Please try again.",
+      },
+      form: {
+        name: "Name",
+        email: "Email",
+        subject: "Subject",
+        message: "Message",
+        choose: "Select one",
+        submit: "Send message",
+        sending: "Sending...",
+        options: [
+          "Agency partnership",
+          "Custom application or portal",
+          "System integration",
+          "Taking over an existing project",
+          "Operations and maintenance",
+          "Other",
+        ],
+        privacy_notice_before:
+          "By submitting this form you acknowledge that we process the data you provide in order to answer your enquiry. Details: ",
+        privacy_notice_link: "Privacy Policy",
+        privacy_notice_after: ".",
+      },
+    },
+  },
+  agencies: {
+    hero: {
+      badge: "For agencies",
+      title_part1: "Development capacity ",
+      title_accent: "on a white label basis",
+      description:
+        "DEV DUO works as a development subcontractor for marketing and web agencies. We do the engineering. The client relationship and the brand stay with the agency.",
+      cta_primary: "Talk to us about a task",
+      cta_secondary: "Common questions",
+    },
+    split: {
+      badge: "Division of work",
+      title_part1: "Who does ",
+      title_accent: "what",
+      yours_title: "The agency handles",
+      yours: [
+        "Client relationship and communication",
+        "Brand and visual identity",
+        "Design and user experience",
+        "Pricing and proposals",
+        "Running the project towards the client",
+      ],
+      ours_title: "We handle",
+      ours: [
+        "Development and code quality",
+        "Technical decisions and architecture",
+        "Delivery on the agreed schedule",
+        "Testing before launch",
+        "Operations and bug fixing",
+      ],
+    },
+    scope: {
+      badge: "Scope",
+      title_part1: "What we take on ",
+      title_accent: "and what we do not",
+      yes_title: "We take on",
+      yes: [
+        "Development in Next.js, React and TypeScript",
+        "Node.js backends with PostgreSQL and Supabase",
+        "System integration and custom API work",
+        "Work on existing codebases",
+        "Extra developer capacity on a running project",
+      ],
+      no_title: "We do not take on",
+      no: [
+        "Development inside WordPress",
+        "Development inside WooCommerce",
+      ],
+      note: "We do build a separate application or API layer alongside an existing WordPress site. The WordPress install stays where it is, and the new functionality runs next to it as its own system.",
+    },
+    whitelabel: {
+      badge: "White label",
+      title_part1: "How this works ",
+      title_accent: "in the background",
+      items: [
+        {
+          title: "We have no contact with your client",
+          desc: "All communication goes through the agency. We do not email or call the end client.",
+        },
+        {
+          title: "We do not use the work as a reference",
+          desc: "Joint work does not appear on our website or in our portfolio, and there is no built by line in the footer of the finished site.",
+        },
+        {
+          title: "We do not approach your client",
+          desc: "We will not go to the agency's client with an offer of our own, during the engagement or after it.",
+        },
+        {
+          title: "NDA as standard",
+          desc: "We sign a non-disclosure agreement before work starts. You do not have to ask for it.",
+        },
+      ],
+    },
+    process: {
+      badge: "Getting started",
+      title_part1: "How a project ",
+      title_accent: "starts",
+      steps: [
+        {
+          number: "1",
+          title: "We take the brief",
+          desc: "We receive the task and the design. If anything is missing for the estimate, we come back with the questions in one go rather than in pieces.",
+        },
+        {
+          number: "2",
+          title: "Estimate in writing",
+          desc: "You get an estimate in days and a delivery date, in writing. It forms part of the proposal rather than a verbal indication.",
+        },
+        {
+          number: "3",
+          title: "Two week delivery cycles",
+          desc: "Every two weeks we hand over a working state you can test. You do not see the result for the first time at the end.",
+        },
+        {
+          number: "4",
+          title: "Handover",
+          desc: "We hand over the source code, the accounts and the documentation. The agency schedules the launch.",
+        },
+      ],
+      highlight:
+        "If the estimate looks like slipping by more than 20 percent, you hear about it as soon as we know. Not when the invoice arrives.",
+      lead_time: "Typical lead time to start is one week from the order.",
+    },
+    ownership: {
+      badge: "Ownership",
+      title_part1: "The code and the accounts ",
+      title_accent: "belong to the agency",
+      items: [
+        "We hand over the source code whenever you ask, including mid project.",
+        "Accounts and access credentials are handed over in full.",
+        "We do not require exclusivity. The agency can move to another developer at any time.",
+        "Further development does not depend on us being involved.",
+      ],
+    },
+    team: {
+      badge: "Who we are",
+      title_part1: "Who you will ",
+      title_accent: "work with",
+      members: [
+        {
+          name: "Hajnalka Maró",
+          role: "Frontend developer",
+          alt: "Hajnalka Maró, frontend developer",
+        },
+        {
+          name: "József Tar",
+          role: "Fullstack developer",
+          alt: "József Tar, fullstack developer",
+        },
+      ],
+      linkedin_label: "Open LinkedIn profile",
+    },
+    faq: {
+      badge: "Common questions",
+      title_part1: "What agencies ",
+      title_accent: "ask most often",
+      items: [
+        {
+          q: "Will you appear in front of my client?",
+          a: "No. We have no contact with the end client, and joint work does not go on our website as a reference. There is no built by line in the footer of the finished site either.",
+        },
+        {
+          q: "What happens if the estimate slips?",
+          a: "If the estimate looks like slipping by more than 20 percent, we tell you as soon as we know. That gives the agency time to talk to the client. The slip does not show up on the invoice first.",
+        },
+        {
+          q: "Who talks to the end client?",
+          a: "The agency does. Every question and every piece of feedback reaches us through the agency, and our answers go back the same way.",
+        },
+        {
+          q: "What about bugs after launch?",
+          a: "For six months after handover we fix operational defects attributable to us at no charge. The exact terms are set out in section 12 of our terms and conditions.",
+        },
+        {
+          q: "How much capacity can you commit?",
+          a: "Thirty hours per week per developer, so sixty hours a week between the two of us. The hours committed to a given project are set in the proposal.",
+        },
+        {
+          q: "How is this different from hiring a freelancer?",
+          a: "A freelancer delivers tasks. A partner is accountable for the technical outcome: we fit into the agency's process, we make and hold our own estimates, and we hand over maintainable code that someone else can pick up.",
+        },
+      ],
+    },
+    cta: {
+      title: "Talk to us about a specific task",
+      description:
+        "You do not need a finished brief. A short call is enough to establish whether we can help and whether we have capacity for it.",
+      primary: "Send us a message",
+      secondary_before: "Or email us directly: ",
+    },
+  },
+  case_studies: {
+    badge: "Case study",
+    back_label: "Back to our work",
+    visit_label: "Visit the site",
+    task_title: "The brief",
+    features_title: "What the system contains",
+    result_title: "The outcome",
+    tech_title: "Technical implementation",
+    items: {
+      "vibe-vaults": {
+        title: "Vibe-Vaults",
+        category: "Our own SaaS product",
+        summary:
+          "A product we built and run ourselves: a feedback collection widget for agencies, with authentication, permissions, real time features and subscription management.",
+        task: [
+          "Vibe-Vaults is our own product, not client work. We initiated it, designed it and we operate it.",
+          "It is an embeddable feedback widget that agencies place on the sites they build. Incoming feedback lands in a shared management interface.",
+        ],
+        features: [
+          {
+            title: "Authentication and permissions",
+            desc: "User accounts, sign in and role based access control.",
+          },
+          {
+            title: "Real time features",
+            desc: "Incoming feedback appears in the interface immediately, without reloading the page.",
+          },
+          {
+            title: "Management interface",
+            desc: "A single view where feedback can be reviewed and worked through.",
+          },
+          {
+            title: "Subscription management",
+            desc: "Handling of subscription plans inside the product.",
+          },
+        ],
+        result: [
+          "The product is built and available at vibe-vaults.com.",
+          "It stacks several layers on top of each other: authentication, permissions, real time updates, a management interface and subscription handling. For an agency, that is the useful signal here. It shows we can carry a multi layered application through to completion, not only a presentation site.",
+        ],
+        // The technical implementation points are filled in by hand. While the
+        // array is empty, the section does not render.
+        tech: [] as string[],
+      },
+      "tar-engineering": {
+        title: "Tar Engineering",
+        category: "Industrial website",
+        summary:
+          "A bilingual presentation site for a machine manufacturing company, built on Next.js.",
+        task: [
+          "Tar Engineering is a machine manufacturing company. The brief was a bilingual presentation website, available in Hungarian and in English.",
+        ],
+        features: [] as { title: string; desc: string }[],
+        result: [
+          "The site is built and live at tarengineering.hu. The content is available in both languages, and the implementation is built on Next.js.",
+        ],
+        tech: [] as string[],
+      },
+    },
+  },
+};

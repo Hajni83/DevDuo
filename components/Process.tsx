@@ -1,10 +1,10 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useLanguage } from "@/lib/LanguageContext";
+import { useHome } from "@/lib/i18n/DictionaryProvider";
 
 export default function Process() {
-  const { t } = useLanguage();
+  const t = useHome();
 
   return (
     <section id="process" className="py-24 relative overflow-hidden bg-slate-50/50 border-y border-slate-100">
@@ -22,7 +22,7 @@ export default function Process() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="text-accent-secondary font-bold tracking-widest uppercase text-xs sm:text-sm mb-3"
+            className="text-accent-secondary-text font-bold tracking-widest uppercase text-xs sm:text-sm mb-3"
           >
             {t.process.badge}
           </motion.p>

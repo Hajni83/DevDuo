@@ -2,18 +2,25 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ExternalLink, Globe, Link2 } from "lucide-react";
-import { useLanguage } from "@/lib/LanguageContext";
+import Link from "next/link";
+import { useDictionary, useHome } from "@/lib/i18n/DictionaryProvider";
+import { caseStudyRouteKey, caseStudySlugs, pathFor } from "@/lib/i18n/routes";
 
 export default function Portfolio() {
-  const { t } = useLanguage();
+  const { locale } = useDictionary();
+  const t = useHome();
 
-  const projects = t.portfolio.projects.map((project, i) => ({
-    ...project,
-    image: i === 0 ? "/portfolio/vibevaults.png" : "/portfolio/tar.png",
-    tags: i === 0 ? ["Next.js", "Typescript", "Tailwindcss"] : ["Next.js", "TypeScript", "Tailwind CSS"],
-    link: i === 0 ? "https://www.vibe-vaults.com/" : "https://www.tarengineering.hu/",
-  }));
+  // A kártyák a saját case study oldalra visznek, nem közvetlenül a külső oldalra.
+  const projects = t.portfolio.projects.map((project, i) => {
+    const slug = caseStudySlugs[i];
+
+    return {
+      ...project,
+      image: i === 0 ? "/portfolio/vibevaults.png" : "/portfolio/tar.png",
+      tags: i === 0 ? ["Next.js", "Typescript", "Tailwindcss"] : ["Next.js", "TypeScript", "Tailwind CSS"],
+      link: pathFor(caseStudyRouteKey[slug], locale),
+    };
+  });
 
   return (
     <section id="portfolio" className="py-24 relative">
@@ -24,7 +31,7 @@ export default function Portfolio() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="text-accent-secondary font-bold tracking-widest uppercase text-sm mb-4 md:text-center lg:text-left"
+              className="text-accent-secondary-text font-bold tracking-widest uppercase text-sm mb-4 md:text-center lg:text-left"
             >
               {t.portfolio.badge}
             </motion.p>
@@ -35,7 +42,7 @@ export default function Portfolio() {
               transition={{ delay: 0.1 }}
               className="text-4xl md:text-5xl font-black text-slate-900 md:text-center lg:text-left"
             >
-              {t.portfolio.title_part1} <span className="text-slate-400">{t.portfolio.title_accent}</span>
+              {t.portfolio.title_part1} <span className="text-slate-500">{t.portfolio.title_accent}</span>
             </motion.h2>
           </div>
           <motion.p
@@ -58,10 +65,8 @@ export default function Portfolio() {
               transition={{ delay: i * 0.2 }}
               className="group relative"
             >
-              <a 
+              <Link
                 href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="block relative aspect-[16/10] overflow-hidden rounded-3xl bg-white border border-black/5 mb-6 group-hover:border-accent-primary/20 transition-all shadow-md group-hover:shadow-xl cursor-pointer"
               >
                 <Image
@@ -81,15 +86,20 @@ export default function Portfolio() {
                     ))}
                   </div>
                 </div>
-              </a>
+              </Link>
 
               <div className="flex justify-between items-start">
                 <div>
-                  <span className={`text-xs font-bold uppercase tracking-widest mb-2 block ${i % 2 === 0 ? 'text-accent-primary' : 'text-accent-secondary'}`}>
+                  <span className={`text-xs font-bold uppercase tracking-widest mb-2 block ${i % 2 === 0 ? 'text-accent-primary-text' : 'text-accent-secondary-text'}`}>
                     {project.category}
                   </span>
-                  <h3 className="text-2xl font-bold mb-3 group-hover:text-accent-primary transition-colors text-slate-900">
-                    {project.title}
+                  <h3 className="text-2xl font-bold mb-3 text-slate-900">
+                    <Link
+                      href={project.link}
+                      className="group-hover:text-accent-primary-text transition-colors"
+                    >
+                      {project.title}
+                    </Link>
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed max-w-sm">
                     {project.description}

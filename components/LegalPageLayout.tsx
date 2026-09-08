@@ -1,19 +1,14 @@
-"use client";
-
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import React from "react";
+import type { LegalSection } from "@/lib/i18n/types";
 
-type Section = {
-  title: string;
-  content?: string[];
-  list?: string[];
-};
-
+// Szerver komponens: nincs benne hook, így a jogi szöveg nem kerül bele a
+// kliensoldali adatcsomagba, csak a kész HTML.
 type LegalPageProps = {
   title: string;
   lastUpdated: string;
-  sections: Section[];
+  sections: LegalSection[];
 };
 
 export default function LegalPageLayout({ title, lastUpdated, sections }: LegalPageProps) {

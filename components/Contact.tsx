@@ -2,18 +2,34 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
+import { Send, CheckCircle, AlertCircle, Loader2, ChevronDown } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
-import { useLanguage } from "@/lib/LanguageContext";
+import { useDictionary, useHome } from "@/lib/i18n/DictionaryProvider";
+import { pathFor } from "@/lib/i18n/routes";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function Contact() {
-  const { t } = useLanguage();
+  const { locale } = useDictionary();
+  const t = useHome();
 
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
+
+  // A szerver hibakódot ad vissza, a szöveget a kliens választja ki a szótárból,
+  // így a hibaüzenet is az oldal nyelvén jelenik meg.
+  const errorText = (code: unknown) => {
+    const messages = t.contact.errors;
+    switch (code) {
+      case "missing_fields":
+        return messages.missing_fields;
+      case "send_failed":
+        return messages.send_failed;
+      default:
+        return messages.server_error;
+    }
+  };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -33,14 +49,14 @@ export default function Contact() {
       const data = await res.json();
 
       if (!res.ok) {
-        setErrorMsg(data.error || "Hiba történt. Kérjük, próbáld újra.");
+        setErrorMsg(errorText(data?.error));
         setStatus("error");
       } else {
         setStatus("success");
         setForm({ name: "", email: "", subject: "", message: "" });
       }
     } catch {
-      setErrorMsg("Hálózati hiba. Kérjük, próbáld újra.");
+      setErrorMsg(t.contact.errors.network);
       setStatus("error");
     }
   };
@@ -54,12 +70,12 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <p className="text-accent-secondary font-bold tracking-widest uppercase text-sm mb-4 md:text-center lg:text-left">
+            <p className="text-accent-secondary-text font-bold tracking-widest uppercase text-sm mb-4 md:text-center lg:text-left">
               {t.contact.badge}
             </p>
             <h2 className="text-4xl md:text-5xl font-black mb-8 leading-tight text-slate-900 md:text-center lg:text-left">
               {t.contact.title_part1} <br />
-              <span className="text-slate-400">{t.contact.title_accent}</span>
+              <span className="text-slate-500">{t.contact.title_accent}</span>
             </h2>
             <p className="text-lg text-slate-600 mb-12 leading-relaxed max-w-md md:text-center lg:text-left md:max-w-none lg:max-w-md">
               {t.contact.description}
@@ -73,12 +89,12 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="relative flex-shrink-0"
-                  title="LinkedIn"
+                  title={t.contact.linkedin_label}
                 >
                   <div className="w-16 h-20 rounded-2xl overflow-hidden border-2 border-accent-secondary/20 hover:border-accent-secondary transition-all shadow-sm">
                     <Image
                       src="/avatars/avatar.png"
-                      alt="Maró Hajnalka - Kapcsolat"
+                      alt={t.contact.avatar_alt_first}
                       width={64}
                       height={64}
                       quality={95}
@@ -90,8 +106,8 @@ export default function Contact() {
                   </span>
                 </a>
                 <div className="flex flex-col">
-                  <span className="text-xs font-bold text-accent-secondary uppercase tracking-widest mb-1">Írj nekem</span>
-                  <a href="mailto:hajnalka@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-secondary transition-colors break-all">hajnalka@devduo.eu</a>
+                  <span className="text-xs font-bold text-accent-secondary-text uppercase tracking-widest mb-1">{t.contact.write_to_first}</span>
+                  <a href="mailto:hajnalka@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-secondary-text transition-colors break-all">hajnalka@devduo.eu</a>
                 </div>
               </div>
               {/* Jocó */}
@@ -101,12 +117,12 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="relative flex-shrink-0"
-                  title="LinkedIn"
+                  title={t.contact.linkedin_label}
                 >
                   <div className="w-16 h-20 rounded-2xl overflow-hidden border-2 border-accent-primary/20 hover:border-accent-primary transition-all shadow-sm">
                     <Image
                       src="/avatars/Jocó.png"
-                      alt="Tar József - Kapcsolat"
+                      alt={t.contact.avatar_alt_second}
                       width={64}
                       height={64}
                       quality={95}
@@ -118,8 +134,8 @@ export default function Contact() {
                   </span>
                 </a>
                 <div className="flex flex-col">
-                  <span className="text-xs font-bold text-accent-primary uppercase tracking-widest mb-1">Vagy nekem</span>
-                  <a href="mailto:jozsef@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-primary transition-colors break-all">jozsef@devduo.eu</a>
+                  <span className="text-xs font-bold text-accent-primary-text uppercase tracking-widest mb-1">{t.contact.write_to_second}</span>
+                  <a href="mailto:jozsef@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors break-all">jozsef@devduo.eu</a>
                 </div>
               </div>
 
@@ -141,74 +157,88 @@ export default function Contact() {
                 animate={{ opacity: 1, scale: 1 }}
                 className="flex flex-col items-center justify-center text-center py-12 relative z-10"
               >
-                <CheckCircle className="w-16 h-16 text-green-500 mb-4" />
-                <h3 className="text-2xl font-black text-slate-900 mb-2">Elküldve!</h3>
-                <p className="text-slate-600 mb-6">Köszönjük az üzeneted! Hamarosan felvesszük veled a kapcsolatot.</p>
+                <CheckCircle className="w-16 h-16 text-green-500 mb-4" aria-hidden="true" />
+                <h3 className="text-2xl font-black text-slate-900 mb-2">{t.contact.success.title}</h3>
+                <p className="text-slate-600 mb-6">{t.contact.success.body}</p>
                 <button
                   onClick={() => setStatus("idle")}
                   className="px-6 py-3 bg-accent-primary text-white font-bold rounded-xl hover:bg-accent-primary/90 transition-colors"
                 >
-                  Új üzenet küldése
+                  {t.contact.success.again}
                 </button>
               </motion.div>
             ) : (
               <form className="space-y-6 relative z-10" onSubmit={handleSubmit}>
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.name}</label>
+                    <label htmlFor="contact-name" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.name}</label>
                     <input
                       type="text"
+                      id="contact-name"
                       name="name"
                       value={form.name}
                       onChange={handleChange}
                       required
-                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-accent-primary transition-colors placeholder:text-slate-400"
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400"
                     />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.email}</label>
+                    <label htmlFor="contact-email" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.email}</label>
                     <input
                       type="email"
+                      id="contact-email"
                       name="email"
                       value={form.email}
                       onChange={handleChange}
                       required
-                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-accent-primary transition-colors placeholder:text-slate-400"
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.subject}</label>
-                  <select
-                    name="subject"
-                    value={form.subject}
-                    onChange={handleChange}
-                    required
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-accent-primary transition-colors appearance-none"
-                  >
-                    <option value="">{t.contact.form.choose}</option>
-                    {t.contact.form.options.map((opt) => (
-                      <option key={opt}>{opt}</option>
-                    ))}
-                  </select>
+                  <label htmlFor="contact-subject" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.subject}</label>
+                  {/* appearance-none miatt a natív nyíl eltűnik, ezért saját jelzést teszünk be. */}
+                  <div className="relative">
+                    <select
+                      id="contact-subject"
+                      name="subject"
+                      value={form.subject}
+                      onChange={handleChange}
+                      required
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-11 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text appearance-none"
+                    >
+                      <option value="">{t.contact.form.choose}</option>
+                      {t.contact.form.options.map((opt) => (
+                        <option key={opt}>{opt}</option>
+                      ))}
+                    </select>
+                    <ChevronDown
+                      className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-500"
+                      aria-hidden="true"
+                    />
+                  </div>
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.message}</label>
+                  <label htmlFor="contact-message" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.message}</label>
                   <textarea
+                    id="contact-message"
                     name="message"
                     value={form.message}
                     onChange={handleChange}
                     required
                     rows={4}
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-accent-primary transition-colors placeholder:text-slate-400 resize-none"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400 resize-none"
                   />
                 </div>
 
                 {status === "error" && (
-                  <div className="flex items-center space-x-2 p-3 bg-red-50 border border-red-200 rounded-xl text-red-700 text-sm">
-                    <AlertCircle className="w-4 h-4 flex-shrink-0" />
+                  <div
+                    role="alert"
+                    className="flex items-center space-x-2 p-3 bg-red-50 border border-red-200 rounded-xl text-red-700 text-sm"
+                  >
+                    <AlertCircle className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
                     <span>{errorMsg}</span>
                   </div>
                 )}
@@ -216,8 +246,8 @@ export default function Contact() {
                 <p className="text-xs text-slate-500 leading-relaxed">
                   {t.contact.form.privacy_notice_before}
                   <Link
-                    href="/privacy-policy"
-                    className="font-semibold text-accent-primary hover:underline"
+                    href={pathFor("privacy_policy", locale)}
+                    className="font-semibold text-accent-primary-text hover:underline"
                   >
                     {t.contact.form.privacy_notice_link}
                   </Link>
@@ -231,8 +261,8 @@ export default function Contact() {
                 >
                   {status === "loading" ? (
                     <>
-                      <Loader2 className="w-5 h-5 animate-spin" />
-                      <span>Küldés...</span>
+                      <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
+                      <span>{t.contact.form.sending}</span>
                     </>
                   ) : (
                     <>
