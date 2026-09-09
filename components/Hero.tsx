@@ -14,7 +14,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] glow-effect opacity-50 animate-pulse" />
         <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] glow-effect opacity-30 animate-pulse delay-700" />
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-5" />
+        <div className="absolute inset-0 bg-[url('/textures/noise.svg')] opacity-5" />
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 w-full">

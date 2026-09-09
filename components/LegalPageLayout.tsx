@@ -66,7 +66,7 @@ export default function LegalPageLayout({ title, lastUpdated, sections }: LegalP
       <Footer />
       
       {/* Subtle global background noise/grid if needed */}
-      <div className="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]" />
+      <div className="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03] bg-[url('/textures/carbon-fibre.png')]" />
     </main>
   );
 }

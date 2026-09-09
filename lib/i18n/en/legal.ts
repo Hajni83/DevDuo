@@ -16,6 +16,7 @@ export const enLegal: LegalDictionary = {
         title: "2. Contact",
         content: [
           "E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu",
+          "The Service Provider has no business telephone number and therefore cannot give a telephone contact. Contact is made at the e-mail addresses above or at the postal address given in Section 1.",
           "At the hajnalka@devduo.eu address, Hajnalka Maró acts as a contributor, in the name and on behalf of the Service Provider.",
           "We answer enquiries on working days, during business hours. Written complaints receive a reasoned response within 30 days; the details are set out in Section 18 of the Terms and Conditions."
         ]
@@ -38,7 +39,7 @@ export const enLegal: LegalDictionary = {
       },
       {
         title: "6. Related Documents",
-        content: ["Privacy Policy: https://devduo.eu/privacy-policy<br />Terms and Conditions: https://devduo.eu/terms-of-service<br />Both documents are also reachable from the navigation menu in the footer of every page."]
+        content: ["Privacy Policy: https://devduo.eu/en/privacy-policy<br />Terms and Conditions: https://devduo.eu/en/terms-of-service<br />Both documents are also reachable from the navigation menu in the footer of every page."]
       }
     ]
   },
@@ -51,8 +52,10 @@ export const enLegal: LegalDictionary = {
         content: [
           "The devduo.eu website (the Website) and the services presented on it are provided under the DEV DUO brand name by the following sole trader:",
           "Name: József Tar, sole trader (egyéni vállalkozó)<br />Registered seat and postal address: Zápolya utca 16. 1. a., 2120 Dunakeszi, Hungary<br />Tax number: 91621728-1-33<br />Registration number: 61558557<br />Registering authority: Ministry of the Interior of Hungary, register of sole traders<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu<br />Hosting provider: Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, United States)",
+          "The Service Provider has no business telephone number and therefore cannot give a telephone contact. All contact – including pre-contractual discussions, the submission of complaints and the giving of a withdrawal notice – is made at the e-mail addresses above or at the postal address above.",
           "DEV DUO is not a separate legal entity; it is a brand name used by the sole trader identified above. At the hajnalka@devduo.eu address shown on the Website, Hajnalka Maró acts as a contributor, in the name and on behalf of the Service Provider.",
-          "The Service Provider conducts its business in Hungarian. The language of contracts is Hungarian; this English version of the Terms is provided for information only, and in the event of any discrepancy the Hungarian text prevails."
+          "The Service Provider conducts its business in Hungarian. The language of contracts is Hungarian; this English version of the Terms is provided for information only, and in the event of any discrepancy the Hungarian text prevails.",
+          "The preceding paragraph does not apply as against a Client qualifying as a Consumer where the Service Provider approached them in English and the contract was concluded in English. In that case this English version of the Terms is as binding on the Consumer as the Hungarian version, and in the event of a discrepancy between the two texts the provision more favourable to the Consumer prevails."
         ]
       },
       {
@@ -97,7 +100,9 @@ export const enLegal: LegalDictionary = {
           "Services cannot be ordered directly through the Website. Completing the contact form or sending an e-mail constitutes a request for a quotation and does not create a contract.",
           "On the basis of the request, and following further discussion where necessary, the Service Provider issues a written quotation setting out the subject matter and scope of the service, the fee, the payment schedule and the expected deadline. The quotation is valid for the period stated in it, or, failing that, for 30 days from its issue.",
           "The contract is concluded upon the Client's express written acceptance of the quotation. Statements made by the parties by e-mail are deemed to be in writing.",
-          "The Service Provider is entitled to refuse to issue a quotation or to enter into a contract without giving reasons, in particular for lack of capacity, or where the order would be unlawful or would harm the Service Provider's reputation."
+          "The Service Provider is entitled to refuse to issue a quotation or to enter into a contract without giving reasons, in particular for lack of capacity, or where the order would be unlawful or would harm the Service Provider's reputation.",
+          "These Terms become part of the contract upon acceptance of the quotation. The Service Provider states the location of the Terms in the quotation (https://devduo.eu/en/terms-of-service) and makes them available for review and storage. By accepting the quotation, the Client declares that it has reviewed the Terms and accepts their provisions.",
+          "Having regard to Section 6:78(2) of the Hungarian Civil Code, the Service Provider draws the Client's attention separately and expressly, in the quotation, to those provisions which depart materially from usual contractual practice. These are in particular: the licence passing only upon payment of the entire fee (Section 9), the tacit acceptance of delivered work (Section 8), the cap on liability for damages where the Client is a Business (Section 14), and the right to present the work as a reference in direct engagements (Section 10). Those provisions become part of the contract only where the Client has expressly accepted them following that notice."
         ]
       },
       {
@@ -109,7 +114,7 @@ export const enLegal: LegalDictionary = {
           "The Service Provider may request an advance payment of up to 50% of the fee upon conclusion of the contract, and begins work once the advance has been received. Unless agreed otherwise, the remaining fee is due upon handover. For longer projects the parties may agree on scheduled payments tied to partial performance.",
           "Unless agreed otherwise, invoices are payable within 8 days of issue. Payment is made by bank transfer.",
           "In the event of late payment the Service Provider is entitled to default interest under the Hungarian Civil Code. Where the Client is a Business, the rate of default interest is the central bank base rate in force on the first day of the calendar half-year affected by the delay, increased by eight percentage points, and the Service Provider is further entitled to the flat-rate recovery fee equivalent to EUR 40 under the applicable Hungarian act.",
-          "Where payment is more than 30 days overdue, the Service Provider is entitled to suspend work until the arrears are settled, having given the Client prior written notice. The Service Provider is not liable for delays resulting from such suspension.",
+          "Where payment is more than 30 days overdue, the Service Provider is entitled to suspend work until the arrears are settled, having given the Client prior written notice. The Service Provider is not liable for delays resulting from such suspension. Suspension means the pausing of further performance only: the Service Provider does not withdraw or render inaccessible any source code, accounts or access credentials already handed over to the Client.",
           "Modifications and additional work requested by the Client after the quotation has been accepted are carried out for a separate fee, on the basis of prior written agreement."
         ]
       },
@@ -117,6 +122,8 @@ export const enLegal: LegalDictionary = {
         title: "7. Performance and the Client's Cooperation",
         content: [
           "The Service Provider performs the service by the deadline set out in the quotation, professionally and in accordance with the standards of the profession.",
+          "Unless agreed otherwise, the Service Provider schedules delivery in two-week cycles and, at the end of each cycle, makes a working, testable state available to the Client. The specific delivery schedule, the development capacity committed to the project and the lead time for starting the work are set out in the quotation.",
+          "Where it becomes foreseeable to the Service Provider that performance will slip by more than 20% against the estimate given in the quotation, it informs the Client in writing without delay, at the time this becomes apparent, stating the reason for the slippage and the expected new deadline. Giving such notice does not release the Service Provider from the other legal consequences of delay.",
           "Performance is conditional on the Client's continuous cooperation. The Client must provide the necessary materials (texts, images, logo, brand elements, access credentials) in the agreed form and by the agreed deadline, and must give substantive feedback on the Service Provider's questions and on work in progress within a reasonable time, and in any event within 5 working days.",
           "If the Client fulfils these obligations late, the deadline for performance is automatically extended by the period of the delay. The Service Provider is not liable for the resulting delay.",
           "If the Client fails to give feedback for more than 30 days and does not respond to the Service Provider's written reminder, the Service Provider is entitled to suspend the project and to invoice the proportionate fee for the work performed up to that point. If the project is resumed, the Service Provider reschedules the work according to its then-current capacity.",
@@ -128,6 +135,7 @@ export const enLegal: LegalDictionary = {
         content: [
           "The Service Provider hands over the completed work in writing for testing. The Client must examine it within 8 days of handover and report any defects or omissions in writing, item by item.",
           "If the Client raises no objection within this period, or puts the completed work into live use, performance is deemed accepted.",
+          "Where the Client is a Consumer, the preceding paragraph applies with the difference that the Consumer's mere silence does not in itself constitute acceptance of performance. As against a Consumer, performance is deemed accepted where the Consumer expressly accepts it or puts the completed work into live use. On handover, the Service Provider draws the Consumer's attention in writing to the 8-day examination period.",
           "The Service Provider remedies reported defects falling within the subject matter of the contract free of charge. Modifications going beyond the original order and formulated as new requirements do not constitute defects and are treated as additional work under Section 6."
         ]
       },
@@ -136,6 +144,8 @@ export const enLegal: LegalDictionary = {
         content: [
           "Works created by the Service Provider – in particular source code, graphic designs and brand elements – are protected under Hungarian Act LXXVI of 1999 on Copyright. The author's moral rights are inalienable and do not transfer.",
           "Upon payment in full of the entire fee due under the contract, the Client acquires an indefinite licence, without territorial restriction, to use the completed work for the purpose set out in the contract. Until the fee is paid, no licence passes; for that period the Service Provider grants a revocable, temporary right of use for the purposes of testing and approval.",
+          "Having regard to Section 47(1) of Hungarian Act LXXVI of 1999 on Copyright, the licence expressly extends to the adaptation and further development of the work, including the Client engaging a third party to carry out that adaptation or further development. The Service Provider stipulates no exclusivity: its involvement is not required for further development, and the Client may switch to another developer at any time.",
+          "The handover of the source code and the passing of the licence are independent of each other. At the Client's request the Service Provider hands over the source code, together with the documentation needed to operate the system, at any time during the work, or keeps it continuously available in a version control repository designated by the Client; this does not in itself mean that the licence has passed, which remains governed by the paragraphs above. The Service Provider does not refuse or withdraw the handover of source code, accounts or access credentials in order to enforce payment of the fee; the consequences of late payment are governed by Section 6.",
           "Where the parties expressly so agree, the Service Provider may assign the economic rights in the software in full and on an exclusive basis to the Client; this requires an express stipulation to that effect in the individual contract and payment of the fee specified therein.",
           "The completed work may contain third-party components (open-source libraries, fonts, stock photographs, plugins). These are governed by the licence terms of the relevant rightholder, which the Client must observe. The Service Provider provides a list of the components used on request.",
           "The Service Provider reserves the right to reuse in other projects the general technical solutions, frameworks and reusable code fragments employed in the works it creates, provided that these do not contain the Client's individual content, branding or business secrets."
@@ -161,7 +171,7 @@ export const enLegal: LegalDictionary = {
         title: "12. Warranty and Defective Performance",
         content: [
           "The Service Provider performs defectively if, at the time of performance, the service does not meet the requirements set out in the contract or in legislation.",
-          "For 6 months from handover, the Service Provider remedies free of charge any operational defects attributable to it in the solution it has created. This obligation does not extend to defects caused by modification by the Client or a third party, by improper use, by a change in or discontinuation of a third-party service, by the Client's failure to update the runtime environment or the components used, or by external attack.",
+          "For 6 months from handover, the Service Provider remedies free of charge any operational defects attributable to it in the solution it has created. This is a voluntary additional commitment by the Service Provider: it does not limit, extinguish or shorten the time limit for the warranty rights and other rights conferred on the Client by law, but applies in addition to and on top of them. After those 6 months, the Client may continue to enforce its warranty rights within the period set out in the last paragraph of this Section. This obligation does not extend to defects caused by modification by the Client or a third party, by improper use, by a change in or discontinuation of a third-party service, by the Client's failure to update the runtime environment or the components used, or by external attack.",
           "The Service Provider does not warrant that the service will operate without interruption or error on every possible device and browser; the range of supported browsers and devices is set out in the quotation. The Service Provider gives no guarantee as to business results, any particular search engine ranking or any specific number of visitors.",
           "The limitation period for warranty claims is determined by the Hungarian Civil Code: 2 years from performance where the Client is a Consumer, and 1 year otherwise."
         ]
@@ -213,7 +223,9 @@ export const enLegal: LegalDictionary = {
           "Commencement of performance within the withdrawal period: if the Consumer expressly requests that the Service Provider begin performance before the withdrawal period expires, and the Service Provider records that request in writing, then on withdrawal the Consumer must reimburse the Service Provider for the value of the services proportionately performed up to the communication of the withdrawal.",
           "Loss of the right of withdrawal: under Section 29(1)(a) of Government Decree 45/2014 (II. 26.), the Consumer may not exercise the right of withdrawal after the service has been performed in full, where performance began with the Consumer's express prior consent and the Consumer acknowledged that they would lose the right of withdrawal once the service had been performed in full. The Service Provider informs the Consumer of this separately and in writing upon conclusion of the contract.",
           "Settlement: on withdrawal, the Service Provider refunds the amount paid by the Consumer, less the proportionate fee, without delay and in any event within 14 days, using the same means of payment as that used by the Consumer.",
-          "As against a Consumer Client, the Service Provider neither excludes nor limits the warranty and damages liability mandatorily prescribed by law. No provision of these Terms may be interpreted as depriving the Consumer of rights conferred on them by law."
+          "As against a Consumer Client, the Service Provider neither excludes nor limits the warranty and damages liability mandatorily prescribed by law. No provision of these Terms may be interpreted as depriving the Consumer of rights conferred on them by law.",
+          "Model withdrawal/termination form (as set out in Annex 2 to Government Decree 45/2014 (II. 26.)). The Consumer may exercise the right of withdrawal using the form below, but its use is not mandatory: withdrawal may also be communicated by any other clear statement to that effect.",
+          "To: József Tar, sole trader, Zápolya utca 16. 1. a., 2120 Dunakeszi, Hungary, e-mail: jozsef@devduo.eu<br />I/We hereby give notice that I/we withdraw from my/our contract for the provision of the following service: ...........................................<br />Date of conclusion of the contract: ...........................................<br />Name of consumer(s): ...........................................<br />Address of consumer(s): ...........................................<br />Signature of consumer(s) (only if this form is notified on paper): ...........................................<br />Date: ..........................................."
         ]
       },
       {
@@ -221,14 +233,20 @@ export const enLegal: LegalDictionary = {
         content: [
           "The Client may submit complaints concerning the service to the Service Provider's e-mail or postal address given in Section 1. The Service Provider investigates the complaint and provides a reasoned written response within 30 days.",
           "If the complaint is rejected, a Consumer Client may turn to the following forums:",
-          "Conciliation board (for disputes concerning the quality and performance of the contract; the procedure is free of charge):<br />Pest County Conciliation Board (Pest Vármegyei Békéltető Testület)<br />Address: Balassi Bálint utca 25. IV/2, 1055 Budapest, Hungary<br />Postal address: 1364 Budapest, Pf. 81, Hungary<br />E-mail: pmbekelteto@pmkik.hu<br />The Consumer may also turn to the conciliation board competent for their place of residence or stay. The Service Provider is under a duty to cooperate in conciliation board proceedings.",
+          "Conciliation board (for disputes concerning the quality and performance of the contract; the procedure is free of charge):<br />Pest County Conciliation Board (Pest Vármegyei Békéltető Testület), operated by the Pest County and Érd Chamber of Commerce and Industry<br />Registered seat and postal address: Balassi Bálint utca 25. IV/2, 1055 Budapest, Hungary<br />Phone: +36 1 792 7881<br />E-mail: pmbekelteto@pmkik.hu<br />Website: https://panaszrendezes.hu<br />The Consumer may also turn to the conciliation board competent for their place of residence or stay. The Service Provider is under a duty to cooperate in conciliation board proceedings.",
           "Consumer protection authority: consumer protection functions are carried out by the metropolitan and county government offices. Contact details for the competent office are available at https://www.kormanyhivatalok.hu.",
           "The Client may also enforce its claims before the courts. Disputes fall to be decided by the court having jurisdiction and competence under the Hungarian Code of Civil Procedure."
         ]
       },
       {
         title: "19. Data Processing",
-        content: ["The Service Provider processes personal data coming to its knowledge in the course of performing the contract in accordance with applicable data protection law. The details of the processing – the identity of the controller, the categories of data, the purposes, the legal bases, the retention periods, the processors engaged and the rights of data subjects – are set out in the Privacy Policy available on the Website, which forms an integral annex to these Terms."]
+        content: [
+          "The Service Provider processes personal data coming to its knowledge in the course of performing the contract in accordance with applicable data protection law. The details of the processing – the identity of the controller, the categories of data, the purposes, the legal bases, the retention periods, the processors engaged and the rights of data subjects – are set out in the Privacy Policy available on the Website, which forms an integral annex to these Terms.",
+          "Where, in the course of performance, the Service Provider gains access to personal data in respect of which the controller is the Client or the End Client, the Service Provider qualifies as a processor within the meaning of Article 4(8) GDPR. This situation typically arises in agency engagements and in work carried out on an existing system.",
+          "In such cases the parties conclude a data processing agreement under Article 28 GDPR before work starts. Without one, the Service Provider does not begin any work that involves access to live personal data.",
+          "As a processor, the Service Provider processes personal data solely on the controller's documented instructions, does not use it for its own purposes, engages a further processor only with the controller's prior written authorisation, binds the persons authorised to access the data to confidentiality, and, on termination of the contract, deletes or returns the data at the controller's choice.",
+          "For development and testing purposes the Service Provider asks primarily for anonymised or pseudonymised data to be made available. Work on live data is undertaken only where the nature of the task makes it unavoidable."
+        ]
       },
       {
         title: "20. Force Majeure and Amendment of the Terms",
@@ -269,7 +287,8 @@ export const enLegal: LegalDictionary = {
         title: "2. Purpose and Scope of This Notice",
         content: [
           "This notice has been prepared in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council (GDPR) and Hungarian Act CXII of 2011 on Informational Self-Determination and Freedom of Information.",
-          "It covers visits to the Website, use of the contact form available on the Website, e-mail correspondence with the controller, and the contractual relationship with clients. It does not cover the processing carried out by external websites linked from the Website (for example LinkedIn)."
+          "It covers visits to the Website, use of the contact form available on the Website, e-mail correspondence with the controller, and the contractual relationship with clients. It does not cover the processing carried out by external websites linked from the Website (for example LinkedIn).",
+          "This notice describes the processing operations in respect of which the person identified in Section 1 qualifies as the controller. In agency (white label) engagements and in work carried out on an existing system, the controller is normally the client or the client's own customer, and the person identified in Section 1 acts as a processor. That situation is covered by Section 4.5, and the details are governed not by this notice but by the data processing agreement concluded between the parties."
         ]
       },
       {
@@ -312,7 +331,17 @@ export const enLegal: LegalDictionary = {
           "Data processed: the device's IP address, the time of the request, the page requested, the HTTP response code, the browser and operating system type (user agent), and the referring page.",
           "Purpose: ensuring the secure and uninterrupted operation of the Website, and detecting and remedying malfunctions and abuse (such as automated attacks).",
           "Legal basis: the legitimate interest under Article 6(1)(f) GDPR in the operational security of the Website and the protection of the IT system. The controller has assessed this legitimate interest and concluded that the processing is proportionate to the rights of data subjects, as the data involved is minimal and is not used for profiling or for identifying individuals.",
-          "Retention: log files are stored in the hosting provider's systems, typically for no more than 30 days, after which they are deleted automatically. The controller accesses this data only on an ad hoc basis for troubleshooting."
+          "Retention: log files are stored in the hosting provider's systems for the retention period applicable to the service plan used, after which they are deleted automatically. That period is currently no more than 30 days, but depending on the provider's plan in force it may be considerably shorter – as little as a few hours. The controller accesses this data only on an ad hoc basis for troubleshooting."
+        ]
+      },
+      {
+        title: "4.5. Processing in Agency Engagements and in Work on Existing Systems",
+        content: [
+          "This section describes a situation different from those above. In agency (white label) engagements, and where we carry out development or bug fixing on a system already in operation, we may gain access to personal data processed by the client or by the client's own customer. In those cases we do not decide on the purposes and means of the processing, and therefore we qualify not as a controller but as a processor within the meaning of Article 4(8) GDPR.",
+          "In such cases the controller is the client or the client's own customer. It is they who provide information to data subjects and who satisfy data subject requests. If such a request reaches us, we forward it to the controller and take no action on our own.",
+          "Before work starts we conclude a data processing agreement under Article 28 GDPR. Without one we do not begin any work that involves access to live personal data.",
+          "As a processor we process the data solely on the controller's documented instructions, do not use it for our own purposes, engage a further processor only with the controller's prior written authorisation, bind the persons authorised to access the data to confidentiality, and at the end of the engagement delete or return the data at the controller's choice.",
+          "For development and testing we ask primarily for anonymised or pseudonymised data to be made available. We work on live data only where the nature of the task makes it unavoidable."
         ]
       },
       {
@@ -337,8 +366,10 @@ export const enLegal: LegalDictionary = {
         title: "7. Transfers to Third Countries",
         content: [
           "Of the processors listed in Section 6, Vercel Inc. and Resend, Inc. are established in the United States, so using their services involves a transfer of personal data outside the European Union, to a third country.",
-          "These transfers take place with the safeguards required by Chapter V GDPR: on the basis of the European Commission's adequacy decision of 10 July 2023 concerning the EU–US Data Privacy Framework, or, where a given provider is not certified under that framework, on the basis of the Standard Contractual Clauses adopted by the European Commission, together with supplementary technical and organisational measures.",
-          "Zoho Corporation B.V. is established in the European Union (Netherlands); the controller uses the e-mail service through its European Union data centre.",
+          "These transfers take place with the safeguards required by Chapter V GDPR, as follows:",
+          "Vercel Inc.: the transfer is based on the Standard Contractual Clauses adopted by the European Commission (Commission Implementing Decision 2021/914), as incorporated into Vercel's data processing addendum. Vercel Inc. is in addition a certified participant in the EU–US Data Privacy Framework, in respect of which the European Commission adopted an adequacy decision on 10 July 2023.",
+          "Resend, Inc.: the transfer is based on the Standard Contractual Clauses incorporated into Resend's data processing addendum, supplemented by Resend's participation in the EU–US Data Privacy Framework. Resend stores the content of messages passing through its system and the associated delivery logs in the United States; selecting a European sending region affects routing only, not the place of storage.",
+          "Zoho Corporation B.V.: the controller uses the service through a contracting party established within the European Union (the Netherlands) and through a European Union data centre, so this service does not involve a transfer to a third country.",
           "Further information about the safeguards applied, and a copy of the Standard Contractual Clauses, may be requested using the contact details in Section 1."
         ]
       },

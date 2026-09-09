@@ -41,7 +41,7 @@ export default function HomePage({
         <Footer />
 
         {/* Subtle global background noise/grid if needed, already handled in Hero but can be global */}
-        <div className="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]" />
+        <div className="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03] bg-[url('/textures/carbon-fibre.png')]" />
       </main>
     </HomeProvider>
   );
