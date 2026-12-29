@@ -31,7 +31,7 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "4. Tárhelyszolgáltató",
-        content: ["Vercel Inc.<br />440 N Barranca Ave #4133, Covina, CA 91723, Amerikai Egyesült Államok<br />Weboldal: https://vercel.com"]
+        content: ["Netlify, Inc.<br />101 2nd Street, San Francisco, CA 94105, Amerikai Egyesült Államok<br />Weboldal: https://www.netlify.com"]
       },
       {
         title: "5. Szerzői jogok",
@@ -51,7 +51,7 @@ export const huLegal: LegalDictionary = {
         title: "1. A Szolgáltató adatai",
         content: [
           "A devduo.eu weboldalt (a továbbiakban: Weboldal) és a rajta bemutatott szolgáltatásokat a DEV DUO márkanév alatt az alábbi egyéni vállalkozó nyújtja:",
-          "Név: Tar József egyéni vállalkozó<br />Székhely és levelezési cím: 2120 Dunakeszi, Zápolya utca 16. 1. a., Magyarország<br />Adószám: 91621728-1-33<br />Nyilvántartási szám: 61558557<br />Nyilvántartó hatóság: Belügyminisztérium, egyéni vállalkozók nyilvántartása<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu<br />Tárhelyszolgáltató: Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, Amerikai Egyesült Államok)",
+          "Név: Tar József egyéni vállalkozó<br />Székhely és levelezési cím: 2120 Dunakeszi, Zápolya utca 16. 1. a., Magyarország<br />Adószám: 91621728-1-33<br />Nyilvántartási szám: 61558557<br />Nyilvántartó hatóság: Belügyminisztérium, egyéni vállalkozók nyilvántartása<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu<br />Tárhelyszolgáltató: Netlify, Inc. (101 2nd Street, San Francisco, CA 94105, Amerikai Egyesült Államok)",
           "A Szolgáltató üzleti telefonszámmal nem rendelkezik, ezért telefonos elérhetőséget nem tud megadni. A kapcsolattartás – ideértve a szerződéskötést megelőző egyeztetést, a panaszbejelentést és az elállási nyilatkozat megtételét is – a fenti e-mail címeken, illetve a fenti postai címen történik.",
           "A DEV DUO nem önálló jogi személy, hanem a fent megnevezett egyéni vállalkozó által használt márkanév. A Weboldalon feltüntetett hajnalka@devduo.eu címen Maró Hajnalka közreműködőként, a Szolgáltató nevében és megbízásából jár el.",
           "A Szolgáltató tevékenységét magyar nyelven végzi. A szerződések nyelve a magyar; a jelen ÁSZF angol nyelvű változata tájékoztató jellegű, eltérés esetén a magyar szöveg az irányadó.",
@@ -272,7 +272,7 @@ export const huLegal: LegalDictionary = {
   },
   privacy_policy: {
     title: "Adatvédelmi tájékoztató",
-    last_updated: "Utolsó frissítés: 2026. szeptember 3.",
+    last_updated: "Utolsó frissítés: 2026. december 29.",
     sections: [
       {
         title: "1. Az adatkezelő személye és elérhetőségei",
@@ -356,7 +356,7 @@ export const huLegal: LegalDictionary = {
         title: "6. Adatfeldolgozók és a személyes adatok címzettjei",
         content: [
           "Az adatkezelő a személyes adatokat nem adja el, nem adja bérbe, és azokat harmadik személyek részére kizárólag az alábbiakban megjelölt adatfeldolgozók igénybevétele útján, a szolgáltatás nyújtásához szükséges mértékben továbbítja. Az adatfeldolgozók az adatokat kizárólag az adatkezelő írásbeli utasítása szerint kezelhetik, azokat saját céljaikra nem használhatják fel. Valamennyi adatfeldolgozóval a GDPR 28. cikke szerinti adatfeldolgozói szerződés van érvényben.",
-          "Tárhelyszolgáltatás és a Weboldal üzemeltetése:<br />Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, Amerikai Egyesült Államok)<br />Kezelt adatok: a Weboldal kiszolgálásához szükséges technikai naplóadatok, valamint a kapcsolatfelvételi űrlap adatai az e-mail továbbítás pillanatában.",
+          "Tárhelyszolgáltatás és a Weboldal üzemeltetése:<br />Netlify, Inc. (101 2nd Street, San Francisco, CA 94105, Amerikai Egyesült Államok)<br />Kezelt adatok: a Weboldal kiszolgálásához szükséges technikai naplóadatok, valamint a kapcsolatfelvételi űrlap adatai az e-mail továbbítás pillanatában.",
           "E-mail kézbesítési szolgáltatás (a kapcsolatfelvételi űrlap üzeneteinek továbbítása):<br />Resend, Inc. (2093 Philadelphia Pike #1919, Claymont, DE 19703, Amerikai Egyesült Államok)<br />Kezelt adatok: az űrlapon megadott név, e-mail cím, tárgy és üzenet, valamint a kézbesítéssel kapcsolatos technikai adatok.",
           "E-mail postafiók szolgáltatás (a @devduo.eu címek):<br />Zoho Corporation B.V. (Beneluxlaan 4B, 3527 HT Utrecht, Hollandia)<br />Kezelt adatok: a beérkező és kimenő levelezés teljes tartalma, a feladó és címzett adatai.",
           "Ezen felül személyes adat továbbítására kerülhet sor az adatkezelő könyvelője részére a számviteli kötelezettségek teljesítése érdekében, valamint jogszabályi kötelezettség alapján a hatáskörrel rendelkező hatóságok (például adóhatóság, bíróság, nyomozó hatóság) megkeresésére. Az adatkezelő az utóbbi esetekben csak a megkeresésben megjelölt, szükséges mértékű adatot adja ki."
@@ -365,9 +365,9 @@ export const huLegal: LegalDictionary = {
       {
         title: "7. Adattovábbítás harmadik országba",
         content: [
-          "A 6. pontban megjelölt adatfeldolgozók közül a Vercel Inc. és a Resend, Inc. az Amerikai Egyesült Államokban rendelkezik székhellyel, ezért a szolgáltatásaik igénybevétele az Európai Unión kívülre, harmadik országba történő adattovábbítást valósít meg.",
+          "A 6. pontban megjelölt adatfeldolgozók közül a Netlify, Inc. és a Resend, Inc. az Amerikai Egyesült Államokban rendelkezik székhellyel, ezért a szolgáltatásaik igénybevétele az Európai Unión kívülre, harmadik országba történő adattovábbítást valósít meg.",
           "Ezek az adattovábbítások a GDPR V. fejezetének megfelelő garanciák mellett történnek, az alábbiak szerint:",
-          "Vercel Inc.: az adattovábbítás jogalapja a Vercel adatfeldolgozói szerződésébe foglalt, az Európai Bizottság által elfogadott általános szerződési feltételek (Standard Contractual Clauses, a Bizottság 2021/914 végrehajtási határozata). A Vercel Inc. ezen felül tanúsított résztvevője az EU–USA Adatvédelmi Keretnek (EU–US Data Privacy Framework), amelyre nézve az Európai Bizottság 2023. július 10-én megfelelőségi határozatot hozott.",
+          "Netlify, Inc.: a Netlify, Inc. tanúsított résztvevője az EU–USA Adatvédelmi Keretnek (EU–US Data Privacy Framework), amelyre nézve az Európai Bizottság 2023. július 10-én megfelelőségi határozatot hozott; az adattovábbítás jogalapja elsődlegesen ez a határozat. Ha a Keret nem alkalmazható, az adattovábbítás jogalapja a Netlify adatfeldolgozói szerződésébe foglalt, az Európai Bizottság által elfogadott általános szerződési feltételek (Standard Contractual Clauses, a Bizottság 2021/914 végrehajtási határozata).",
           "Resend, Inc.: az adattovábbítás jogalapja a Resend adatfeldolgozói szerződésébe foglalt általános szerződési feltételek, kiegészítve a Resend EU–USA Adatvédelmi Keretben való részvételével. A Resend a rendszerén áthaladó üzenetek tartalmát és a kézbesítési naplókat az Amerikai Egyesült Államokban tárolja; az európai küldési régió választása az útvonalválasztást érinti, a tárolás helyét nem.",
           "Zoho Corporation B.V.: az adatkezelő a szolgáltatást az Európai Unión belüli (hollandiai) szerződéses partnerrel és európai uniós adatközpont igénybevételével használja, ezért e szolgáltatás tekintetében harmadik országba történő adattovábbítás nem valósul meg.",
           "Az alkalmazott garanciákról szóló további tájékoztatást, illetve az általános szerződési feltételek másolatát az érintett az 1. pontban megjelölt elérhetőségeken kérheti."
