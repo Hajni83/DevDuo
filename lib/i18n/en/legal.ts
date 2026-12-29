@@ -348,7 +348,7 @@ export const enLegal: LegalDictionary = {
         title: "5. Cookies and Browser Storage",
         content: [
           "The Website does not use analytics, statistical, marketing or advertising cookies, and does not employ any web analytics service (such as Google Analytics), social media pixel or advertising tracker.",
-          "The Website stores nothing in your browser at all: it uses no cookies and places no entries in your browser's local or session storage. The display language is determined by the page address (URL), which requires no storage of any kind.",
+          "The Website uses no cookies and places no entries in your browser's local or session storage, with one exception: if you hide the “Powered by Netlify” badge shown in the corner of the page, your browser remembers that choice in local storage. This entry stays on your device only, is not used to identify you, and can be deleted at any time in your browser settings. The display language is determined by the page address (URL), which requires no storage of any kind.",
           "Should we introduce analytics or marketing cookies in the future, we would use them only on the basis of your prior, informed consent, provide a consent management interface, and update this notice in advance."
         ]
       },

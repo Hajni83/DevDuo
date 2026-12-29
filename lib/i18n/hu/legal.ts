@@ -348,7 +348,7 @@ export const huLegal: LegalDictionary = {
         title: "5. Sütik (cookie-k) és a böngészőben tárolt adatok",
         content: [
           "A Weboldal nem használ analitikai, statisztikai, marketing- vagy célzott hirdetési célú sütiket, és nem alkalmaz webanalitikai szolgáltatást (például Google Analytics), közösségi média pixelt vagy hirdetési nyomkövetőt sem.",
-          "A Weboldal a böngészőben egyáltalán nem tárol adatot: sem sütit, sem a böngésző helyi tárolójában (localStorage vagy sessionStorage) elhelyezett bejegyzést nem használ. A megjelenítés nyelvét az oldal címe (URL) határozza meg, ehhez semmilyen tárolás nem szükséges.",
+          "A Weboldal sütit nem használ, és a böngésző helyi tárolójában (localStorage vagy sessionStorage) sem helyez el adatot, egyetlen kivétellel: ha Ön elrejti az oldal sarkában megjelenő „Powered by Netlify” jelvényt, a böngészője a helyi tárolóban megjegyzi ezt a választást. Ez a bejegyzés kizárólag az Ön eszközén marad, azonosításra nem szolgál, és a böngésző beállításaiban bármikor törölhető. A megjelenítés nyelvét az oldal címe (URL) határozza meg, ehhez semmilyen tárolás nem szükséges.",
           "Amennyiben a jövőben analitikai vagy marketingcélú sütiket vezetnénk be, azokat kizárólag az Ön előzetes, tájékoztatáson alapuló hozzájárulása alapján, hozzájáruláskezelő felület biztosításával alkalmaznánk, és a jelen tájékoztatót előzetesen módosítanánk."
         ]
       },
