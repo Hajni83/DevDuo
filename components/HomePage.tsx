@@ -32,11 +32,11 @@ export default function HomePage({
         />
         <Navbar />
         <Hero />
-        <About />
         <Services />
         <Process />
-        <Background />
         <Portfolio />
+        <About />
+        <Background />
         <Contact />
         <Footer />
 

@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
 
     const { data, error } = await resend.emails.send({
       from: "DevDuo Studio <info@devduo.eu>",
-      to: ["hajnalka@devduo.eu"],
+      to: ["hajnalka@devduo.eu", "jozsef@devduo.eu"],
       subject: `[DevDuo] ${subject} – ${name}`,
       replyTo:email,
       html,

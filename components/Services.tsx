@@ -1,13 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Layout, Layers, Plug, GitBranch, Server } from "lucide-react";
+import { Bot, Layout, Layers, Plug, GitBranch, Server } from "lucide-react";
 import { useHome } from "@/lib/i18n/DictionaryProvider";
 
 export default function Services() {
   const t = useHome();
 
-  const icons = [Layers, Plug, GitBranch, Layout, Server];
+  const icons = [Bot, Plug, Layers, Layout, GitBranch, Server];
 
   const services = t.services.items.map((item, i) => ({
     ...item,

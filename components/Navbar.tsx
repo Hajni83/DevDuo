@@ -17,10 +17,9 @@ export default function Navbar() {
   const anchor = (hash: string) => (home === "/" ? `/#${hash}` : `${home}#${hash}`);
 
   const navLinks = [
-    { name: shell.nav.agencies, href: pathFor("agencies", locale) },
     { name: shell.nav.services, href: anchor("services") },
-    { name: shell.nav.about, href: anchor("about") },
     { name: shell.nav.portfolio, href: anchor("portfolio") },
+    { name: shell.nav.about, href: anchor("about") },
   ];
 
   useEffect(() => {

@@ -16,7 +16,7 @@ export const huLegal: LegalDictionary = {
         title: "2. Elérhetőség",
         content: [
           "E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu",
-          "A Szolgáltató üzleti telefonszámmal nem rendelkezik, ezért telefonos elérhetőséget nem tud megadni. A kapcsolattartás a fenti e-mail címeken, illetve az 1. pontban megjelölt postai címen történik.",
+          "Telefon: +36 30 596 7363. A kapcsolattartás a fenti e-mail címeken, ezen a telefonszámon, illetve az 1. pontban megjelölt postai címen történik.",
           "A hajnalka@devduo.eu címen Maró Hajnalka közreműködőként, a Szolgáltató nevében és megbízásából jár el.",
           "A megkeresésekre munkanapokon, munkaidőben válaszolunk. Az írásbeli panaszokra 30 napon belül indokolt választ adunk; a részleteket az Általános Szerződési Feltételek 18. pontja tartalmazza."
         ]
@@ -45,14 +45,14 @@ export const huLegal: LegalDictionary = {
   },
   terms_of_service: {
     title: "Általános Szerződési Feltételek",
-    last_updated: "Hatályos: 2026. szeptember 3-tól",
+    last_updated: "Hatályos: 2026. december 29-től",
     sections: [
       {
         title: "1. A Szolgáltató adatai",
         content: [
           "A devduo.eu weboldalt (a továbbiakban: Weboldal) és a rajta bemutatott szolgáltatásokat a DEV DUO márkanév alatt az alábbi egyéni vállalkozó nyújtja:",
           "Név: Tar József egyéni vállalkozó<br />Székhely és levelezési cím: 2120 Dunakeszi, Zápolya utca 16. 1. a., Magyarország<br />Adószám: 91621728-1-33<br />Nyilvántartási szám: 61558557<br />Nyilvántartó hatóság: Belügyminisztérium, egyéni vállalkozók nyilvántartása<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu<br />Tárhelyszolgáltató: Netlify, Inc. (101 2nd Street, San Francisco, CA 94105, Amerikai Egyesült Államok)",
-          "A Szolgáltató üzleti telefonszámmal nem rendelkezik, ezért telefonos elérhetőséget nem tud megadni. A kapcsolattartás – ideértve a szerződéskötést megelőző egyeztetést, a panaszbejelentést és az elállási nyilatkozat megtételét is – a fenti e-mail címeken, illetve a fenti postai címen történik.",
+          "Telefon: +36 30 596 7363. A szerződéskötést megelőző egyeztetés telefonon is történhet. A panaszbejelentés és az elállási nyilatkozat megtétele a fenti e-mail címeken, illetve a fenti postai címen történik.",
           "A DEV DUO nem önálló jogi személy, hanem a fent megnevezett egyéni vállalkozó által használt márkanév. A Weboldalon feltüntetett hajnalka@devduo.eu címen Maró Hajnalka közreműködőként, a Szolgáltató nevében és megbízásából jár el.",
           "A Szolgáltató tevékenységét magyar nyelven végzi. A szerződések nyelve a magyar; a jelen ÁSZF angol nyelvű változata tájékoztató jellegű, eltérés esetén a magyar szöveg az irányadó.",
           "Az előző bekezdés nem alkalmazható a Fogyasztónak minősülő Megrendelővel szemben, ha a Szolgáltató vele angol nyelven lépett kapcsolatba és a szerződés angol nyelven jött létre. Ilyen esetben a jelen ÁSZF angol nyelvű változata a Fogyasztóval szemben a magyarral azonos kötőerővel bír, és a két szöveg eltérése esetén a Fogyasztóra nézve kedvezőbb rendelkezés az irányadó."
@@ -266,7 +266,7 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "22. Kapcsolat",
-        content: ["A jelen ÁSZF-fel, ajánlatkéréssel vagy panasszal kapcsolatban az alábbi elérhetőségeken fordulhat hozzánk:<br />Tar József e.v.<br />2120 Dunakeszi, Zápolya utca 16. 1. a.<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu"]
+        content: ["A jelen ÁSZF-fel, ajánlatkéréssel vagy panasszal kapcsolatban az alábbi elérhetőségeken fordulhatsz hozzánk:<br />Tar József e.v.<br />2120 Dunakeszi, Zápolya utca 16. 1. a.<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu"]
       }
     ]
   },
@@ -312,7 +312,7 @@ export const huLegal: LegalDictionary = {
           "Az adatkezelés célja: a megkeresések megválaszolása, kapcsolattartás, ajánlatadás.",
           "Az adatkezelés jogalapja: GDPR 6. cikk (1) bekezdés b) pontja (szerződéskötést megelőző lépések, illetve szerződés teljesítése), ennek hiányában a GDPR 6. cikk (1) bekezdés f) pontja szerinti jogos érdek a beérkező megkeresések kezeléséhez.",
           "Megőrzési idő: a levelezés az utolsó érdemi kapcsolatfelvételtől számított 1 évig, szerződéses kapcsolat esetén a 4.3. pont szerinti ideig kerül megőrzésre.",
-          "Az adatkezelő LinkedIn-profillal rendelkezik. A LinkedIn platformon megvalósuló adatkezelésért a LinkedIn Ireland Unlimited Company önálló adatkezelőként felel; ha Ön a LinkedInen keresztül veszi fel a kapcsolatot, a platform saját adatkezelési tájékoztatója is alkalmazandó."
+          "Az adatkezelő LinkedIn-profillal rendelkezik. A LinkedIn platformon megvalósuló adatkezelésért a LinkedIn Ireland Unlimited Company önálló adatkezelőként felel; ha a LinkedInen keresztül veszed fel a kapcsolatot, a platform saját adatkezelési tájékoztatója is alkalmazandó."
         ]
       },
       {
@@ -348,8 +348,8 @@ export const huLegal: LegalDictionary = {
         title: "5. Sütik (cookie-k) és a böngészőben tárolt adatok",
         content: [
           "A Weboldal nem használ analitikai, statisztikai, marketing- vagy célzott hirdetési célú sütiket, és nem alkalmaz webanalitikai szolgáltatást (például Google Analytics), közösségi média pixelt vagy hirdetési nyomkövetőt sem.",
-          "A Weboldal sütit nem használ, és a böngésző helyi tárolójában (localStorage vagy sessionStorage) sem helyez el adatot, egyetlen kivétellel: ha Ön elrejti az oldal sarkában megjelenő „Powered by Netlify” jelvényt, a böngészője a helyi tárolóban megjegyzi ezt a választást. Ez a bejegyzés kizárólag az Ön eszközén marad, azonosításra nem szolgál, és a böngésző beállításaiban bármikor törölhető. A megjelenítés nyelvét az oldal címe (URL) határozza meg, ehhez semmilyen tárolás nem szükséges.",
-          "Amennyiben a jövőben analitikai vagy marketingcélú sütiket vezetnénk be, azokat kizárólag az Ön előzetes, tájékoztatáson alapuló hozzájárulása alapján, hozzájáruláskezelő felület biztosításával alkalmaznánk, és a jelen tájékoztatót előzetesen módosítanánk."
+          "A Weboldal sütit nem használ, és a böngésző helyi tárolójában (localStorage vagy sessionStorage) sem helyez el adatot, egyetlen kivétellel: ha elrejted az oldal sarkában megjelenő „Powered by Netlify” jelvényt, a böngésződ a helyi tárolóban megjegyzi ezt a választást. Ez a bejegyzés kizárólag a te eszközödön marad, azonosításra nem szolgál, és a böngésző beállításaiban bármikor törölheted. A megjelenítés nyelvét az oldal címe (URL) határozza meg, ehhez semmilyen tárolás nem szükséges.",
+          "Amennyiben a jövőben analitikai vagy marketingcélú sütiket vezetnénk be, azokat kizárólag az előzetes, tájékoztatáson alapuló hozzájárulásod alapján, hozzájáruláskezelő felület biztosításával alkalmaznánk, és a jelen tájékoztatót előzetesen módosítanánk."
         ]
       },
       {
@@ -387,32 +387,32 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "9. Az érintett jogai",
-        content: ["A GDPR III. fejezete alapján Önt az adatkezeléssel összefüggésben az alábbi jogok illetik meg:"],
+        content: ["A GDPR III. fejezete alapján téged az adatkezeléssel összefüggésben az alábbi jogok illetik meg:"],
         list: [
-          "Hozzáféréshez való jog (GDPR 15. cikk): tájékoztatást kérhet arról, hogy kezeljük-e személyes adatait, és ha igen, másolatot kérhet a kezelt adatokról, valamint tájékoztatást a kezelés céljáról, jogalapjáról, a címzettekről és a megőrzési időről.",
-          "Helyesbítéshez való jog (GDPR 16. cikk): kérheti a pontatlan adatok helyesbítését, illetve a hiányos adatok kiegészítését.",
-          "Törléshez való jog (GDPR 17. cikk): kérheti adatai törlését, ha azok kezelése már nem szükséges, ha tiltakozott az adatkezelés ellen, vagy ha az adatkezelés jogellenes. A törlés nem kérhető olyan adatok esetében, amelyek megőrzésére jogszabály kötelez (például számviteli bizonylatok).",
-          "Az adatkezelés korlátozásához való jog (GDPR 18. cikk): kérheti az adatkezelés korlátozását például az adatok pontosságának vitatása esetén, a pontosság ellenőrzésének idejére.",
-          "Adathordozhatósághoz való jog (GDPR 20. cikk): a hozzájáruláson vagy szerződésen alapuló, automatizált módon kezelt adatait tagolt, széles körben használt, géppel olvasható formátumban kérheti, illetve kérheti azok másik adatkezelőhöz történő továbbítását.",
-          "Tiltakozáshoz való jog (GDPR 21. cikk): tiltakozhat a jogos érdeken alapuló adatkezelés ellen. Ebben az esetben az adatkezelő az adatokat nem kezelheti tovább, kivéve, ha bizonyítja, hogy az adatkezelést olyan kényszerítő erejű jogos okok indokolják, amelyek elsőbbséget élveznek az Ön érdekeivel szemben.",
-          "A hozzájárulás visszavonásához való jog (GDPR 7. cikk (3) bekezdés): amennyiben valamely adatkezelés hozzájáruláson alapul, azt bármikor, indokolás nélkül visszavonhatja. A visszavonás nem érinti a visszavonás előtt végzett adatkezelés jogszerűségét."
+          "Hozzáféréshez való jog (GDPR 15. cikk): tájékoztatást kérhetsz arról, hogy kezeljük-e a személyes adataidat, és ha igen, másolatot kérhetsz a kezelt adatokról, valamint tájékoztatást a kezelés céljáról, jogalapjáról, a címzettekről és a megőrzési időről.",
+          "Helyesbítéshez való jog (GDPR 16. cikk): kérheted a pontatlan adatok helyesbítését, illetve a hiányos adatok kiegészítését.",
+          "Törléshez való jog (GDPR 17. cikk): kérheted az adataid törlését, ha azok kezelése már nem szükséges, ha tiltakoztál az adatkezelés ellen, vagy ha az adatkezelés jogellenes. A törlés nem kérhető olyan adatok esetében, amelyek megőrzésére jogszabály kötelez (például számviteli bizonylatok).",
+          "Az adatkezelés korlátozásához való jog (GDPR 18. cikk): kérheted az adatkezelés korlátozását például az adatok pontosságának vitatása esetén, a pontosság ellenőrzésének idejére.",
+          "Adathordozhatósághoz való jog (GDPR 20. cikk): a hozzájáruláson vagy szerződésen alapuló, automatizált módon kezelt adataidat tagolt, széles körben használt, géppel olvasható formátumban kérheted, illetve kérheted azok másik adatkezelőhöz történő továbbítását.",
+          "Tiltakozáshoz való jog (GDPR 21. cikk): tiltakozhatsz a jogos érdeken alapuló adatkezelés ellen. Ebben az esetben az adatkezelő az adatokat nem kezelheti tovább, kivéve, ha bizonyítja, hogy az adatkezelést olyan kényszerítő erejű jogos okok indokolják, amelyek elsőbbséget élveznek az érdekeiddel szemben.",
+          "A hozzájárulás visszavonásához való jog (GDPR 7. cikk (3) bekezdés): amennyiben valamely adatkezelés hozzájáruláson alapul, azt bármikor, indokolás nélkül visszavonhatod. A visszavonás nem érinti a visszavonás előtt végzett adatkezelés jogszerűségét."
         ]
       },
       {
         title: "10. Az érintetti kérelmek intézésének rendje",
         content: [
-          "Kérelmét az 1. pontban megjelölt e-mail címre vagy postai címre küldheti meg. A kérelem előterjesztése díjmentes.",
-          "Az adatkezelő a kérelem beérkezésétől számított indokolatlan késedelem nélkül, de legkésőbb 1 hónapon belül tájékoztatja Önt a megtett intézkedésekről. Ez a határidő a kérelem összetettségére vagy a kérelmek számára tekintettel további 2 hónappal meghosszabbítható, amelyről az adatkezelő a kérelem kézhezvételétől számított 1 hónapon belül tájékoztatást ad.",
+          "Kérelmedet az 1. pontban megjelölt e-mail címre vagy postai címre küldheted meg. A kérelem előterjesztése díjmentes.",
+          "Az adatkezelő a kérelem beérkezésétől számított indokolatlan késedelem nélkül, de legkésőbb 1 hónapon belül tájékoztat téged a megtett intézkedésekről. Ez a határidő a kérelem összetettségére vagy a kérelmek számára tekintettel további 2 hónappal meghosszabbítható, amelyről az adatkezelő a kérelem kézhezvételétől számított 1 hónapon belül tájékoztatást ad.",
           "Ha az adatkezelőnek megalapozott kétsége merül fel a kérelmet benyújtó személy kilétével kapcsolatban, a személyazonosság megerősítéséhez szükséges további információkat kérhet. Ennek célja kizárólag az, hogy a személyes adatok ne kerüljenek illetéktelen személy birtokába.",
-          "Ha az adatkezelő nem tesz intézkedéseket a kérelem nyomán, késedelem nélkül, de legkésőbb 1 hónapon belül tájékoztatja Önt ennek okairól, valamint arról, hogy panaszt nyújthat be a felügyeleti hatóságnál és élhet bírósági jogorvoslati jogával."
+          "Ha az adatkezelő nem tesz intézkedéseket a kérelem nyomán, késedelem nélkül, de legkésőbb 1 hónapon belül tájékoztat téged ennek okairól, valamint arról, hogy panaszt nyújthatsz be a felügyeleti hatóságnál és élhetsz bírósági jogorvoslati jogával."
         ]
       },
       {
         title: "11. Jogorvoslati lehetőségek",
         content: [
-          "Amennyiben úgy ítéli meg, hogy személyes adatainak kezelése sérti a jogszabályi előírásokat, javasoljuk, hogy először közvetlenül az adatkezelőhöz forduljon; a bejelentéseket haladéktalanul kivizsgáljuk.",
-          "Ettől függetlenül panasszal élhet a felügyeleti hatóságnál:<br />Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)<br />Cím: 1055 Budapest, Falk Miksa utca 9–11.<br />Levelezési cím: 1363 Budapest, Pf. 9.<br />Telefon: +36 (1) 391-1400<br />E-mail: ugyfelszolgalat@naih.hu<br />Weboldal: https://naih.hu",
-          "Jogainak megsértése esetén bírósághoz is fordulhat. A per elbírálása a törvényszék hatáskörébe tartozik, és az Ön választása szerint a lakóhelye vagy tartózkodási helye szerint illetékes törvényszék előtt is megindítható. A bíróság az ügyben soron kívül jár el."
+          "Amennyiben úgy ítéled meg, hogy a személyes adataid kezelése sérti a jogszabályi előírásokat, javasoljuk, hogy először közvetlenül az adatkezelőhöz fordulj; a bejelentéseket haladéktalanul kivizsgáljuk.",
+          "Ettől függetlenül panasszal élhetsz a felügyeleti hatóságnál:<br />Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)<br />Cím: 1055 Budapest, Falk Miksa utca 9–11.<br />Levelezési cím: 1363 Budapest, Pf. 9.<br />Telefon: +36 (1) 391-1400<br />E-mail: ugyfelszolgalat@naih.hu<br />Weboldal: https://naih.hu",
+          "Jogaid megsértése esetén bírósághoz is fordulhatsz. A per elbírálása a törvényszék hatáskörébe tartozik, és a választásod szerint a lakóhelyed vagy tartózkodási helyed szerint illetékes törvényszék előtt is megindítható. A bíróság az ügyben soron kívül jár el."
         ]
       },
       {
@@ -437,7 +437,7 @@ export const huLegal: LegalDictionary = {
       },
       {
         title: "17. Kapcsolat",
-        content: ["Az adatkezeléssel kapcsolatos bármely kérdés, kérelem vagy panasz esetén az alábbi elérhetőségeken fordulhat hozzánk:<br />Tar József e.v.<br />2120 Dunakeszi, Zápolya utca 16. 1. a.<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu"]
+        content: ["Az adatkezeléssel kapcsolatos bármely kérdés, kérelem vagy panasz esetén az alábbi elérhetőségeken fordulhatsz hozzánk:<br />Tar József e.v.<br />2120 Dunakeszi, Zápolya utca 16. 1. a.<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu"]
       }
     ]
   }

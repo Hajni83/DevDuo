@@ -6,6 +6,7 @@ import { Send, CheckCircle, AlertCircle, Loader2, ChevronDown } from "lucide-rea
 import { FaLinkedin } from "react-icons/fa";
 import { useDictionary, useHome } from "@/lib/i18n/DictionaryProvider";
 import { pathFor } from "@/lib/i18n/routes";
+import { phones } from "@/lib/contact";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -108,6 +109,7 @@ export default function Contact() {
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-accent-secondary-text uppercase tracking-widest mb-1">{t.contact.write_to_first}</span>
                   <a href="mailto:hajnalka@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-secondary-text transition-colors break-all">hajnalka@devduo.eu</a>
+                  <a href={`tel:${phones.hajnalka.e164}`} className="text-md font-medium text-slate-900 hover:text-accent-secondary-text transition-colors">{phones.hajnalka.display}</a>
                 </div>
               </div>
               {/* Jocó */}
@@ -136,10 +138,9 @@ export default function Contact() {
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-accent-primary-text uppercase tracking-widest mb-1">{t.contact.write_to_second}</span>
                   <a href="mailto:jozsef@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors break-all">jozsef@devduo.eu</a>
+                  <a href={`tel:${phones.jozsef.e164}`} className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors">{phones.jozsef.display}</a>
                 </div>
               </div>
-
-           
             </div>
           </motion.div>
 
