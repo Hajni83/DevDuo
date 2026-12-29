@@ -207,9 +207,8 @@ export const huSite = {
       title_part1: "Beszéljük át ",
       title_accent: "a feladatot",
       description:
-        "Írja le röviden, melyik feladat viszi el a legtöbb időt, vagy mit szeretne megépíteni. Telefonon is elér minket.",
+        "Írja le röviden, melyik feladat viszi el a legtöbb időt, vagy mit szeretne megépíteni. Telefonon Józsefet éri el.",
       email_label: "Írjon nekünk",
-      phone_label: "Hívjon minket",
       avatar_alt_first: "Maró Hajnalka LinkedIn profilja",
       avatar_alt_second: "Tar József LinkedIn profilja",
       write_to_first: "Írjon nekem",

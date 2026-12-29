@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Phone, Send, CheckCircle, AlertCircle, Loader2, ChevronDown } from "lucide-react";
+import { Send, CheckCircle, AlertCircle, Loader2, ChevronDown } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
 import { useDictionary, useHome } from "@/lib/i18n/DictionaryProvider";
 import { pathFor } from "@/lib/i18n/routes";
@@ -137,15 +137,6 @@ export default function Contact() {
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-accent-primary-text uppercase tracking-widest mb-1">{t.contact.write_to_second}</span>
                   <a href="mailto:jozsef@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors break-all">jozsef@devduo.eu</a>
-                </div>
-              </div>
-              {/* Telefon */}
-              <div className="flex items-center space-x-4">
-                <div className="w-16 h-16 flex-shrink-0 rounded-2xl bg-accent-primary/10 flex items-center justify-center">
-                  <Phone className="w-6 h-6 text-accent-primary-text" aria-hidden="true" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-xs font-bold text-accent-primary-text uppercase tracking-widest mb-1">{t.contact.phone_label}</span>
                   <a href={`tel:${PHONE_E164}`} className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors">{PHONE_DISPLAY}</a>
                 </div>
               </div>

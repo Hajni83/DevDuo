@@ -45,7 +45,6 @@ export function organizationJsonLd(locale: Locale) {
       "@type": "ContactPoint",
       contactType: "sales",
       email: "hajnalka@devduo.eu",
-      telephone: PHONE_E164,
       availableLanguage: ["hu", "en"],
     },
     founder: founders.map((member, i) => ({
