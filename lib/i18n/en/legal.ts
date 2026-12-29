@@ -31,7 +31,7 @@ export const enLegal: LegalDictionary = {
       },
       {
         title: "4. Hosting Provider",
-        content: ["Vercel Inc.<br />440 N Barranca Ave #4133, Covina, CA 91723, United States<br />Website: https://vercel.com"]
+        content: ["Netlify, Inc.<br />101 2nd Street, San Francisco, CA 94105, United States<br />Website: https://www.netlify.com"]
       },
       {
         title: "5. Copyright",
@@ -51,7 +51,7 @@ export const enLegal: LegalDictionary = {
         title: "1. Details of the Service Provider",
         content: [
           "The devduo.eu website (the Website) and the services presented on it are provided under the DEV DUO brand name by the following sole trader:",
-          "Name: József Tar, sole trader (egyéni vállalkozó)<br />Registered seat and postal address: Zápolya utca 16. 1. a., 2120 Dunakeszi, Hungary<br />Tax number: 91621728-1-33<br />Registration number: 61558557<br />Registering authority: Ministry of the Interior of Hungary, register of sole traders<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu<br />Hosting provider: Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, United States)",
+          "Name: József Tar, sole trader (egyéni vállalkozó)<br />Registered seat and postal address: Zápolya utca 16. 1. a., 2120 Dunakeszi, Hungary<br />Tax number: 91621728-1-33<br />Registration number: 61558557<br />Registering authority: Ministry of the Interior of Hungary, register of sole traders<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu<br />Hosting provider: Netlify, Inc. (101 2nd Street, San Francisco, CA 94105, United States)",
           "The Service Provider has no business telephone number and therefore cannot give a telephone contact. All contact – including pre-contractual discussions, the submission of complaints and the giving of a withdrawal notice – is made at the e-mail addresses above or at the postal address above.",
           "DEV DUO is not a separate legal entity; it is a brand name used by the sole trader identified above. At the hajnalka@devduo.eu address shown on the Website, Hajnalka Maró acts as a contributor, in the name and on behalf of the Service Provider.",
           "The Service Provider conducts its business in Hungarian. The language of contracts is Hungarian; this English version of the Terms is provided for information only, and in the event of any discrepancy the Hungarian text prevails.",
@@ -272,7 +272,7 @@ export const enLegal: LegalDictionary = {
   },
   privacy_policy: {
     title: "Privacy Policy",
-    last_updated: "Last updated: September 3, 2026",
+    last_updated: "Last updated: December 29, 2026",
     sections: [
       {
         title: "1. Identity and Contact Details of the Data Controller",
@@ -348,7 +348,7 @@ export const enLegal: LegalDictionary = {
         title: "5. Cookies and Browser Storage",
         content: [
           "The Website does not use analytics, statistical, marketing or advertising cookies, and does not employ any web analytics service (such as Google Analytics), social media pixel or advertising tracker.",
-          "The Website stores nothing in your browser at all: it uses no cookies and places no entries in your browser's local or session storage. The display language is determined by the page address (URL), which requires no storage of any kind.",
+          "The Website uses no cookies and places no entries in your browser's local or session storage, with one exception: if you hide the “Powered by Netlify” badge shown in the corner of the page, your browser remembers that choice in local storage. This entry stays on your device only, is not used to identify you, and can be deleted at any time in your browser settings. The display language is determined by the page address (URL), which requires no storage of any kind.",
           "Should we introduce analytics or marketing cookies in the future, we would use them only on the basis of your prior, informed consent, provide a consent management interface, and update this notice in advance."
         ]
       },
@@ -356,7 +356,7 @@ export const enLegal: LegalDictionary = {
         title: "6. Processors and Recipients of Personal Data",
         content: [
           "The controller does not sell or rent personal data and discloses it to third parties only through the processors listed below, to the extent necessary to provide the service. Processors may process the data only on the controller's documented instructions and may not use it for their own purposes. A data processing agreement under Article 28 GDPR is in place with each processor.",
-          "Hosting and operation of the Website:<br />Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, United States)<br />Data processed: technical log data necessary to serve the Website, and contact form data at the moment of e-mail transmission.",
+          "Hosting and operation of the Website:<br />Netlify, Inc. (101 2nd Street, San Francisco, CA 94105, United States)<br />Data processed: technical log data necessary to serve the Website, and contact form data at the moment of e-mail transmission.",
           "E-mail delivery service (forwarding contact form messages):<br />Resend, Inc. (2093 Philadelphia Pike #1919, Claymont, DE 19703, United States)<br />Data processed: the name, e-mail address, subject and message submitted through the form, together with technical delivery data.",
           "E-mail mailbox service (the @devduo.eu addresses):<br />Zoho Corporation B.V. (Beneluxlaan 4B, 3527 HT Utrecht, Netherlands)<br />Data processed: the full content of incoming and outgoing correspondence, and sender and recipient details.",
           "In addition, personal data may be disclosed to the controller's accountant for the fulfilment of accounting obligations, and to competent authorities (such as the tax authority, courts or investigating authorities) where required by law. In the latter case the controller discloses only the data necessary and specified in the request."
@@ -365,9 +365,9 @@ export const enLegal: LegalDictionary = {
       {
         title: "7. Transfers to Third Countries",
         content: [
-          "Of the processors listed in Section 6, Vercel Inc. and Resend, Inc. are established in the United States, so using their services involves a transfer of personal data outside the European Union, to a third country.",
+          "Of the processors listed in Section 6, Netlify, Inc. and Resend, Inc. are established in the United States, so using their services involves a transfer of personal data outside the European Union, to a third country.",
           "These transfers take place with the safeguards required by Chapter V GDPR, as follows:",
-          "Vercel Inc.: the transfer is based on the Standard Contractual Clauses adopted by the European Commission (Commission Implementing Decision 2021/914), as incorporated into Vercel's data processing addendum. Vercel Inc. is in addition a certified participant in the EU–US Data Privacy Framework, in respect of which the European Commission adopted an adequacy decision on 10 July 2023.",
+          "Netlify, Inc.: Netlify, Inc. is a certified participant in the EU–US Data Privacy Framework, in respect of which the European Commission adopted an adequacy decision on 10 July 2023; the transfer is based primarily on that decision. Where the Framework does not apply, the transfer is based on the Standard Contractual Clauses adopted by the European Commission (Commission Implementing Decision 2021/914), as incorporated into Netlify's data processing agreement.",
           "Resend, Inc.: the transfer is based on the Standard Contractual Clauses incorporated into Resend's data processing addendum, supplemented by Resend's participation in the EU–US Data Privacy Framework. Resend stores the content of messages passing through its system and the associated delivery logs in the United States; selecting a European sending region affects routing only, not the place of storage.",
           "Zoho Corporation B.V.: the controller uses the service through a contracting party established within the European Union (the Netherlands) and through a European Union data centre, so this service does not involve a transfer to a third country.",
           "Further information about the safeguards applied, and a copy of the Standard Contractual Clauses, may be requested using the contact details in Section 1."
