@@ -204,12 +204,12 @@ export const enSite: SiteDictionary = {
       title_part1: "Let us talk ",
       title_accent: "about the work",
       description:
-        "Tell us briefly which task takes up the most time, or what you would like to build. You can also reach József by phone.",
+        "Tell us briefly which task takes up the most time, or what you would like to build. You can also reach us by phone.",
       email_label: "Email us",
       avatar_alt_first: "Hajnalka Maró on LinkedIn",
       avatar_alt_second: "József Tar on LinkedIn",
-      write_to_first: "Write to me",
-      write_to_second: "Or to me",
+      write_to_first: "Contact me",
+      write_to_second: "Or me",
       linkedin_label: "LinkedIn",
       success: {
         title: "Message sent",

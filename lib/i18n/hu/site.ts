@@ -6,7 +6,7 @@ export const huSite = {
     default_title: "DEV DUO | AI-automatizálás és egyedi szoftver kkv-knak",
     title_template: "%s | DEV DUO",
     description:
-      "AI-automatizálás, egyedi szoftver és weboldal kis- és középvállalkozásoknak. Egy jól körülhatárolt folyamattal kezdünk, a fejlesztőkkel egyeztet.",
+      "AI-automatizálás, egyedi szoftver és weboldal kis- és középvállalkozásoknak. Egy jól körülhatárolt folyamattal kezdünk, és a fejlesztőkkel egyeztetsz.",
     short_description:
       "AI-automatizálás és egyedi szoftver kis- és középvállalkozásoknak: kevesebb kézi adminisztráció, több idő a valódi munkára.",
     keywords: [
@@ -68,20 +68,20 @@ export const huSite = {
       title_part2: "a valódi munkára.",
       description:
         "AI-automatizálást és egyedi szoftvert építünk kis- és középvállalkozásoknak. Megnézzük, hol megy el a legtöbb idő, és egy jól körülhatárolt folyamattal kezdünk.",
-      cta_primary: "Nézzük meg az Ön folyamatát",
+      cta_primary: "Nézzük meg a folyamatodat",
       cta_secondary: "Munkáink",
       avatar_alt_first: "Maró Hajnalka, frontend fejlesztő",
       avatar_alt_second: "Tar József, fullstack fejlesztő",
     },
     about: {
       badge: "Rólunk",
-      title_part1: "Mit kap, ",
-      title_accent: "ha velünk dolgozik?",
+      title_part1: "Mit kapsz, ",
+      title_accent: "ha velünk dolgozol?",
       description1:
-        "Nem űrlapot tölt ki, majd hetek múlva átvesz valamit. Végig tudja, hol tart a projekt, mi történik és miért. Ketten dolgozunk a feladaton, így mindig van konkrét ember, akit megkérdezhet.",
+        "Nem űrlapot töltesz ki, majd hetek múlva átveszel valamit. Végig tudod, hol tart a projekt, mi történik és miért. Ketten dolgozunk a feladaton, így mindig van konkrét ember, akit megkérdezhetsz.",
       description2:
-        "Az átadás nem zárja le a munkát. Ha kérdése van, ha módosítani kell, vagy ha a rendszer tovább nő, elérhetők vagyunk. Nem ügyfélszolgálat válaszol, hanem az, aki a kódot írta.",
-      reasons_title: "Miért minket válasszon?",
+        "Az átadás nem zárja le a munkát. Ha kérdésed van, ha módosítani kell, vagy ha a rendszer tovább nő, elérhetők vagyunk. Nem ügyfélszolgálat válaszol, hanem az, aki a kódot írta.",
+      reasons_title: "Miért minket válassz?",
       reasons: [
         {
           title: "Kiszámítható határidő",
@@ -89,7 +89,7 @@ export const huSite = {
         },
         {
           title: "Közvetlen kapcsolat a fejlesztőkkel",
-          desc: "Nincs projektmenedzsment-réteg a kérdés és a válasz között. Azzal egyeztet, aki a feladatot elvégzi.",
+          desc: "Nincs projektmenedzsment-réteg a kérdés és a válasz között. Azzal egyeztetsz, aki a feladatot elvégzi.",
         },
         {
           title: "Átadható kód és infrastruktúra",
@@ -108,7 +108,7 @@ export const huSite = {
       items: [
         {
           title: "AI-automatizálás",
-          desc: "Beérkező e-mailek, ajánlatkérések és dokumentumok feldolgozása kézi gépelés helyett. Az AI előkészíti az adatlapot vagy a választ, a döntés az Ön munkatársánál marad.",
+          desc: "Beérkező e-mailek, ajánlatkérések és dokumentumok feldolgozása kézi gépelés helyett. Az AI előkészíti az adatlapot vagy a választ, a döntés a munkatársadnál marad.",
         },
         {
           title: "Rendszerek összekötése",
@@ -135,8 +135,8 @@ export const huSite = {
     process: {
       badge: "Hogyan dolgozunk",
       title_part1: "Így fogunk ",
-      title_accent: "dolgozni Önnel",
-      subheading: "VÉGIG LÁTJA, HOL TART A MUNKA",
+      title_accent: "dolgozni veled",
+      subheading: "VÉGIG LÁTOD, HOL TART A MUNKA",
       steps: [
         {
           number: "1",
@@ -207,12 +207,12 @@ export const huSite = {
       title_part1: "Beszéljük át ",
       title_accent: "a feladatot",
       description:
-        "Írja le röviden, melyik feladat viszi el a legtöbb időt, vagy mit szeretne megépíteni. Telefonon Józsefet éri el.",
-      email_label: "Írjon nekünk",
+        "Írd le röviden, melyik feladat viszi el a legtöbb időt, vagy mit szeretnél megépíteni. Telefonon is elérsz minket.",
+      email_label: "Írj nekünk",
       avatar_alt_first: "Maró Hajnalka LinkedIn profilja",
       avatar_alt_second: "Tar József LinkedIn profilja",
-      write_to_first: "Írjon nekem",
-      write_to_second: "Vagy nekem",
+      write_to_first: "Keress engem",
+      write_to_second: "Vagy engem",
       linkedin_label: "LinkedIn",
       success: {
         title: "Elküldve",
@@ -222,16 +222,16 @@ export const huSite = {
       errors: {
         missing_fields: "Minden mező kitöltése kötelező.",
         send_failed:
-          "Az üzenetet nem sikerült elküldeni. Kérjük, próbálja újra, vagy írjon közvetlenül: hajnalka@devduo.eu",
-        server_error: "Szerverhiba. Kérjük, próbálja újra később.",
-        network: "Hálózati hiba. Kérjük, próbálja újra.",
+          "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra, vagy írj közvetlenül: hajnalka@devduo.eu",
+        server_error: "Szerverhiba. Kérjük, próbáld újra később.",
+        network: "Hálózati hiba. Kérjük, próbáld újra.",
       },
       form: {
         name: "Név",
         email: "Email",
         subject: "Tárgy",
         message: "Üzenet",
-        choose: "Válasszon",
+        choose: "Válassz",
         submit: "Üzenet küldése",
         sending: "Küldés...",
         options: [
@@ -244,7 +244,7 @@ export const huSite = {
           "Egyéb",
         ],
         privacy_notice_before:
-          "Az űrlap elküldésével tudomásul veszi, hogy a megadott adatokat a megkeresés megválaszolása céljából kezeljük. Részletek: ",
+          "Az űrlap elküldésével tudomásul veszed, hogy a megadott adatokat a megkeresés megválaszolása céljából kezeljük. Részletek: ",
         privacy_notice_link: "Adatvédelmi tájékoztató",
         privacy_notice_after: ".",
       },
@@ -341,7 +341,7 @@ export const huSite = {
         {
           number: "3",
           title: "Kétheti szállítási ciklusok",
-          desc: "Kéthetente működő állapotot adunk át, amit tesztelni lehet. Az eredményt nem a projekt végén látja először.",
+          desc: "Kéthetente működő állapotot adunk át, amit tesztelni lehet. Az eredményt nem a projekt végén látod először.",
         },
         {
           number: "4",
@@ -366,7 +366,7 @@ export const huSite = {
     },
     team: {
       badge: "Kik vagyunk",
-      title_part1: "Kikkel fog ",
+      title_part1: "Kikkel fogsz ",
       title_accent: "dolgozni",
       members: [
         {
@@ -404,7 +404,7 @@ export const huSite = {
           a: "Az átadástól számított 6 hónapig díjmentesen javítjuk a nekünk felróható működési hibákat. A pontos feltételeket az Általános Szerződési Feltételek 12. pontja tartalmazza.",
         },
         {
-          q: "Mekkorra kapacitást tudtok vállalni?",
+          q: "Mekkora kapacitást tudtok vállalni?",
           a: "Fejlesztőnként heti 30 órát, tehát ketten összesen heti 60 órát. A konkrét projektre lekötött óraszámot az ajánlat rögzíti.",
         },
         {
@@ -417,8 +417,8 @@ export const huSite = {
       title: "Beszéljünk egy konkrét feladatról",
       description:
         "Nem kell kész briefel érkezni. Egy rövid hívásból is kiderül, hogy tudunk-e segíteni, és hogy van-e rá szabad kapacitásunk.",
-      primary: "Írjon nekünk",
-      // secondary_before: "Vagy írjon közvetlenül: ",
+      primary: "Írj nekünk",
+      // secondary_before: "Vagy írj közvetlenül: ",
     },
   },
   case_studies: {
