@@ -45,7 +45,7 @@ export const huLegal: LegalDictionary = {
   },
   terms_of_service: {
     title: "Általános Szerződési Feltételek",
-    last_updated: "Hatályos: 2026. szeptember 3-tól",
+    last_updated: "Hatályos: 2026. december 29-től",
     sections: [
       {
         title: "1. A Szolgáltató adatai",

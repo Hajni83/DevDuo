@@ -45,7 +45,7 @@ export const enLegal: LegalDictionary = {
   },
   terms_of_service: {
     title: "General Terms and Conditions",
-    last_updated: "In force from: September 3, 2026",
+    last_updated: "In force from: December 29, 2026",
     sections: [
       {
         title: "1. Details of the Service Provider",
