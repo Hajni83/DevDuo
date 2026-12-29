@@ -63,6 +63,7 @@ export const huSite = {
   },
   home: {
     hero: {
+      badge: "Üzleti megoldások kkv-knak",
       title_part1: "Kevesebb kézi adminisztráció, ",
       title_gradient: "több idő ",
       title_part2: "a valódi munkára.",
@@ -72,6 +73,59 @@ export const huSite = {
       cta_secondary: "Munkáink",
       avatar_alt_first: "Maró Hajnalka, frontend fejlesztő",
       avatar_alt_second: "Tar József, fullstack fejlesztő",
+      first_name: "Maró Hajnalka",
+      first_role: "Frontend fejlesztő",
+      second_name: "Tar József",
+      second_role: "Fullstack fejlesztő",
+    },
+    calculator: {
+      badge: "Számold ki",
+      title_part1: "Mennyi időt ",
+      title_accent: "nyerhetsz vissza?",
+      form_title: "Mennyibe kerül nálatok a kézi munka?",
+      requests: "Ajánlatkérés hetente",
+      minutes: "Kézi munka egy kéréssel",
+      hourly_cost: "Egy munkaóra költsége",
+      share: "Ebből átvehető",
+      unit_requests: "db",
+      unit_minutes: "perc",
+      unit_hours: "óra",
+      week_title: "Egy munkatársad hete, óránként",
+      days: ["H", "K", "Sze", "Cs", "P"],
+      freed: "Felszabaduló idő",
+      remaining: "Megmaradó kézi munka",
+      other: "Minden más munka",
+      result_title: "Amit egy év alatt visszakaphatsz",
+      result_hours: "munkaidő, amit másra fordíthattok",
+      result_value: "ennyi munkaidő értéke évente",
+      note: "Példaszámokkal indul, állítsd be a sajátjaidat. 48 munkahéttel számol, a megoldás ára nincs benne. Becslés, nem ígéret.",
+    },
+    audience: {
+      badge: "Kinek szól",
+      title_part1: "Kkv-knak ",
+      title_accent: "építünk",
+      items: [
+        {
+          title: "Nagykereskedés és gyártás",
+          desc: "E-mailben érkező rendelések és ajánlatkérések",
+          result: "Gyorsabban megy ki az ajánlat",
+        },
+        {
+          title: "Tervezőiroda",
+          desc: "Tervek, műszaki adatok és ajánlatok összeállítása",
+          result: "Több idő marad a tervezésre",
+        },
+        {
+          title: "Társasházkezelés",
+          desc: "Lakói bejelentések, levelek és számlák",
+          result: "Kevesebb elveszett bejelentés",
+        },
+        {
+          title: "Magánrendelő",
+          desc: "Időpontok, visszahívások és kérdések",
+          result: "Kevesebb telefon a recepción",
+        },
+      ],
     },
     about: {
       badge: "Rólunk",
@@ -102,9 +156,15 @@ export const huSite = {
       ],
     },
     services: {
-      badge: "Szolgáltatások",
-      title_part1: "Miben ",
-      title_accent: "segítünk?",
+      badge: "Miben segítünk?",
+      title_part1: "Mit nyer vele ",
+      title_accent: "a céged?",
+      // Az előnyök sorrendje kötött: a Services komponens ehhez rendeli a szolgáltatásokat.
+      groups: [
+        { title: "Időt spórol", desc: "Kevesebb gépelés, másolás és keresgélés." },
+        { title: "Bevételt hoz", desc: "Könnyebb nálad érdeklődni, rendelni, ügyet intézni." },
+        { title: "Kiesést előz meg", desc: "A rendszer, amire a munkátok épül, működik." },
+      ],
       items: [
         {
           title: "AI-automatizálás",
@@ -132,11 +192,43 @@ export const huSite = {
         },
       ],
     },
+    example: {
+      badge: "A gyakorlatban",
+      title_part1: "Egy ajánlatkérés ",
+      title_accent: "útja",
+      manual_title: "Most, kézzel",
+      manual_steps: [
+        "E-mail elolvasása",
+        "Rajz megnyitása",
+        "Adatok átgépelése",
+        "Hiányzó adat keresése",
+        "Válasz megírása",
+      ],
+      automated_title: "Automatizálva: a munkatársad ellenőriz és dönt",
+      email_title: "Beérkező e-mail",
+      email_subject: "Tárgy: Ajánlatkérés, tartókonzol",
+      email_body:
+        "Szia! 40 darab tartókonzolra kérnénk ajánlatot a mellékelt rajz szerint, január végi szállítással.",
+      email_file: "konzol-rajz.pdf",
+      sheet_title: "Adatlap, az AI előkészítette",
+      sheet_rows: [
+        { label: "Ügyfél", value: "Minta Kft." },
+        { label: "Termék", value: "Tartókonzol" },
+        { label: "Mennyiség", value: "40 db" },
+        { label: "Határidő", value: "január 31." },
+      ],
+      sheet_missing: { label: "Anyag", value: "hiányzik" },
+      reply_title: "Válasz, jóváhagyásra vár",
+      reply_body:
+        "Köszönjük a megkeresést! Az ajánlathoz még egy adatra van szükségünk: milyen anyagból készüljön a konzol?",
+      reply_approve: "Jóváhagyom",
+      reply_edit: "Átírom",
+      note: "Szemléltető példa, kitalált adatokkal.",
+    },
     process: {
       badge: "Hogyan dolgozunk",
       title_part1: "Így fogunk ",
       title_accent: "dolgozni veled",
-      subheading: "VÉGIG LÁTOD, HOL TART A MUNKA",
       steps: [
         {
           number: "1",

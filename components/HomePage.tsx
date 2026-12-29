@@ -1,5 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Calculator from "@/components/Calculator";
+import Audience from "@/components/Audience";
+import Example from "@/components/Example";
 import About from "@/components/About";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
@@ -32,16 +35,16 @@ export default function HomePage({
         />
         <Navbar />
         <Hero />
+        <Calculator />
+        <Audience />
         <Services />
+        <Example />
         <Process />
         <Portfolio />
         <About />
         <Background />
         <Contact />
         <Footer />
-
-        {/* Subtle global background noise/grid if needed, already handled in Hero but can be global */}
-        <div className="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03] bg-[url('/textures/carbon-fibre.png')]" />
       </main>
     </HomeProvider>
   );

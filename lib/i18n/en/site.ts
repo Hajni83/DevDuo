@@ -60,6 +60,7 @@ export const enSite: SiteDictionary = {
   },
   home: {
     hero: {
+      badge: "Business solutions for smaller companies",
       title_part1: "Less manual admin, ",
       title_gradient: "more time ",
       title_part2: "for the work that matters.",
@@ -69,6 +70,59 @@ export const enSite: SiteDictionary = {
       cta_secondary: "Our work",
       avatar_alt_first: "Hajnalka Maró, frontend developer",
       avatar_alt_second: "József Tar, fullstack developer",
+      first_name: "Hajnalka Maró",
+      first_role: "Frontend developer",
+      second_name: "József Tar",
+      second_role: "Fullstack developer",
+    },
+    calculator: {
+      badge: "Work it out",
+      title_part1: "How much time ",
+      title_accent: "could you win back?",
+      form_title: "What does manual work cost you?",
+      requests: "Quote requests per week",
+      minutes: "Manual work per request",
+      hourly_cost: "Cost of one working hour",
+      share: "Share that can be automated",
+      unit_requests: "",
+      unit_minutes: "min",
+      unit_hours: "hours",
+      week_title: "One colleague’s week, hour by hour",
+      days: ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      freed: "Time freed up",
+      remaining: "Manual work that stays",
+      other: "All other work",
+      result_title: "What you could get back in a year",
+      result_hours: "of working time for something else",
+      result_value: "the yearly value of that time",
+      note: "It starts with sample numbers, so set your own. Based on 48 working weeks, without the price of the solution. An estimate, not a promise.",
+    },
+    audience: {
+      badge: "Who it is for",
+      title_part1: "Built for ",
+      title_accent: "smaller companies",
+      items: [
+        {
+          title: "Wholesale and manufacturing",
+          desc: "Orders and quote requests arriving by email",
+          result: "Quotes go out sooner",
+        },
+        {
+          title: "Engineering offices",
+          desc: "Putting together plans, technical data and quotes",
+          result: "More time left for design",
+        },
+        {
+          title: "Property management",
+          desc: "Resident reports, letters and invoices",
+          result: "Fewer lost reports",
+        },
+        {
+          title: "Private clinics",
+          desc: "Appointments, callbacks and questions",
+          result: "Fewer calls at the front desk",
+        },
+      ],
     },
     about: {
       badge: "About us",
@@ -99,9 +153,15 @@ export const enSite: SiteDictionary = {
       ],
     },
     services: {
-      badge: "Capabilities",
-      title_part1: "What we ",
-      title_accent: "build",
+      badge: "What we build",
+      title_part1: "What your company ",
+      title_accent: "gains from it",
+      // Az előnyök sorrendje kötött: a Services komponens ehhez rendeli a szolgáltatásokat.
+      groups: [
+        { title: "Saves time", desc: "Less typing, copying and searching." },
+        { title: "Brings in revenue", desc: "Easier to ask, order and get things done with you." },
+        { title: "Prevents downtime", desc: "The system your work relies on keeps running." },
+      ],
       items: [
         {
           title: "AI automation",
@@ -129,11 +189,43 @@ export const enSite: SiteDictionary = {
         },
       ],
     },
+    example: {
+      badge: "In practice",
+      title_part1: "The path of ",
+      title_accent: "a quote request",
+      manual_title: "Today, by hand",
+      manual_steps: [
+        "Read the email",
+        "Open the drawing",
+        "Retype the data",
+        "Look for missing data",
+        "Write the reply",
+      ],
+      automated_title: "Automated: your colleague checks and decides",
+      email_title: "Incoming email",
+      email_subject: "Subject: Quote request, support bracket",
+      email_body:
+        "Hi! We would like a quote for 40 support brackets based on the attached drawing, delivered by the end of January.",
+      email_file: "bracket-drawing.pdf",
+      sheet_title: "Data sheet, prepared by the AI",
+      sheet_rows: [
+        { label: "Client", value: "Sample Ltd." },
+        { label: "Product", value: "Support bracket" },
+        { label: "Quantity", value: "40" },
+        { label: "Deadline", value: "31 January" },
+      ],
+      sheet_missing: { label: "Material", value: "missing" },
+      reply_title: "Reply, waiting for approval",
+      reply_body:
+        "Thank you for your request! We need one more detail for the quote: what material should the bracket be made of?",
+      reply_approve: "Approve",
+      reply_edit: "Edit",
+      note: "Illustrative example with made-up data.",
+    },
     process: {
       badge: "How we work",
       title_part1: "How we will ",
       title_accent: "work with you",
-      subheading: "YOU SEE WHERE THE WORK STANDS",
       steps: [
         {
           number: "1",
