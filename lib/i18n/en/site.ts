@@ -262,8 +262,6 @@ export const enSite: SiteDictionary = {
         "Austrian and Danish clients",
         "Public sector projects",
       ],
-      disclaimer:
-        "These organisations were clients of our previous employers. They are not DEV DUO clients, and DEV DUO was not a supplier on these projects.",
     },
     portfolio: {
       badge: "Selected work",

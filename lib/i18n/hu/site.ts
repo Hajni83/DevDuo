@@ -265,8 +265,6 @@ export const huSite = {
         "Osztrák és dán megbízók",
         "Állami projektek",
       ],
-      disclaimer:
-        "A felsorolt szervezetek korábbi munkahelyeink megbízói voltak. Nem a DEV DUO ügyfelei, és a DEV DUO nem volt ezeknek a projekteknek a beszállítója.",
     },
     portfolio: {
       badge: "Referenciák",

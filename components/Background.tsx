@@ -4,9 +4,8 @@ import { useHome } from "@/lib/i18n/DictionaryProvider";
 import { Reveal, SectionHeading, card, cardTitle, container } from "@/components/ui";
 
 /**
- * Szakmai háttér. A blokk kizárólag a két alapító korábbi munkaviszonyaira
- * hivatkozik, ezért a magyarázat közvetlenül a felsorolás alatt áll, jól
- * olvasható méretben, nem apró betűs lábjegyzetként.
+ * Szakmai háttér. A felsorolás a két alapító korábbi munkaviszonyaira hivatkozik,
+ * ezt a bevezető szöveg mondja ki, ezért az nem hagyható el mellőle.
  */
 export default function Background() {
   const t = useHome().background;
@@ -26,7 +25,6 @@ export default function Background() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-muted leading-relaxed max-w-prose">{t.disclaimer}</p>
         </Reveal>
       </div>
     </section>
