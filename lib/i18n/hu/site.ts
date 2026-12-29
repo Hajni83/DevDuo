@@ -3,25 +3,24 @@ export const huSite = {
   meta: {
     // A címek 60, a leírások 155 karakter alatt maradnak, mert a Google
     // nagyjából ott vágja el őket a találati listában.
-    default_title: "DEV DUO | White label fejlesztés és egyedi webalkalmazások",
+    default_title: "DEV DUO | AI-automatizálás és egyedi szoftver kkv-knak",
     title_template: "%s | DEV DUO",
     description:
-      "White label fejlesztői alvállalkozó marketing- és webügynökségeknek. Vállalkozásoknak egyedi webalkalmazás és rendszerintegráció Next.js alapon.",
+      "AI-automatizálás, egyedi szoftver és weboldal kis- és középvállalkozásoknak. Egy jól körülhatárolt folyamattal kezdünk, a fejlesztőkkel egyeztet.",
     short_description:
-      "Fejlesztői kapacitás ügynökségeknek white label alapon, és egyedi webalkalmazások vállalkozásoknak.",
+      "AI-automatizálás és egyedi szoftver kis- és középvállalkozásoknak: kevesebb kézi adminisztráció, több idő a valódi munkára.",
     keywords: [
-      "white label webfejlesztés",
-      "fejlesztői alvállalkozó",
-      "ügynökségi fejlesztés",
-      "Next.js fejlesztés",
-      "React",
-      "TypeScript",
-      "Node.js",
+      "AI-automatizálás",
+      "AI automatizálás kkv",
+      "folyamatautomatizálás",
+      "adminisztráció automatizálása",
+      "ajánlatkérések feldolgozása",
+      "egyedi szoftverfejlesztés",
       "rendszerintegráció",
-      "API integráció",
       "egyedi webalkalmazás",
+      "weboldal készítés",
     ],
-    twitter_title: "DEV DUO | Next.js fejlesztés ügynökségeknek",
+    twitter_title: "DEV DUO | AI-automatizálás és egyedi szoftver kkv-knak",
     // A cím és a leírás a kötőjeles, a H1 és a törzsszöveg a kötőjel nélküli
     // alakot használja, így az oldal mindkét írásmódra illeszkedik.
     agencies_title: "White-label webfejlesztés ügynökségeknek",
@@ -42,7 +41,7 @@ export const huSite = {
       about: "Rólunk",
       portfolio: "Referenciák",
       contact: "Kapcsolat",
-      cta: "Projekt indítása",
+      cta: "Beszéljük át",
       home: "Főoldal",
       privacy_policy: "Adatvédelmi tájékoztató",
       terms_of_service: "Általános Szerződési Feltételek",
@@ -54,7 +53,7 @@ export const huSite = {
     },
     footer: {
       description:
-        "Webalkalmazások, rendszerintegráció és technikai üzemeltetés Next.js, React és Node.js alapon.",
+        "AI-automatizálás, egyedi szoftver és weboldalak kis- és középvállalkozásoknak.",
       nav_title: "Navigáció",
       connect_title: "Kapcsolat",
       built_with: "Készült",
@@ -64,13 +63,13 @@ export const huSite = {
   },
   home: {
     hero: {
-      title_part1: "Fejlesztői kapacitás ",
-      title_gradient: "ügynökségeknek, ",
-      title_part2: "egyedi rendszer vállalkozásoknak.",
+      title_part1: "Kevesebb kézi adminisztráció, ",
+      title_gradient: "több idő ",
+      title_part2: "a valódi munkára.",
       description:
-        "Marketing- és webügynökségek fejlesztői alvállalkozójaként dolgozunk, white label alapon. Vállalkozásoknak egyedi webalkalmazást, ügyfélportált és rendszerintegrációt építünk. Next.js, React, TypeScript és Node.js alapon.",
-      cta_primary: "Munkáink megtekintése",
-      cta_secondary: "Beszéljük át",
+        "AI-automatizálást és egyedi szoftvert építünk kis- és középvállalkozásoknak. Megnézzük, hol megy el a legtöbb idő, és egy jól körülhatárolt folyamattal kezdünk.",
+      cta_primary: "Nézzük meg az Ön folyamatát",
+      cta_secondary: "Munkáink",
       avatar_alt_first: "Maró Hajnalka, frontend fejlesztő",
       avatar_alt_second: "Tar József, fullstack fejlesztő",
     },
@@ -108,24 +107,28 @@ export const huSite = {
       title_accent: "segítünk?",
       items: [
         {
-          title: "Webalkalmazások és ügyfélportálok",
-          desc: "Bejelentkezéssel védett felületek, jogosultságkezelés és saját adminisztrációs felület. Olyan funkciók, amelyeket sablonmegoldás nem fed le.",
+          title: "AI-automatizálás",
+          desc: "Beérkező e-mailek, ajánlatkérések és dokumentumok feldolgozása kézi gépelés helyett. Az AI előkészíti az adatlapot vagy a választ, a döntés az Ön munkatársánál marad.",
         },
         {
-          title: "Rendszerintegráció és egyedi API-bekötés",
-          desc: "Fizetési, számlázási, szállítási, CRM és ERP rendszerek összekötése. REST és GraphQL API-k tervezése, valamint meglévő API-k bekötése.",
+          title: "Rendszerek összekötése",
+          desc: "Számlázó, webshop, ügyfélnyilvántartás és vállalatirányítási rendszer összekapcsolása, hogy ugyanazt az adatot ne kelljen többször felvinni.",
         },
         {
-          title: "Meglévő kódbázis fejlesztése",
-          desc: "Futó projektet is átveszünk. Hibajavítás, továbbfejlesztés, teljesítményoptimalizálás és a függőségek frissítése.",
+          title: "Egyedi szoftver és ügyfélportál",
+          desc: "Bejelentkezéssel védett felületek saját adminisztrációval, ha a kész programok nem követik a cég működését.",
         },
         {
-          title: "Céges és többnyelvű weboldalak Next.js-en",
-          desc: "Szerveroldali renderelés, több nyelv, strukturált adat és mérhető betöltési idő.",
+          title: "Weboldalak",
+          desc: "Gyors, mobilon is jól használható bemutatkozó oldalak cégeknek és szervezeteknek, több nyelven is.",
         },
         {
-          title: "Technikai üzemeltetés és rendelkezésre állás",
-          desc: "Frissítés, monitorozás és hibaelhárítás az átadás után. A feltételeket külön karbantartási szerződés rögzíti.",
+          title: "Meglévő rendszer továbbfejlesztése",
+          desc: "Futó projektet is átveszünk: hibajavítás, új funkciók, gyorsítás és frissítés.",
+        },
+        {
+          title: "Üzemeltetés",
+          desc: "Frissítés, felügyelet és hibaelhárítás az átadás után is. A feltételeket külön karbantartási szerződés rögzíti.",
         },
       ],
     },
@@ -177,7 +180,14 @@ export const huSite = {
       badge: "Referenciák",
       title_part1: "Eddigi ",
       title_accent: "munkáink",
+      in_progress: "Készülő munka",
       projects: [
+        {
+          title: "Dikorn",
+          category: "Weboldal",
+          description:
+            "Egy korfballkutató intézet új weboldala. Jelenleg készül, hamarosan elérhető lesz.",
+        },
         {
           title: "VibeVaults",
           category: "Saját SaaS termék",
@@ -188,7 +198,7 @@ export const huSite = {
           title: "Tar Engineering",
           category: "Ipari weboldal",
           description:
-            "Gépgyártó vállalat kétnyelvű bemutatkozó oldala Next.js alapon.",
+            "Gépgyártó vállalat kétnyelvű bemutatkozó oldala Nuxt.js alapon.",
         },
       ],
     },
@@ -197,8 +207,9 @@ export const huSite = {
       title_part1: "Beszéljük át ",
       title_accent: "a feladatot",
       description:
-        "Írja le röviden, mire van szüksége, és jelentkezünk.",
+        "Írja le röviden, melyik feladat viszi el a legtöbb időt, vagy mit szeretne megépíteni. Telefonon is elér minket.",
       email_label: "Írjon nekünk",
+      phone_label: "Hívjon minket",
       avatar_alt_first: "Maró Hajnalka LinkedIn profilja",
       avatar_alt_second: "Tar József LinkedIn profilja",
       write_to_first: "Írjon nekem",
@@ -225,11 +236,12 @@ export const huSite = {
         submit: "Üzenet küldése",
         sending: "Küldés...",
         options: [
+          "AI-automatizálás",
+          "Egyedi szoftver vagy portál",
+          "Rendszerek összekötése",
+          "Weboldal",
+          "Meglévő projekt vagy üzemeltetés",
           "Ügynökségi együttműködés",
-          "Egyedi alkalmazás vagy portál",
-          "Rendszerintegráció",
-          "Meglévő projekt átvétele",
-          "Üzemeltetés",
           "Egyéb",
         ],
         privacy_notice_before:
@@ -458,7 +470,7 @@ export const huSite = {
         title: "Tar Engineering",
         category: "Ipari weboldal",
         summary:
-          "Gépgyártással foglalkozó vállalat kétnyelvű bemutatkozó weboldala Next.js alapon.",
+          "Gépgyártással foglalkozó vállalat kétnyelvű bemutatkozó weboldala Nuxt.js alapon.",
         task: [
           "A Tar Engineering gépgyártással foglalkozó vállalat. A feladat egy kétnyelvű bemutatkozó weboldal elkészítése volt, amely magyar és angol nyelven is elérhető.",
         ],

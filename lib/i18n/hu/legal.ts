@@ -16,7 +16,7 @@ export const huLegal: LegalDictionary = {
         title: "2. Elérhetőség",
         content: [
           "E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu",
-          "A Szolgáltató üzleti telefonszámmal nem rendelkezik, ezért telefonos elérhetőséget nem tud megadni. A kapcsolattartás a fenti e-mail címeken, illetve az 1. pontban megjelölt postai címen történik.",
+          "Telefon: +36 30 596 7363. A kapcsolattartás a fenti e-mail címeken, ezen a telefonszámon, illetve az 1. pontban megjelölt postai címen történik.",
           "A hajnalka@devduo.eu címen Maró Hajnalka közreműködőként, a Szolgáltató nevében és megbízásából jár el.",
           "A megkeresésekre munkanapokon, munkaidőben válaszolunk. Az írásbeli panaszokra 30 napon belül indokolt választ adunk; a részleteket az Általános Szerződési Feltételek 18. pontja tartalmazza."
         ]
@@ -52,7 +52,7 @@ export const huLegal: LegalDictionary = {
         content: [
           "A devduo.eu weboldalt (a továbbiakban: Weboldal) és a rajta bemutatott szolgáltatásokat a DEV DUO márkanév alatt az alábbi egyéni vállalkozó nyújtja:",
           "Név: Tar József egyéni vállalkozó<br />Székhely és levelezési cím: 2120 Dunakeszi, Zápolya utca 16. 1. a., Magyarország<br />Adószám: 91621728-1-33<br />Nyilvántartási szám: 61558557<br />Nyilvántartó hatóság: Belügyminisztérium, egyéni vállalkozók nyilvántartása<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Weboldal: https://devduo.eu<br />Tárhelyszolgáltató: Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, Amerikai Egyesült Államok)",
-          "A Szolgáltató üzleti telefonszámmal nem rendelkezik, ezért telefonos elérhetőséget nem tud megadni. A kapcsolattartás – ideértve a szerződéskötést megelőző egyeztetést, a panaszbejelentést és az elállási nyilatkozat megtételét is – a fenti e-mail címeken, illetve a fenti postai címen történik.",
+          "Telefon: +36 30 596 7363. A szerződéskötést megelőző egyeztetés telefonon is történhet. A panaszbejelentés és az elállási nyilatkozat megtétele a fenti e-mail címeken, illetve a fenti postai címen történik.",
           "A DEV DUO nem önálló jogi személy, hanem a fent megnevezett egyéni vállalkozó által használt márkanév. A Weboldalon feltüntetett hajnalka@devduo.eu címen Maró Hajnalka közreműködőként, a Szolgáltató nevében és megbízásából jár el.",
           "A Szolgáltató tevékenységét magyar nyelven végzi. A szerződések nyelve a magyar; a jelen ÁSZF angol nyelvű változata tájékoztató jellegű, eltérés esetén a magyar szöveg az irányadó.",
           "Az előző bekezdés nem alkalmazható a Fogyasztónak minősülő Megrendelővel szemben, ha a Szolgáltató vele angol nyelven lépett kapcsolatba és a szerződés angol nyelven jött létre. Ilyen esetben a jelen ÁSZF angol nyelvű változata a Fogyasztóval szemben a magyarral azonos kötőerővel bír, és a két szöveg eltérése esetén a Fogyasztóra nézve kedvezőbb rendelkezés az irányadó."

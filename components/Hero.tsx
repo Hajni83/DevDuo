@@ -51,14 +51,14 @@ export default function Hero() {
               className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 w-full"
             >
               <a
-                href="#portfolio"
+                href="#contact"
                 className="group w-full sm:w-auto px-7 py-4 bg-slate-900 text-white font-bold rounded-2xl flex items-center justify-center space-x-2 hover:bg-accent-primary transition-all duration-300 shadow-xl shadow-accent-primary/20"
               >
                 <span>{t.hero.cta_primary}</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
-                href="#contact"
+                href="#portfolio"
                 className="group w-full sm:w-auto px-7 py-4 glass border-black/5 font-bold rounded-2xl flex items-center justify-center space-x-2 hover:bg-slate-200 transition-all duration-300 text-slate-700"
               >
                 <span>{t.hero.cta_secondary}</span>

@@ -1,6 +1,7 @@
 import { SITE_URL, type Locale } from "./config";
 import { pathFor } from "./routes";
 import { getDictionary } from "./dictionaries";
+import { PHONE_E164 } from "../contact";
 
 const absolute = (path: string) => (path === "/" ? SITE_URL : `${SITE_URL}${path}`);
 
@@ -31,6 +32,7 @@ export function organizationJsonLd(locale: Locale) {
     image: `${SITE_URL}/og-image.jpg`,
     description: site.meta.short_description,
     email: "hajnalka@devduo.eu",
+    telephone: PHONE_E164,
     taxID: "91621728-1-33",
     address: {
       "@type": "PostalAddress",
@@ -43,6 +45,7 @@ export function organizationJsonLd(locale: Locale) {
       "@type": "ContactPoint",
       contactType: "sales",
       email: "hajnalka@devduo.eu",
+      telephone: PHONE_E164,
       availableLanguage: ["hu", "en"],
     },
     founder: founders.map((member, i) => ({

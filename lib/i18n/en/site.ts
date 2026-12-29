@@ -2,25 +2,24 @@ import type { SiteDictionary } from "../types";
 
 export const enSite: SiteDictionary = {
   meta: {
-    default_title: "DEV DUO | White label development and custom web apps",
+    default_title: "DEV DUO | AI automation and custom software for SMEs",
     title_template: "%s | DEV DUO",
     description:
-      "White label development subcontractor for marketing and web agencies. Custom web applications and system integration for businesses, on Next.js.",
+      "AI automation, custom software and websites for small and medium-sized businesses. We start with one well-defined process, and you talk to the developers.",
     short_description:
-      "White label development capacity for agencies, and custom web applications for businesses.",
+      "AI automation and custom software for small and medium-sized businesses: less manual admin, more time for the work that matters.",
     keywords: [
-      "white label web development",
-      "development subcontractor",
-      "agency development partner",
-      "Next.js development",
-      "React",
-      "TypeScript",
-      "Node.js",
+      "AI automation",
+      "AI automation for SMEs",
+      "business process automation",
+      "admin automation",
+      "quote request processing",
+      "custom software development",
       "system integration",
-      "API integration",
       "custom web application",
+      "website development",
     ],
-    twitter_title: "DEV DUO | Next.js development for agencies",
+    twitter_title: "DEV DUO | AI automation and custom software for SMEs",
     agencies_title: "White-label web development for agencies",
     agencies_description:
       "White-label development capacity for agencies. We never contact your end client, and the source code is yours at any time. Next.js, React, Node.js.",
@@ -39,7 +38,7 @@ export const enSite: SiteDictionary = {
       about: "About",
       portfolio: "Work",
       contact: "Contact",
-      cta: "Start a Project",
+      cta: "Talk to us",
       home: "Home",
       privacy_policy: "Privacy Policy",
       terms_of_service: "Terms & Conditions",
@@ -51,7 +50,7 @@ export const enSite: SiteDictionary = {
     },
     footer: {
       description:
-        "Web applications, system integration and technical operations, built on Next.js, React and Node.js.",
+        "AI automation, custom software and websites for small and medium-sized businesses.",
       nav_title: "Navigation",
       connect_title: "Contact",
       built_with: "Built with",
@@ -61,13 +60,13 @@ export const enSite: SiteDictionary = {
   },
   home: {
     hero: {
-      title_part1: "Development capacity ",
-      title_gradient: "for agencies, ",
-      title_part2: "custom systems for businesses.",
+      title_part1: "Less manual admin, ",
+      title_gradient: "more time ",
+      title_part2: "for the work that matters.",
       description:
-        "We work as a development subcontractor for marketing and web agencies, on a white label basis. For businesses we build custom web applications, client portals and system integrations, using Next.js, React, TypeScript and Node.js.",
-      cta_primary: "See our work",
-      cta_secondary: "Talk to us",
+        "We build AI automation and custom software for small and medium-sized businesses. We look at where most of the time goes, then start with one well-defined process.",
+      cta_primary: "Let us look at your process",
+      cta_secondary: "Our work",
       avatar_alt_first: "Hajnalka Maró, frontend developer",
       avatar_alt_second: "József Tar, fullstack developer",
     },
@@ -105,24 +104,28 @@ export const enSite: SiteDictionary = {
       title_accent: "build",
       items: [
         {
-          title: "Web applications and client portals",
-          desc: "Authenticated interfaces, role based permissions and custom admin panels. The functionality template solutions do not cover.",
+          title: "AI automation",
+          desc: "Incoming emails, quote requests and documents processed without retyping. The AI prepares the data sheet or the reply, and your colleague makes the decision.",
         },
         {
-          title: "System integration and custom APIs",
-          desc: "Connecting payment, invoicing, shipping, CRM and ERP systems. Designing REST and GraphQL APIs, and consuming existing ones.",
+          title: "Connecting your systems",
+          desc: "Linking invoicing, webshop, customer records and ERP, so the same data does not have to be entered more than once.",
         },
         {
-          title: "Work on existing codebases",
-          desc: "We take over running projects. Bug fixing, new features, performance work and dependency upgrades.",
+          title: "Custom software and client portals",
+          desc: "Login protected interfaces with their own admin area, for when off-the-shelf software does not match how the company works.",
         },
         {
-          title: "Corporate and multilingual sites on Next.js",
-          desc: "Server side rendering, multiple languages, structured data and measurable load times.",
+          title: "Websites",
+          desc: "Fast presentation sites for companies and organisations that work well on phones, in several languages if needed.",
         },
         {
-          title: "Technical operations and availability",
-          desc: "Updates, monitoring and incident handling after launch. Terms are set in a separate maintenance agreement.",
+          title: "Work on existing systems",
+          desc: "We take over running projects: bug fixing, new features, performance work and updates.",
+        },
+        {
+          title: "Operations",
+          desc: "Updates, monitoring and incident handling after handover. Terms are set in a separate maintenance agreement.",
         },
       ],
     },
@@ -174,7 +177,14 @@ export const enSite: SiteDictionary = {
       badge: "Selected work",
       title_part1: "Our ",
       title_accent: "work",
+      in_progress: "In progress",
       projects: [
+        {
+          title: "Dikorn",
+          category: "Website",
+          description:
+            "A new website for a korfball research institute. Currently in development and available soon.",
+        },
         {
           title: "VibeVaults",
           category: "Our own SaaS product",
@@ -185,7 +195,7 @@ export const enSite: SiteDictionary = {
           title: "Tar Engineering",
           category: "Industrial website",
           description:
-            "A bilingual site for a machine manufacturing company, built on Next.js.",
+            "A bilingual site for a machine manufacturing company, built on Nuxt.js.",
         },
       ],
     },
@@ -194,8 +204,9 @@ export const enSite: SiteDictionary = {
       title_part1: "Let us talk ",
       title_accent: "about the work",
       description:
-        "Tell us briefly what you need and we will get back to you.",
+        "Tell us briefly which task takes up the most time, or what you would like to build. You can also reach us by phone.",
       email_label: "Email us",
+      phone_label: "Call us",
       avatar_alt_first: "Hajnalka Maró on LinkedIn",
       avatar_alt_second: "József Tar on LinkedIn",
       write_to_first: "Write to me",
@@ -222,11 +233,12 @@ export const enSite: SiteDictionary = {
         submit: "Send message",
         sending: "Sending...",
         options: [
+          "AI automation",
+          "Custom software or portal",
+          "Connecting systems",
+          "Website",
+          "Existing project or operations",
           "Agency partnership",
-          "Custom application or portal",
-          "System integration",
-          "Taking over an existing project",
-          "Operations and maintenance",
           "Other",
         ],
         privacy_notice_before:
@@ -455,7 +467,7 @@ export const enSite: SiteDictionary = {
         title: "Tar Engineering",
         category: "Industrial website",
         summary:
-          "A bilingual presentation site for a machine manufacturing company, built on Next.js.",
+          "A bilingual presentation site for a machine manufacturing company, built on Nuxt.js.",
         task: [
           "Tar Engineering is a machine manufacturing company. The brief was a bilingual presentation website, available in Hungarian and in English.",
         ],

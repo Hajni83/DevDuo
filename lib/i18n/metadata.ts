@@ -8,6 +8,12 @@ const ogLocale: Record<Locale, string> = {
   en: "en_US",
 };
 
+/** Megosztási előnézet nyelvenként, 1200x630 képpontban. */
+const ogImage: Record<Locale, string> = {
+  hu: "/og-image.jpg",
+  en: "/og-image-en.jpg",
+};
+
 const absolute = (path: string) => (path === "/" ? SITE_URL : `${SITE_URL}${path}`);
 
 /**
@@ -50,13 +56,13 @@ export function rootMetadata(locale: Locale): Metadata {
       title: meta.default_title,
       description: meta.short_description,
       siteName: "DEV DUO",
-      images: [{ url: "/og-image.jpg", width: 1200, height: 1200, alt: "DEV DUO" }],
+      images: [{ url: ogImage[locale], width: 1200, height: 630, alt: "DEV DUO" }],
     },
     twitter: {
       card: "summary_large_image",
       title: meta.twitter_title,
       description: meta.short_description,
-      images: ["/og-image.jpg"],
+      images: [ogImage[locale]],
     },
     icons: {
       icon: "/icon.svg",

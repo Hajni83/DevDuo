@@ -16,7 +16,7 @@ export const enLegal: LegalDictionary = {
         title: "2. Contact",
         content: [
           "E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu",
-          "The Service Provider has no business telephone number and therefore cannot give a telephone contact. Contact is made at the e-mail addresses above or at the postal address given in Section 1.",
+          "Telephone: +36 30 596 7363. Contact is made at the e-mail addresses above, at this telephone number or at the postal address given in Section 1.",
           "At the hajnalka@devduo.eu address, Hajnalka Maró acts as a contributor, in the name and on behalf of the Service Provider.",
           "We answer enquiries on working days, during business hours. Written complaints receive a reasoned response within 30 days; the details are set out in Section 18 of the Terms and Conditions."
         ]
@@ -52,7 +52,7 @@ export const enLegal: LegalDictionary = {
         content: [
           "The devduo.eu website (the Website) and the services presented on it are provided under the DEV DUO brand name by the following sole trader:",
           "Name: József Tar, sole trader (egyéni vállalkozó)<br />Registered seat and postal address: Zápolya utca 16. 1. a., 2120 Dunakeszi, Hungary<br />Tax number: 91621728-1-33<br />Registration number: 61558557<br />Registering authority: Ministry of the Interior of Hungary, register of sole traders<br />E-mail: jozsef@devduo.eu, hajnalka@devduo.eu<br />Website: https://devduo.eu<br />Hosting provider: Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, United States)",
-          "The Service Provider has no business telephone number and therefore cannot give a telephone contact. All contact – including pre-contractual discussions, the submission of complaints and the giving of a withdrawal notice – is made at the e-mail addresses above or at the postal address above.",
+          "Telephone: +36 30 596 7363. Pre-contractual discussions may also take place by telephone. Complaints and withdrawal notices are submitted at the e-mail addresses above or at the postal address above.",
           "DEV DUO is not a separate legal entity; it is a brand name used by the sole trader identified above. At the hajnalka@devduo.eu address shown on the Website, Hajnalka Maró acts as a contributor, in the name and on behalf of the Service Provider.",
           "The Service Provider conducts its business in Hungarian. The language of contracts is Hungarian; this English version of the Terms is provided for information only, and in the event of any discrepancy the Hungarian text prevails.",
           "The preceding paragraph does not apply as against a Client qualifying as a Consumer where the Service Provider approached them in English and the contract was concluded in English. In that case this English version of the Terms is as binding on the Consumer as the Hungarian version, and in the event of a discrepancy between the two texts the provision more favourable to the Consumer prevails."
