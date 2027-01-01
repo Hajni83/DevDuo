@@ -12,7 +12,7 @@ export default function Hero() {
     <section className="relative overflow-hidden">
       {/* Díszítőkép: az üzenetet a szöveg hordozza, ezért üres az alt. */}
       <Image
-        src="/home/gyartelep.jpg"
+        src="/home/zold-gyartelep.jpg"
         alt=""
         fill
         preload
