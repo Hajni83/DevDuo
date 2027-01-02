@@ -23,7 +23,29 @@ const assets: Record<CaseStudySlug, { image: string; url: string }> = {
   },
 };
 
-function Prose({ title, paragraphs }: { title: string; paragraphs: string[] }) {
+/** A szövegben szereplő domainnevet (pl. "vibe-vaults.com") az élő oldalra mutató linkké alakítja. */
+function withSiteLink(text: string, url: string) {
+  const domain = new URL(url).hostname.replace(/^www\./, "");
+  const [before, ...rest] = text.split(domain);
+  if (rest.length === 0) return text;
+
+  return (
+    <>
+      {before}
+      <a
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="whitespace-nowrap font-semibold text-accent underline underline-offset-4 hover:text-white transition-colors"
+      >
+        {domain}
+      </a>
+      {rest.join(domain)}
+    </>
+  );
+}
+
+function Prose({ title, paragraphs, url }: { title: string; paragraphs: string[]; url: string }) {
   if (paragraphs.length === 0) return null;
 
   return (
@@ -31,7 +53,7 @@ function Prose({ title, paragraphs }: { title: string; paragraphs: string[] }) {
       <h2 className="text-2xl font-black uppercase tracking-tight text-white mb-5">{title}</h2>
       {paragraphs.map((paragraph) => (
         <p key={paragraph} className="text-lg text-muted leading-relaxed mb-4 last:mb-0">
-          {paragraph}
+          {withSiteLink(paragraph, url)}
         </p>
       ))}
     </section>
@@ -103,7 +125,7 @@ export default function CaseStudyPage({
             </div>
           </motion.div>
 
-          <Prose title={labels.task_title} paragraphs={study.task} />
+          <Prose title={labels.task_title} paragraphs={study.task} url={asset.url} />
 
           {study.features.length > 0 && (
             <section className="mb-14">
@@ -126,7 +148,7 @@ export default function CaseStudyPage({
             </section>
           )}
 
-          <Prose title={labels.result_title} paragraphs={study.result} />
+          <Prose title={labels.result_title} paragraphs={study.result} url={asset.url} />
 
           {/* A technikai lista addig nem jelenik meg, amíg nincs kitöltve. */}
           {study.tech.length > 0 && (
