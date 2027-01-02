@@ -267,13 +267,12 @@ export const enSite: SiteDictionary = {
       badge: "Selected work",
       title_part1: "Our ",
       title_accent: "work",
-      in_progress: "In progress",
       projects: [
         {
           title: "Dikorn",
           category: "Website",
           description:
-            "A new website for a korfball research institute. Currently in development and available soon.",
+            "A bilingual website for a korfball workshop in Dunakeszi, Hungary: team, measurements, research and innovation in one place.",
         },
         {
           title: "VibeVaults",

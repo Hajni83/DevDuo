@@ -54,7 +54,7 @@ section[id] {
 @media (min-width: 1101px) {
   .hero-veil {
     background:
-      linear-gradient(90deg, rgb(13 13 13 / 0.95) 0%, rgb(13 13 13 / 0.86) 34%, rgb(13 13 13 / 0.45) 50%, rgb(13 13 13 / 0) 64%),
+      linear-gradient(90deg, rgb(13 13 13 / 0.95) 0%, rgb(13 13 13 / 0.9) 36%, rgb(13 13 13 / 0.55) 51%, rgb(13 13 13 / 0) 66%),
       linear-gradient(0deg, #0d0d0d 0%, rgb(13 13 13 / 0) 20%),
       linear-gradient(180deg, rgb(13 13 13 / 0.75) 0%, rgb(13 13 13 / 0) 22%);
   }

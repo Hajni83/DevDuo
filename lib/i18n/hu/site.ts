@@ -270,13 +270,12 @@ export const huSite = {
       badge: "Referenciák",
       title_part1: "Eddigi ",
       title_accent: "munkáink",
-      in_progress: "Készülő munka",
       projects: [
         {
           title: "Dikorn",
           category: "Weboldal",
           description:
-            "Egy korfballkutató intézet új weboldala. Jelenleg készül, hamarosan elérhető lesz.",
+            "Egy dunakeszi korfballműhely kétnyelvű weboldala: csapat, mérések, kutatás és innováció egy helyen.",
         },
         {
           title: "VibeVaults",

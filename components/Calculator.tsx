@@ -1,6 +1,7 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+import { animate, useInView, useReducedMotion } from "framer-motion";
 import { useDictionary, useHome } from "@/lib/i18n/DictionaryProvider";
 import type { Locale } from "@/lib/i18n/config";
 import { Reveal, SectionHeading, container } from "@/components/ui";
@@ -57,6 +58,29 @@ function Slider({
   );
 }
 
+/**
+ * 0 és 1 közötti szorzó, amellyel az eredmények egyszer felszámolnak nulláról,
+ * amikor a kalkulátor a képernyőre ér. A kiszolgált HTML-ben 1, így a végleges
+ * számok JavaScript nélkül is ott vannak.
+ */
+function useCountUp(ref: React.RefObject<HTMLElement | null>) {
+  const [progress, setProgress] = useState(1);
+  const inView = useInView(ref, { once: true, amount: 0.4 });
+  const reducedMotion = useReducedMotion();
+
+  useEffect(() => {
+    if (reducedMotion) return;
+    if (!inView) {
+      const frame = requestAnimationFrame(() => setProgress(0));
+      return () => cancelAnimationFrame(frame);
+    }
+    const controls = animate(0, 1, { duration: 1.8, ease: "easeOut", onUpdate: setProgress });
+    return () => controls.stop();
+  }, [inView, reducedMotion]);
+
+  return reducedMotion ? 1 : progress;
+}
+
 export default function Calculator() {
   const { locale } = useDictionary();
   const t = useHome().calculator;
@@ -71,12 +95,16 @@ export default function Calculator() {
   const freed = (manual * share) / 100;
   const yearlyHours = Math.round(freed * WORK_WEEKS);
 
+  const resultRef = useRef<HTMLDivElement>(null);
+  const progress = useCountUp(resultRef);
+  const shownHours = Math.round(yearlyHours * progress);
+
   const number = (value: number) =>
     value.toLocaleString(rate.lang, { maximumFractionDigits: 1, useGrouping: "always" });
   const hours = (value: number) => `${number(value)} ${t.unit_hours}`;
 
-  const freedCells = Math.round(freed);
-  const manualCells = Math.round(manual);
+  const freedCells = Math.round(freed * progress);
+  const manualCells = Math.round(manual * progress);
   const cellClass = (i: number) => {
     if (i < freedCells) return "bg-accent";
     if (i < manualCells) return "border-2 border-accent";
@@ -84,9 +112,9 @@ export default function Calculator() {
   };
 
   const legend = [
-    { label: t.freed, value: freed, swatch: "bg-accent" },
-    { label: t.remaining, value: manual - freed, swatch: "border-2 border-accent" },
-    { label: t.other, value: WEEK_HOURS - manual, swatch: "bg-[#363636]" },
+    { label: t.freed, value: freed, animated: true, swatch: "bg-accent" },
+    { label: t.remaining, value: manual - freed, animated: true, swatch: "border-2 border-accent" },
+    { label: t.other, value: WEEK_HOURS - manual, animated: false, swatch: "bg-[#363636]" },
   ];
 
   return (
@@ -153,26 +181,30 @@ export default function Calculator() {
                 <div key={item.label} className="flex items-center gap-2.5">
                   <span className={`w-[18px] h-[18px] shrink-0 rounded-[3px] ${item.swatch}`} aria-hidden="true" />
                   <dt className="flex-1">{item.label}</dt>
-                  <dd className="font-bold whitespace-nowrap">{hours(item.value)}</dd>
+                  <dd className="font-bold whitespace-nowrap">{hours(item.animated ? item.value * progress : item.value)}</dd>
                 </div>
               ))}
             </dl>
           </div>
 
           <div
+            ref={resultRef}
             className="bg-accent text-black p-6 lg:p-9 flex flex-col gap-6 md:col-span-2 lg:col-span-1"
-            aria-live="polite"
           >
             <h3 className="text-lg font-bold">{t.result_title}</h3>
+            {/* A képernyőolvasó csak a végleges számokat kapja meg, a számlálást nem. */}
+            <p className="sr-only" aria-live="polite">
+              {hours(yearlyHours)}, {rate.format(number(yearlyHours * hourlyCost))}
+            </p>
             <div>
-              <p className="text-5xl lg:text-[3.4rem] font-black tracking-tighter leading-none">
-                {hours(yearlyHours)}
+              <p className="text-5xl lg:text-[3.4rem] font-black tracking-tighter leading-none tabular-nums" aria-hidden="true">
+                {hours(shownHours)}
               </p>
               <p className="mt-2">{t.result_hours}</p>
             </div>
             <div>
-              <p className="text-3xl lg:text-4xl font-black tracking-tighter leading-none whitespace-nowrap">
-                {rate.format(number(yearlyHours * hourlyCost))}
+              <p className="text-3xl lg:text-4xl font-black tracking-tighter leading-none whitespace-nowrap tabular-nums" aria-hidden="true">
+                {rate.format(number(shownHours * hourlyCost))}
               </p>
               <p className="mt-2">{t.result_value}</p>
             </div>

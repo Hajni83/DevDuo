@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useHome } from "@/lib/i18n/DictionaryProvider";
-import { Reveal, SectionHeading, cardTitle, container } from "@/components/ui";
+import { RevealInRow, SectionHeading, cardTitle, container } from "@/components/ui";
 
 // A szótár elemeivel azonos sorrendben.
 const images = [
@@ -20,9 +20,9 @@ export default function Audience() {
       <div className={container}>
         <SectionHeading badge={t.badge} part1={t.title_part1} accent={t.title_accent} />
 
-        <div className="mt-11 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div data-row className="mt-11 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {t.items.map((item, i) => (
-            <Reveal key={item.title} delay={i * 0.08} className="h-full">
+            <RevealInRow key={item.title} className="h-full">
               <article className="relative h-full min-h-[430px] rounded overflow-hidden flex flex-col justify-end">
                 <Image src={images[i]} alt="" fill unoptimized className="object-cover object-top" />
                 <div className="relative px-5 pt-14 pb-6 bg-gradient-to-t from-background from-78% to-transparent">
@@ -33,7 +33,7 @@ export default function Audience() {
                   </p>
                 </div>
               </article>
-            </Reveal>
+            </RevealInRow>
           ))}
         </div>
       </div>
