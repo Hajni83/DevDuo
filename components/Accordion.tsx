@@ -20,7 +20,7 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <div className="divide-y divide-slate-200 border-y border-slate-200">
+    <div className="divide-y divide-line border-y border-line">
       {items.map((item, i) => {
         const isOpen = open === i;
         const panelId = `${baseId}-panel-${i}`;
@@ -35,13 +35,13 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
                 onClick={() => setOpen(isOpen ? null : i)}
                 aria-expanded={isOpen}
                 aria-controls={panelId}
-                className="w-full flex items-start justify-between gap-6 py-5 text-left group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary"
+                className="w-full flex items-start justify-between gap-6 py-5 text-left group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
-                <span className="text-lg font-bold text-slate-900 group-hover:text-accent-primary-text transition-colors text-balance">
+                <span className="text-lg font-bold text-white group-hover:text-accent transition-colors text-balance">
                   {item.q}
                 </span>
                 <ChevronDown
-                  className={`w-5 h-5 flex-shrink-0 mt-1 text-slate-500 transition-transform duration-300 ${
+                  className={`w-5 h-5 flex-shrink-0 mt-1 text-muted transition-transform duration-300 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                   aria-hidden="true"
@@ -61,7 +61,7 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
                   transition={{ duration: 0.25 }}
                   className="overflow-hidden"
                 >
-                  <p className="pb-6 pr-10 text-slate-600 leading-relaxed max-w-prose">
+                  <p className="pb-6 pr-10 text-muted leading-relaxed max-w-prose">
                     {item.a}
                   </p>
                 </motion.div>

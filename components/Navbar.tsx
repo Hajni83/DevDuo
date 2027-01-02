@@ -3,10 +3,11 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Code2 } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
 import { pathFor } from "@/lib/i18n/routes";
 import LocaleSwitcher from "@/components/LocaleSwitcher";
+import { Logo, container, largeButton, primaryButton } from "@/components/ui";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -32,51 +33,42 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? "glass py-4 shadow-xl" : "bg-transparent py-6"
-        }`}
+      className={`fixed top-0 w-full z-50 border-b transition-all duration-300 ${
+        scrolled || isOpen ? "bg-background border-line py-3" : "border-transparent py-4.5"
+      }`}
     >
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <Link href={home} className="flex items-center space-x-2 group">
-          <div className="bg-gradient-duo p-1.5 rounded-lg group-hover:scale-110 transition-transform shadow-lg shadow-accent-primary/20">
-            <Code2 className="w-6 h-6 text-white" />
-          </div>
-          <span className="text-xl font-bold tracking-tight text-slate-900">
-            Dev<span className="text-accent-primary-text">Duo</span>
-          </span>
+      <div className={`${container} flex justify-between items-center gap-5`}>
+        <Link href={home} className="flex items-center gap-3 min-h-11">
+          <Logo />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-slate-600 hover:text-accent-primary-text transition-colors relative group"
+              className="py-3 text-sm font-medium uppercase tracking-wider text-white hover:text-accent transition-colors"
             >
               {link.name}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent-primary transition-all group-hover:w-full"></span>
             </Link>
           ))}
 
-          {/* Language Switcher */}
-          <LocaleSwitcher className="flex items-center space-x-1 text-sm font-bold text-slate-600 hover:text-accent-primary-text transition-colors glass px-3 py-1.5 rounded-full border-black/5" />
+          <LocaleSwitcher className="flex items-center gap-1.5 py-3 text-sm font-bold text-white hover:text-accent transition-colors" />
 
-          <Link
-            href={anchor("contact")}
-            className="px-5 py-2.5 bg-slate-900 text-white text-sm font-semibold rounded-full hover:bg-accent-primary transition-all duration-300 transform hover:-translate-y-0.5 shadow-md shadow-accent-primary/20"
-          >
+          <Link href={anchor("contact")} className={`${primaryButton} min-h-11 px-5.5 text-sm`}>
             {shell.nav.cta}
           </Link>
         </div>
 
         {/* Mobile Menu Button */}
-        <div className="flex items-center space-x-4 md:hidden">
+        <div className="flex items-center gap-2 lg:hidden">
           <LocaleSwitcher
-            className="text-xs font-bold text-slate-600 glass px-2 py-1 rounded-md"
+            className="min-h-11 min-w-11 grid place-items-center text-sm font-bold text-white"
             showIcon={false}
           />
           <button
-            className="text-slate-600"
+            className="min-h-11 min-w-11 grid place-items-center text-white"
             onClick={() => setIsOpen(!isOpen)}
             aria-expanded={isOpen}
             aria-controls="mobile-nav"
@@ -95,14 +87,14 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass border-t border-white/10"
+            className="lg:hidden overflow-hidden"
           >
-            <div className="flex flex-col p-6 space-y-4">
+            <div className="flex flex-col px-5 sm:px-6 pt-4 pb-6 gap-2">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="text-lg font-medium text-slate-800"
+                  className="py-3 font-bold uppercase tracking-wider text-white"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
@@ -110,7 +102,7 @@ export default function Navbar() {
               ))}
               <Link
                 href={anchor("contact")}
-                className="w-full py-3 bg-slate-900 text-white text-center font-bold rounded-xl"
+                className={`${primaryButton} ${largeButton} mt-2`}
                 onClick={() => setIsOpen(false)}
               >
                 {shell.nav.cta}

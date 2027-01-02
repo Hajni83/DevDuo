@@ -1,199 +1,53 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowRight, ChevronRight } from "lucide-react";
-import { useHome } from "@/lib/i18n/DictionaryProvider";
 import Image from "next/image";
+import { ArrowRight } from "lucide-react";
+import { useHome } from "@/lib/i18n/DictionaryProvider";
+import { container, largeButton, primaryButton, secondaryButton } from "@/components/ui";
 
 export default function Hero() {
   const t = useHome();
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-12 overflow-hidden">
-      {/* Background elements */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] glow-effect opacity-50 animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-[600px] h-[600px] glow-effect opacity-30 animate-pulse delay-700" />
-        <div className="absolute inset-0 bg-[url('/textures/noise.svg')] opacity-5" />
-      </div>
+    <section className="relative overflow-hidden">
+      {/* Díszítőkép: az üzenetet a szöveg hordozza, ezért üres az alt. */}
+      <Image
+        src="/home/irodahaz.jpg"
+        alt=""
+        fill
+        preload
+        sizes="100vw"
+        className="object-cover object-[78%_40%]"
+      />
+      <div className="hero-veil absolute inset-0" />
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-
-          {/* LEFT — szöveg + CTA */}
-          <div className="flex flex-col items-center lg:items-start text-center lg:text-left order-1">
-
-
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-black tracking-tight leading-[1.1] mb-5 md:mb-6 text-slate-900"
-            >
-              {t.hero.title_part1}
-              <span className="text-gradient">{t.hero.title_gradient}</span>
-              {t.hero.title_part2}
-            </motion.h1>
-
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-base sm:text-lg md:text-xl text-slate-600 mb-8 md:mb-10 leading-relaxed max-w-lg"
-            >
-              {t.hero.description}
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 w-full"
-            >
-              <a
-                href="#contact"
-                className="group w-full sm:w-auto px-7 py-4 bg-slate-900 text-white font-bold rounded-2xl flex items-center justify-center space-x-2 hover:bg-accent-primary transition-all duration-300 shadow-xl shadow-accent-primary/20"
-              >
-                <span>{t.hero.cta_primary}</span>
-                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a
-                href="#portfolio"
-                className="group w-full sm:w-auto px-7 py-4 glass border-black/5 font-bold rounded-2xl flex items-center justify-center space-x-2 hover:bg-slate-200 transition-all duration-300 text-slate-700"
-              >
-                <span>{t.hero.cta_secondary}</span>
-                <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </motion.div>
-          </div>
-
-          {/* RIGHT — képek (minden nézetben reszponzív, egymás mellett, nincs átfedés) */}
-          <div className="relative flex justify-center items-end gap-4 sm:gap-6 lg:gap-8 order-2 mt-8 lg:mt-0 w-full z-10">
-            {/* Dekoratív háttérkör */}
-            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] sm:w-[320px] lg:w-[420px] h-[260px] sm:h-[320px] lg:h-[420px] rounded-full bg-gradient-to-br from-slate-100 to-slate-200 opacity-50 pointer-events-none z-0" />
-
-            {/* Hajni — bal oldali kép */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.45 }}
-              className="relative w-[140px] sm:w-[180px] md:w-[220px] lg:w-[240px] xl:w-[280px] aspect-[4/5] z-10 hover:scale-105 transition-transform duration-300 mb-6 sm:mb-8 md:mb-10 group"
-            >
-              <div className="w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl ring-4 ring-white hover:ring-accent-primary transition-all duration-300 relative">
-                <Image
-                  src="/avatars/avatar.png"
-                  alt={t.hero.avatar_alt_first}
-                  width={350}
-                  height={437}
-                  quality={95}
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-
-              {/* Hajni Name Tag — Hajnalka */}
-              <motion.div
-                initial={{ opacity: 0, y: 15, scale: 0.9 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.9, type: "spring", stiffness: 100 }}
-                className="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none"
-              >
-                <div className="glass px-4 py-1.5 sm:px-5 sm:py-2 rounded-full border border-accent-primary/20 shadow-lg shadow-accent-primary/5 flex items-center space-x-2 backdrop-blur-md">
-                  <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-primary opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-primary"></span>
-                  </span>
-                  <span className="text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
-                    <AnimatedName name="Hajnalka" delay={1.1} />
-                  </span>
-                </div>
-              </motion.div>
-            </motion.div>
-
-            {/* Jocó — jobb oldali kép */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.55 }}
-              className="relative w-[140px] sm:w-[180px] md:w-[220px] lg:w-[240px] xl:w-[280px] aspect-[4/5] z-10 hover:scale-105 transition-transform duration-300 group"
-            >
-              {/* Jocó Name Tag — József */}
-              <motion.div
-                initial={{ opacity: 0, y: -15, scale: 0.9 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                transition={{ duration: 0.6, delay: 1.1, type: "spring", stiffness: 100 }}
-                className="absolute -top-5 sm:-top-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none"
-              >
-                <div className="glass px-4 py-1.5 sm:px-5 sm:py-2 rounded-full border border-accent-secondary/20 shadow-lg shadow-accent-secondary/5 flex items-center space-x-2 backdrop-blur-md">
-                  <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-secondary opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-secondary"></span>
-                  </span>
-                  <span className="text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">
-                    <AnimatedName name="József" delay={1.3} />
-                  </span>
-                </div>
-              </motion.div>
-
-              <div className="w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl ring-4 ring-white hover:ring-accent-secondary transition-all duration-300 relative">
-                <Image
-                  src="/avatars/Jocó.png"
-                  alt={t.hero.avatar_alt_second}
-                  width={350}
-                  height={437}
-                  quality={95}
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-            </motion.div>
-
+      <div className={`${container} relative pt-32 pb-24 sm:pt-40 lg:pt-44 lg:pb-36`}>
+        <div className="max-w-3xl min-[1101px]:max-w-[53%]">
+          <p className="text-accent font-bold tracking-[0.22em] uppercase text-sm mb-4">
+            {t.hero.badge}
+          </p>
+          <h1 className="text-[clamp(2.05rem,5.1vw,4.4rem)] font-black uppercase tracking-[-0.05em] leading-[1.02] text-balance">
+            {t.hero.title_part1}
+            <span className="text-accent">{t.hero.title_gradient}</span>
+            {t.hero.title_part2}
+          </h1>
+          <p className="mt-6 mb-9 text-lg lg:text-xl leading-relaxed text-neutral-200 max-w-xl">
+            {t.hero.description}
+          </p>
+          <div className="flex flex-wrap gap-3.5">
+            <a href="#contact" className={`${primaryButton} ${largeButton}`}>
+              <span>{t.hero.cta_primary}</span>
+              <ArrowRight
+                className="hidden sm:block w-5 h-5 group-hover:translate-x-1 transition-transform"
+                aria-hidden="true"
+              />
+            </a>
+            <a href="#portfolio" className={`${secondaryButton} ${largeButton}`}>
+              {t.hero.cta_secondary}
+            </a>
           </div>
         </div>
       </div>
     </section>
-  );
-}
-
-// Helper component for animating name letters on load
-function AnimatedName({ name, delay }: { name: string; delay: number }) {
-  const letters = Array.from(name);
-  
-  return (
-    <motion.span
-      initial="hidden"
-      animate="visible"
-      variants={{
-        hidden: { opacity: 0 },
-        visible: {
-          opacity: 1,
-          transition: {
-            staggerChildren: 0.08,
-            delayChildren: delay,
-          },
-        },
-      }}
-      className="inline-flex"
-    >
-      {letters.map((char, index) => (
-        <motion.span
-          key={index}
-          variants={{
-            hidden: { opacity: 0, y: 10, scale: 0.8 },
-            visible: { 
-              opacity: 1, 
-              y: 0, 
-              scale: 1,
-              transition: {
-                type: "spring",
-                stiffness: 150,
-                damping: 12
-              }
-            },
-          }}
-          className="inline-block"
-        >
-          {char === " " ? "\u00A0" : char}
-        </motion.span>
-      ))}
-    </motion.span>
   );
 }

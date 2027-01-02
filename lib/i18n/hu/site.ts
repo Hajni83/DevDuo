@@ -63,6 +63,7 @@ export const huSite = {
   },
   home: {
     hero: {
+      badge: "Üzleti megoldások kkv-knak",
       title_part1: "Kevesebb kézi adminisztráció, ",
       title_gradient: "több idő ",
       title_part2: "a valódi munkára.",
@@ -70,8 +71,61 @@ export const huSite = {
         "AI-automatizálást és egyedi szoftvert építünk kis- és középvállalkozásoknak. Megnézzük, hol megy el a legtöbb idő, és egy jól körülhatárolt folyamattal kezdünk.",
       cta_primary: "Nézzük meg a folyamatodat",
       cta_secondary: "Munkáink",
-      avatar_alt_first: "Maró Hajnalka, frontend fejlesztő",
-      avatar_alt_second: "Tar József, fullstack fejlesztő",
+      avatar_alt_first: "Maró Hajnalka, szoftverfejlesztő",
+      avatar_alt_second: "Tar József, szoftvermérnök",
+      first_name: "Maró Hajnalka",
+      first_role: "Szoftverfejlesztő",
+      second_name: "Tar József",
+      second_role: "Szoftvermérnök",
+    },
+    calculator: {
+      badge: "Számold ki",
+      title_part1: "Mennyi időt ",
+      title_accent: "nyerhetsz vissza?",
+      form_title: "Mennyibe kerül nálatok a manuális munka?",
+      requests: "Ajánlatkérés hetente",
+      minutes: "Manuális munka egy kéréssel",
+      hourly_cost: "Egy munkaóra költsége",
+      share: "Ebből átvehető",
+      unit_requests: "db",
+      unit_minutes: "perc",
+      unit_hours: "óra",
+      week_title: "Egy munkatársad hete, óránként",
+      days: ["H", "K", "Sze", "Cs", "P"],
+      freed: "Felszabaduló idő",
+      remaining: "Megmaradó manuális munka",
+      other: "Minden más munka",
+      result_title: "Amit egy év alatt visszakaphatsz",
+      result_hours: "munkaidő, amit másra fordíthattok",
+      result_value: "ennyi munkaidő értéke évente",
+      note: "Példaszámokkal indul, állítsd be a sajátjaidat. 48 munkahéttel számol, a megoldás ára nincs benne. Becslés, nem ígéret.",
+    },
+    audience: {
+      badge: "Kinek szól",
+      title_part1: "Kkv-knak ",
+      title_accent: "építünk",
+      items: [
+        {
+          title: "Nagykereskedés és gyártás",
+          desc: "E-mailben érkező rendelések és ajánlatkérések",
+          result: "Gyorsabban megy ki az ajánlat",
+        },
+        {
+          title: "Tervezőiroda",
+          desc: "Tervek, műszaki adatok és ajánlatok összeállítása",
+          result: "Több idő marad a tervezésre",
+        },
+        {
+          title: "Társasházkezelés",
+          desc: "Lakói bejelentések, levelek és számlák",
+          result: "Kevesebb elveszett bejelentés",
+        },
+        {
+          title: "Magánrendelő",
+          desc: "Időpontok, visszahívások és kérdések",
+          result: "Kevesebb telefon a recepción",
+        },
+      ],
     },
     about: {
       badge: "Rólunk",
@@ -102,9 +156,15 @@ export const huSite = {
       ],
     },
     services: {
-      badge: "Szolgáltatások",
-      title_part1: "Miben ",
-      title_accent: "segítünk?",
+      badge: "Miben segítünk?",
+      title_part1: "Mit nyer vele ",
+      title_accent: "a céged?",
+      // Az előnyök sorrendje kötött: a Services komponens ehhez rendeli a szolgáltatásokat.
+      groups: [
+        { title: "Időt spórol", desc: "Kevesebb gépelés, másolás és keresgélés." },
+        { title: "Bevételt hoz", desc: "Könnyebb nálad érdeklődni, rendelni, ügyet intézni." },
+        { title: "Kiesést előz meg", desc: "A rendszer, amire a munkátok épül, működik." },
+      ],
       items: [
         {
           title: "AI-automatizálás",
@@ -132,11 +192,43 @@ export const huSite = {
         },
       ],
     },
+    example: {
+      badge: "A gyakorlatban",
+      title_part1: "Egy ajánlatkérés ",
+      title_accent: "útja",
+      manual_title: "Most, kézzel",
+      manual_steps: [
+        "E-mail elolvasása",
+        "Rajz megnyitása",
+        "Adatok átgépelése",
+        "Hiányzó adat keresése",
+        "Válasz megírása",
+      ],
+      automated_title: "Automatizálva: a munkatársad ellenőriz és dönt",
+      email_title: "Beérkező e-mail",
+      email_subject: "Tárgy: Ajánlatkérés, tartókonzol",
+      email_body:
+        "Szia! 40 darab tartókonzolra kérnénk ajánlatot a mellékelt rajz szerint, január végi szállítással.",
+      email_file: "konzol-rajz.pdf",
+      sheet_title: "Adatlap, az AI előkészítette",
+      sheet_rows: [
+        { label: "Ügyfél", value: "Minta Kft." },
+        { label: "Termék", value: "Tartókonzol" },
+        { label: "Mennyiség", value: "40 db" },
+        { label: "Határidő", value: "január 31." },
+      ],
+      sheet_missing: { label: "Anyag", value: "hiányzik" },
+      reply_title: "Válasz, jóváhagyásra vár",
+      reply_body:
+        "Köszönjük a megkeresést! Az ajánlathoz még egy adatra van szükségünk: milyen anyagból készüljön a konzol?",
+      reply_approve: "Jóváhagyom",
+      reply_edit: "Átírom",
+      note: "Szemléltető példa, kitalált adatokkal.",
+    },
     process: {
       badge: "Hogyan dolgozunk",
       title_part1: "Így fogunk ",
       title_accent: "dolgozni veled",
-      subheading: "VÉGIG LÁTOD, HOL TART A MUNKA",
       steps: [
         {
           number: "1",
@@ -173,20 +265,17 @@ export const huSite = {
         "Osztrák és dán megbízók",
         "Állami projektek",
       ],
-      disclaimer:
-        "A felsorolt szervezetek korábbi munkahelyeink megbízói voltak. Nem a DEV DUO ügyfelei, és a DEV DUO nem volt ezeknek a projekteknek a beszállítója.",
     },
     portfolio: {
       badge: "Referenciák",
       title_part1: "Eddigi ",
       title_accent: "munkáink",
-      in_progress: "Készülő munka",
       projects: [
         {
           title: "Dikorn",
           category: "Weboldal",
           description:
-            "Egy korfballkutató intézet új weboldala. Jelenleg készül, hamarosan elérhető lesz.",
+            "Egy dunakeszi korfballműhely kétnyelvű weboldala: csapat, mérések, kutatás és innováció egy helyen.",
         },
         {
           title: "VibeVaults",
@@ -371,13 +460,13 @@ export const huSite = {
       members: [
         {
           name: "Maró Hajnalka",
-          role: "Frontend fejlesztő",
-          alt: "Maró Hajnalka, frontend fejlesztő",
+          role: "Szoftverfejlesztő",
+          alt: "Maró Hajnalka, szoftverfejlesztő",
         },
         {
           name: "Tar József",
-          role: "Fullstack fejlesztő",
-          alt: "Tar József, fullstack fejlesztő",
+          role: "Szoftvermérnök",
+          alt: "Tar József, szoftvermérnök",
         },
       ],
       linkedin_label: "LinkedIn profil megnyitása",
@@ -430,6 +519,42 @@ export const huSite = {
     result_title: "Az eredmény",
     tech_title: "Technikai megvalósítás",
     items: {
+      dikorn: {
+        title: "Dikorn",
+        category: "Weboldal",
+        summary:
+          "Egy dunakeszi korfballműhely kétnyelvű weboldala, ahol a csapat, a mérések, a kutatás és az innováció egy helyen érhető el.",
+        task: [
+          "A DIKORN (Dunakeszi International Korfball Research Network) nyitott, nemzetközi sporttudományos és szakmai hálózat, amely a korfball fejlődéséért dolgozik.",
+          "Az oldal egyszerre szól a szülőknek és a játékosoknak, akik edzést keresnek, és a szakmának, amelyet a kutatások érdekelnek. Mindez magyarul és angolul is elérhető.",
+        ],
+        features: [
+          {
+            title: "Mars42 kihívás",
+            desc: "Az edzéseken lefutott sprintek távja összeadódik, és egy útvonalon látszik, hol tart a csapat a Dunakeszi és Drachten közötti 1392 kilométeren.",
+          },
+          {
+            title: "Kutatási anyagok",
+            desc: "A kutatási témák áttekintése, az első tanulmány pedig PDF-ben letölthető.",
+          },
+          {
+            title: "KORFPROOF társasjáték",
+            desc: "Letölthető társasjáték a sérülések megelőzéséről, mellette 12 terület gyakorlatokkal és tanácsokkal.",
+          },
+          {
+            title: "Csapat és edzésidők",
+            desc: "Korosztályonként látszik, mikor és hol van edzés, az U9-től a szülői korfballig.",
+          },
+          {
+            title: "Adatvédelem",
+            desc: "Az oldal nem használ sütiket és látogatáselemzést, a térkép pedig csak kattintásra töltődik be.",
+          },
+        ],
+        result: [
+          "Az oldal elkészült és elérhető a dikorn.hu címen, magyar és angol nyelven.",
+        ],
+        tech: [] as string[],
+      },
       "vibe-vaults": {
         title: "Vibe-Vaults",
         category: "Saját SaaS termék",

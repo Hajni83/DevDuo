@@ -10,6 +10,10 @@ import type { Locale } from "./config";
 export const routes = {
   home: { hu: "/", en: "/en" },
   agencies: { hu: "/ugynoksegeknek", en: "/en/for-agencies" },
+  case_study_dikorn: {
+    hu: "/referenciak/dikorn",
+    en: "/en/case-studies/dikorn",
+  },
   case_study_vibe_vaults: {
     hu: "/referenciak/vibe-vaults",
     en: "/en/case-studies/vibe-vaults",
@@ -26,11 +30,12 @@ export const routes = {
 export type RouteKey = keyof typeof routes;
 
 /** A case study oldalak slugja mindkét nyelven azonos, csak a szülő szegmens tér el. */
-export const caseStudySlugs = ["vibe-vaults", "tar-engineering"] as const;
+export const caseStudySlugs = ["dikorn", "vibe-vaults", "tar-engineering"] as const;
 
 export type CaseStudySlug = (typeof caseStudySlugs)[number];
 
 export const caseStudyRouteKey = {
+  dikorn: "case_study_dikorn",
   "vibe-vaults": "case_study_vibe_vaults",
   "tar-engineering": "case_study_tar_engineering",
 } as const satisfies Record<CaseStudySlug, RouteKey>;

@@ -1,111 +1,68 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-accent-primary: #3b82f6;
-  /* Royal Blue: felületekhez, keretekhez, nagy méretű díszítő elemekhez */
-  --color-accent-secondary: #6366f1;
-  /* Indigo: ugyanígy */
+  --color-background: #0d0d0d;
+  --color-foreground: #ffffff;
+  /* Váltakozó szekcióháttér, egy árnyalattal az alap fölött */
+  --color-panel: #121212;
+  --color-card: #171717;
+  --color-field: #1c1c1c;
+  --color-line: #2c2c2c;
+  /* Beviteli mezők és másodlagos gombok kerete: 3:1 fölötti kontraszt */
+  --color-line-strong: #757575;
+  /* Törzsszöveg: 8:1 körüli kontraszt a kártyákon is */
+  --color-muted: #b4b4b4;
+  --color-accent: #fbbf24;
+  --color-accent-hover: #ffd35a;
+  --color-accent-soft: #2b2412;
 
-  /*
-   * Szövegre szánt, egy árnyalattal sötétebb változatok. A világos akcentusok
-   * kis méretű szövegen csak 3,3:1 és 4,0:1 közötti kontrasztot adnak, ami a
-   * WCAG AA 4,5:1 küszöbe alatt van. Ezek a tokenek 4,7:1 fölött teljesítenek
-   * fehér és a világos oldalháttér előtt is, miközben a paletta karaktere marad.
-   */
-  --color-accent-primary-text: #2563eb;
-  --color-accent-secondary-text: #4f46e5;
-  --color-surface: #ffffff;
-  /* Section background */
-  --color-card: #ffffff;
-  /* Card background */
-  --color-hover: #e2e8f0;
-  /* Hover state */
+  --shadow-glow: 0 6px 28px -8px #fbbf24;
 
-  --font-sans: var(--font-inter);
-
-  --animate-fade-up: fade-up 0.5s ease-out forwards;
-  --animate-fade-in: fade-in 0.8s ease-out forwards;
-
-  @keyframes fade-up {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes fade-in {
-    from {
-      opacity: 0;
-    }
-
-    to {
-      opacity: 1;
-    }
-  }
+  --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
-:root {
-  --background: #f0f4f8;
-  /* Light Blue-Grey Background */
-  --foreground: #1e293b;
-  /* Dark Slate for Text */
-  --font-inter: "Inter", sans-serif;
-}
-
-* {
+html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-inter);
-  overflow-x: hidden;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  overflow-x: clip;
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
+section[id] {
+  scroll-margin-top: 4.5rem;
 }
 
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
+/* Sárga felületen a sárga fókuszkeret nem látszana */
+.bg-accent:focus-visible {
+  outline-color: #ffffff;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+/* A főoldali nyitókép sötétítése: széles nézetben a szöveg alatt erős, a képen halvány, keskenyebben mindenhol erős. */
+.hero-veil {
+  background: linear-gradient(0deg, #0d0d0d 0%, rgb(13 13 13 / 0.78) 30%, rgb(13 13 13 / 0.78) 100%);
 }
 
-/* Glassmorphism utility - Light mode */
-.glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+@media (min-width: 1101px) {
+  .hero-veil {
+    background:
+      linear-gradient(90deg, rgb(13 13 13 / 0.95) 0%, rgb(13 13 13 / 0.9) 36%, rgb(13 13 13 / 0.55) 51%, rgb(13 13 13 / 0) 66%),
+      linear-gradient(0deg, #0d0d0d 0%, rgb(13 13 13 / 0) 20%),
+      linear-gradient(180deg, rgb(13 13 13 / 0.75) 0%, rgb(13 13 13 / 0) 22%),
+      linear-gradient(rgb(13 13 13 / 0.22), rgb(13 13 13 / 0.22));
+  }
 }
 
-.text-gradient {
-  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.bg-gradient-duo {
-  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
-}
-
-.glow-effect {
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(240, 244, 248, 0) 70%);
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

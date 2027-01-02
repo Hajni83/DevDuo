@@ -60,6 +60,7 @@ export const enSite: SiteDictionary = {
   },
   home: {
     hero: {
+      badge: "Business solutions for smaller companies",
       title_part1: "Less manual admin, ",
       title_gradient: "more time ",
       title_part2: "for the work that matters.",
@@ -67,8 +68,61 @@ export const enSite: SiteDictionary = {
         "We build AI automation and custom software for small and medium-sized businesses. We look at where most of the time goes, then start with one well-defined process.",
       cta_primary: "Let us look at your process",
       cta_secondary: "Our work",
-      avatar_alt_first: "Hajnalka Maró, frontend developer",
-      avatar_alt_second: "József Tar, fullstack developer",
+      avatar_alt_first: "Hajnalka Maró, software developer",
+      avatar_alt_second: "József Tar, software engineer",
+      first_name: "Hajnalka Maró",
+      first_role: "Software developer",
+      second_name: "József Tar",
+      second_role: "Software engineer",
+    },
+    calculator: {
+      badge: "Work it out",
+      title_part1: "How much time ",
+      title_accent: "could you win back?",
+      form_title: "What does manual work cost you?",
+      requests: "Quote requests per week",
+      minutes: "Manual work per request",
+      hourly_cost: "Cost of one working hour",
+      share: "Share that can be automated",
+      unit_requests: "",
+      unit_minutes: "min",
+      unit_hours: "hours",
+      week_title: "One colleague’s week, hour by hour",
+      days: ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      freed: "Time freed up",
+      remaining: "Manual work that stays",
+      other: "All other work",
+      result_title: "What you could get back in a year",
+      result_hours: "of working time for something else",
+      result_value: "the yearly value of that time",
+      note: "It starts with sample numbers, so set your own. Based on 48 working weeks, without the price of the solution. An estimate, not a promise.",
+    },
+    audience: {
+      badge: "Who it is for",
+      title_part1: "Built for ",
+      title_accent: "smaller companies",
+      items: [
+        {
+          title: "Wholesale and manufacturing",
+          desc: "Orders and quote requests arriving by email",
+          result: "Quotes go out sooner",
+        },
+        {
+          title: "Engineering offices",
+          desc: "Putting together plans, technical data and quotes",
+          result: "More time left for design",
+        },
+        {
+          title: "Property management",
+          desc: "Resident reports, letters and invoices",
+          result: "Fewer lost reports",
+        },
+        {
+          title: "Private clinics",
+          desc: "Appointments, callbacks and questions",
+          result: "Fewer calls at the front desk",
+        },
+      ],
     },
     about: {
       badge: "About us",
@@ -99,9 +153,15 @@ export const enSite: SiteDictionary = {
       ],
     },
     services: {
-      badge: "Capabilities",
-      title_part1: "What we ",
-      title_accent: "build",
+      badge: "What we build",
+      title_part1: "What your company ",
+      title_accent: "gains from it",
+      // Az előnyök sorrendje kötött: a Services komponens ehhez rendeli a szolgáltatásokat.
+      groups: [
+        { title: "Saves time", desc: "Less typing, copying and searching." },
+        { title: "Brings in revenue", desc: "Easier to ask, order and get things done with you." },
+        { title: "Prevents downtime", desc: "The system your work relies on keeps running." },
+      ],
       items: [
         {
           title: "AI automation",
@@ -129,11 +189,43 @@ export const enSite: SiteDictionary = {
         },
       ],
     },
+    example: {
+      badge: "In practice",
+      title_part1: "The path of ",
+      title_accent: "a quote request",
+      manual_title: "Today, by hand",
+      manual_steps: [
+        "Read the email",
+        "Open the drawing",
+        "Retype the data",
+        "Look for missing data",
+        "Write the reply",
+      ],
+      automated_title: "Automated: your colleague checks and decides",
+      email_title: "Incoming email",
+      email_subject: "Subject: Quote request, support bracket",
+      email_body:
+        "Hi! We would like a quote for 40 support brackets based on the attached drawing, delivered by the end of January.",
+      email_file: "bracket-drawing.pdf",
+      sheet_title: "Data sheet, prepared by the AI",
+      sheet_rows: [
+        { label: "Client", value: "Sample Ltd." },
+        { label: "Product", value: "Support bracket" },
+        { label: "Quantity", value: "40" },
+        { label: "Deadline", value: "31 January" },
+      ],
+      sheet_missing: { label: "Material", value: "missing" },
+      reply_title: "Reply, waiting for approval",
+      reply_body:
+        "Thank you for your request! We need one more detail for the quote: what material should the bracket be made of?",
+      reply_approve: "Approve",
+      reply_edit: "Edit",
+      note: "Illustrative example with made-up data.",
+    },
     process: {
       badge: "How we work",
       title_part1: "How we will ",
       title_accent: "work with you",
-      subheading: "YOU SEE WHERE THE WORK STANDS",
       steps: [
         {
           number: "1",
@@ -170,20 +262,17 @@ export const enSite: SiteDictionary = {
         "Austrian and Danish clients",
         "Public sector projects",
       ],
-      disclaimer:
-        "These organisations were clients of our previous employers. They are not DEV DUO clients, and DEV DUO was not a supplier on these projects.",
     },
     portfolio: {
       badge: "Selected work",
       title_part1: "Our ",
       title_accent: "work",
-      in_progress: "In progress",
       projects: [
         {
           title: "Dikorn",
           category: "Website",
           description:
-            "A new website for a korfball research institute. Currently in development and available soon.",
+            "A bilingual website for a korfball workshop in Dunakeszi, Hungary: team, measurements, research and innovation in one place.",
         },
         {
           title: "VibeVaults",
@@ -368,13 +457,13 @@ export const enSite: SiteDictionary = {
       members: [
         {
           name: "Hajnalka Maró",
-          role: "Frontend developer",
-          alt: "Hajnalka Maró, frontend developer",
+          role: "Software developer",
+          alt: "Hajnalka Maró, software developer",
         },
         {
           name: "József Tar",
-          role: "Fullstack developer",
-          alt: "József Tar, fullstack developer",
+          role: "Software engineer",
+          alt: "József Tar, software engineer",
         },
       ],
       linkedin_label: "Open LinkedIn profile",
@@ -427,6 +516,42 @@ export const enSite: SiteDictionary = {
     result_title: "The outcome",
     tech_title: "Technical implementation",
     items: {
+      dikorn: {
+        title: "Dikorn",
+        category: "Website",
+        summary:
+          "A bilingual website for a korfball workshop in Dunakeszi, Hungary, bringing its team, measurements, research and innovation together in one place.",
+        task: [
+          "DIKORN (Dunakeszi International Korfball Research Network) is an open, international sports science and professional network working to develop korfball.",
+          "The site speaks to parents and players looking for a training session, and to professionals interested in the research. All of it is available in Hungarian and in English.",
+        ],
+        features: [
+          {
+            title: "Mars42 challenge",
+            desc: "The sprints run at training add up, and a route shows how far the team has got on the 1,392 kilometres between Dunakeszi and Drachten.",
+          },
+          {
+            title: "Research material",
+            desc: "An overview of the research topics, with the first study available to download as a PDF.",
+          },
+          {
+            title: "KORFPROOF board game",
+            desc: "A downloadable board game about preventing injuries, alongside 12 areas with exercises and advice.",
+          },
+          {
+            title: "Team and training times",
+            desc: "When and where each age group trains, from U9 to korfball for parents.",
+          },
+          {
+            title: "Privacy",
+            desc: "The site uses no cookies or visitor analytics, and the map only loads on click.",
+          },
+        ],
+        result: [
+          "The site is built and live at dikorn.hu, in Hungarian and in English.",
+        ],
+        tech: [] as string[],
+      },
       "vibe-vaults": {
         title: "Vibe-Vaults",
         category: "Our own SaaS product",

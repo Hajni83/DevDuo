@@ -32,12 +32,12 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-10">
-      <p className="text-accent-primary-text font-bold tracking-widest uppercase text-sm mb-4">
+      <p className="text-accent font-bold tracking-[0.22em] uppercase text-sm mb-4">
         {badge}
       </p>
-      <h2 className="text-3xl md:text-4xl font-black text-slate-900 text-balance">
+      <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tighter text-white text-balance">
         {titlePart1}
-        <span className="text-slate-500">{titleAccent}</span>
+        <span className="text-accent">{titleAccent}</span>
       </h2>
     </div>
   );
@@ -51,7 +51,7 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
   const contactHref = home === "/" ? "/#contact" : `${home}#contact`;
 
   return (
-    <main className="relative min-h-screen bg-white">
+    <main className="relative min-h-screen bg-background">
       <Navbar />
 
       {/* Hero */}
@@ -62,28 +62,28 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-accent-secondary-text font-bold tracking-widest uppercase text-sm mb-4">
+            <p className="text-accent font-bold tracking-[0.22em] uppercase text-sm mb-4">
               {a.hero.badge}
             </p>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] mb-6 text-slate-900 text-balance">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter leading-[1.1] mb-6 text-white text-balance">
               {a.hero.title_part1}
-              <span className="text-gradient">{a.hero.title_accent}</span>
+              <span className="text-accent">{a.hero.title_accent}</span>
             </h1>
-            <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-prose mb-10">
+            <p className="text-lg md:text-xl text-muted leading-relaxed max-w-prose mb-10">
               {a.hero.description}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
                 href={contactHref}
-                className="group px-7 py-4 bg-slate-900 text-white font-bold rounded-2xl flex items-center justify-center gap-2 hover:bg-accent-primary transition-all duration-300 shadow-xl shadow-accent-primary/20"
+                className="group px-7 py-4 bg-accent text-black font-black uppercase tracking-wider text-sm rounded flex items-center justify-center gap-2 hover:bg-accent-hover transition-all duration-300 shadow-glow"
               >
                 <span>{a.hero.cta_primary}</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </Link>
               <a
                 href="#faq"
-                className="group px-7 py-4 glass border-black/5 font-bold rounded-2xl flex items-center justify-center gap-2 hover:bg-slate-200 transition-all duration-300 text-slate-700"
+                className="group px-7 py-4 bg-background/60 border border-line-strong text-white font-bold uppercase tracking-wider text-sm rounded flex items-center justify-center gap-2 hover:border-accent transition-all duration-300"
               >
                 <span>{a.hero.cta_secondary}</span>
                 <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
@@ -94,7 +94,7 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
       </section>
 
       {/* Szerepmegosztás */}
-      <section className="py-20 bg-white/50">
+      <section className="py-20 bg-panel">
         <div className="max-w-5xl mx-auto px-6">
           <SectionHeading
             badge={a.split.badge}
@@ -125,7 +125,7 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
       </section>
 
       {/* White label működés */}
-      <section className="py-20 bg-white/50">
+      <section className="py-20 bg-panel">
         <div className="max-w-5xl mx-auto px-6">
           <SectionHeading
             badge={a.whitelabel.badge}
@@ -140,13 +140,13 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className="h-full p-8 rounded-3xl bg-white border border-black/5 shadow-sm"
+                className="h-full p-8 rounded bg-card border border-line"
               >
-                <ShieldCheck className="w-7 h-7 text-accent-primary-text mb-5" aria-hidden="true" />
-                <h3 className="text-lg font-bold text-slate-900 mb-2 text-balance">
+                <ShieldCheck className="w-7 h-7 text-accent mb-5" aria-hidden="true" />
+                <h3 className="text-lg font-bold text-white mb-2 text-balance">
                   {item.title}
                 </h3>
-                <p className="text-slate-600 leading-relaxed max-w-prose">{item.desc}</p>
+                <p className="text-muted leading-relaxed max-w-prose">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -163,17 +163,17 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
           />
           <NumberedSteps steps={a.process.steps} />
 
-          <div className="mt-8 p-6 sm:p-8 rounded-3xl bg-slate-900 text-white">
+          <div className="mt-8 p-6 sm:p-8 rounded bg-accent text-black">
             <p className="text-lg font-bold leading-relaxed text-balance">
               {a.process.highlight}
             </p>
-            <p className="mt-3 text-slate-300 leading-relaxed">{a.process.lead_time}</p>
+            <p className="mt-3 text-black/80 leading-relaxed">{a.process.lead_time}</p>
           </div>
         </div>
       </section>
 
       {/* Kód- és fióktulajdon */}
-      <section className="py-20 bg-white/50">
+      <section className="py-20 bg-panel">
         <div className="max-w-5xl mx-auto px-6">
           <SectionHeading
             badge={a.ownership.badge}
@@ -184,11 +184,11 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
             {a.ownership.items.map((item) => (
               <li
                 key={item}
-                className="flex gap-4 items-start text-lg text-slate-600 leading-relaxed"
+                className="flex gap-4 items-start text-lg text-muted leading-relaxed"
               >
                 <span
                   aria-hidden="true"
-                  className="flex-shrink-0 mt-2.5 w-2 h-2 rounded-full bg-accent-primary"
+                  className="flex-shrink-0 mt-2.5 w-2 h-2 rounded-full bg-accent"
                 />
                 <span>{item}</span>
               </li>
@@ -209,26 +209,25 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
             {a.team.members.map((member, i) => (
               <div
                 key={member.name}
-                className="h-full p-6 rounded-3xl bg-white border border-black/5 shadow-sm flex items-center gap-5"
+                className="h-full p-6 rounded bg-card border border-line flex items-center gap-5"
               >
-                <div className="w-20 h-24 flex-shrink-0 rounded-2xl overflow-hidden border-2 border-slate-100">
+                <div className="w-20 h-24 flex-shrink-0 rounded overflow-hidden border-2 border-line">
                   <Image
                     src={profiles[i].avatar}
                     alt={member.alt}
                     width={160}
                     height={200}
-                    quality={95}
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
                 <div className="min-w-0">
-                  <h3 className="text-lg font-bold text-slate-900">{member.name}</h3>
-                  <p className="text-slate-600 mb-2">{member.role}</p>
+                  <h3 className="text-lg font-bold text-white">{member.name}</h3>
+                  <p className="text-muted mb-2">{member.role}</p>
                   <a
                     href={profiles[i].linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-accent-primary-text hover:underline"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline"
                   >
                     <FaLinkedin className="w-4 h-4" aria-hidden="true" />
                     <span>{a.team.linkedin_label}</span>
@@ -241,7 +240,7 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
       </section>
 
       {/* GYIK */}
-      <section id="faq" className="py-20 bg-white/50 scroll-mt-28">
+      <section id="faq" className="py-20 bg-panel scroll-mt-28">
         <div className="max-w-3xl mx-auto px-6">
           <SectionHeading
             badge={a.faq.badge}
@@ -255,24 +254,24 @@ export default function AgenciesPage({ dictionary }: { dictionary: AgenciesDicti
       {/* Záró CTA */}
       <section className="py-24">
         <div className="max-w-3xl mx-auto px-6 text-center">
-          <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-5 text-balance">
+          <h2 className="text-3xl md:text-4xl font-black uppercase tracking-tighter text-white mb-5 text-balance">
             {a.cta.title}
           </h2>
-          <p className="text-lg text-slate-600 leading-relaxed mb-10 max-w-prose mx-auto">
+          <p className="text-lg text-muted leading-relaxed mb-10 max-w-prose mx-auto">
             {a.cta.description}
           </p>
           <Link
             href={contactHref}
-            className="group inline-flex px-7 py-4 bg-slate-900 text-white font-bold rounded-2xl items-center justify-center gap-2 hover:bg-accent-primary transition-all duration-300 shadow-xl shadow-accent-primary/20"
+            className="group inline-flex px-7 py-4 bg-accent text-black font-black uppercase tracking-wider text-sm rounded items-center justify-center gap-2 hover:bg-accent-hover transition-all duration-300 shadow-glow"
           >
             <span>{a.cta.primary}</span>
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
           </Link>
-          <p className="mt-6 text-slate-600">
+          <p className="mt-6 text-muted">
             {/* {a.cta.secondary_before} */}
             {/* <a
               href="mailto:jozsef@devduo.eu"
-              className="font-semibold text-accent-primary-text hover:underline"
+              className="font-semibold text-accent hover:underline"
             >
               jozsef@devduo.eu
             </a> */}

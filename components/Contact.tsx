@@ -9,6 +9,7 @@ import { pathFor } from "@/lib/i18n/routes";
 import { phones } from "@/lib/contact";
 import Image from "next/image";
 import Link from "next/link";
+import { SectionHeading, container, largeButton, primaryButton } from "@/components/ui";
 
 export default function Contact() {
   const { locale } = useDictionary();
@@ -63,22 +64,20 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+    <section id="contact" className="py-20 lg:py-28 overflow-hidden">
+      <div className={container}>
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-14 items-start">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <p className="text-accent-secondary-text font-bold tracking-widest uppercase text-sm mb-4 md:text-center lg:text-left">
-              {t.contact.badge}
-            </p>
-            <h2 className="text-4xl md:text-5xl font-black mb-8 leading-tight text-slate-900 md:text-center lg:text-left">
-              {t.contact.title_part1} <br />
-              <span className="text-slate-500">{t.contact.title_accent}</span>
-            </h2>
-            <p className="text-lg text-slate-600 mb-12 leading-relaxed max-w-md md:text-center lg:text-left md:max-w-none lg:max-w-md">
+            <SectionHeading
+              badge={t.contact.badge}
+              part1={t.contact.title_part1}
+              accent={t.contact.title_accent}
+            />
+            <p className="mt-6 mb-9 text-lg text-neutral-300 leading-relaxed max-w-prose">
               {t.contact.description}
             </p>
 
@@ -92,13 +91,12 @@ export default function Contact() {
                   className="relative flex-shrink-0"
                   title={t.contact.linkedin_label}
                 >
-                  <div className="w-16 h-20 rounded-2xl overflow-hidden border-2 border-accent-secondary/20 hover:border-accent-secondary transition-all shadow-sm">
+                  <div className="w-16 h-20 rounded overflow-hidden border-2 border-line hover:border-accent transition-all">
                     <Image
                       src="/avatars/avatar.png"
                       alt={t.contact.avatar_alt_first}
                       width={64}
                       height={64}
-                      quality={95}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
@@ -107,9 +105,9 @@ export default function Contact() {
                   </span>
                 </a>
                 <div className="flex flex-col">
-                  <span className="text-xs font-bold text-accent-secondary-text uppercase tracking-widest mb-1">{t.contact.write_to_first}</span>
-                  <a href="mailto:hajnalka@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-secondary-text transition-colors break-all">hajnalka@devduo.eu</a>
-                  <a href={`tel:${phones.hajnalka.e164}`} className="text-md font-medium text-slate-900 hover:text-accent-secondary-text transition-colors">{phones.hajnalka.display}</a>
+                  <span className="text-[15px] text-accent mb-0.5">{t.contact.write_to_first}</span>
+                  <a href="mailto:hajnalka@devduo.eu" className="text-lg font-bold text-white hover:text-accent transition-colors break-all">hajnalka@devduo.eu</a>
+                  <a href={`tel:${phones.hajnalka.e164}`} className="text-lg font-bold text-white hover:text-accent transition-colors">{phones.hajnalka.display}</a>
                 </div>
               </div>
               {/* Jocó */}
@@ -121,13 +119,12 @@ export default function Contact() {
                   className="relative flex-shrink-0"
                   title={t.contact.linkedin_label}
                 >
-                  <div className="w-16 h-20 rounded-2xl overflow-hidden border-2 border-accent-primary/20 hover:border-accent-primary transition-all shadow-sm">
+                  <div className="w-16 h-20 rounded overflow-hidden border-2 border-line hover:border-accent transition-all">
                     <Image
                       src="/avatars/Jocó.png"
                       alt={t.contact.avatar_alt_second}
                       width={64}
                       height={64}
-                      quality={95}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
@@ -136,9 +133,9 @@ export default function Contact() {
                   </span>
                 </a>
                 <div className="flex flex-col">
-                  <span className="text-xs font-bold text-accent-primary-text uppercase tracking-widest mb-1">{t.contact.write_to_second}</span>
-                  <a href="mailto:jozsef@devduo.eu" className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors break-all">jozsef@devduo.eu</a>
-                  <a href={`tel:${phones.jozsef.e164}`} className="text-md font-medium text-slate-900 hover:text-accent-primary-text transition-colors">{phones.jozsef.display}</a>
+                  <span className="text-[15px] text-accent mb-0.5">{t.contact.write_to_second}</span>
+                  <a href="mailto:jozsef@devduo.eu" className="text-lg font-bold text-white hover:text-accent transition-colors break-all">jozsef@devduo.eu</a>
+                  <a href={`tel:${phones.jozsef.e164}`} className="text-lg font-bold text-white hover:text-accent transition-colors">{phones.jozsef.display}</a>
                 </div>
               </div>
             </div>
@@ -148,22 +145,20 @@ export default function Contact() {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="p-8 md:p-10 rounded-3xl bg-white border border-black/5 relative overflow-hidden shadow-xl"
+            className="p-6 md:p-10 rounded bg-[#050505] border border-line"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-accent-primary/5 rounded-full blur-3xl" />
-
             {status === "success" ? (
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 className="flex flex-col items-center justify-center text-center py-12 relative z-10"
               >
-                <CheckCircle className="w-16 h-16 text-green-500 mb-4" aria-hidden="true" />
-                <h3 className="text-2xl font-black text-slate-900 mb-2">{t.contact.success.title}</h3>
-                <p className="text-slate-600 mb-6">{t.contact.success.body}</p>
+                <CheckCircle className="w-16 h-16 text-accent mb-4" aria-hidden="true" />
+                <h3 className="text-2xl font-black text-white mb-2">{t.contact.success.title}</h3>
+                <p className="text-muted mb-6">{t.contact.success.body}</p>
                 <button
                   onClick={() => setStatus("idle")}
-                  className="px-6 py-3 bg-accent-primary text-white font-bold rounded-xl hover:bg-accent-primary/90 transition-colors"
+                  className="px-6 py-3 bg-accent text-black font-black uppercase tracking-wider rounded hover:bg-accent-hover transition-colors"
                 >
                   {t.contact.success.again}
                 </button>
@@ -172,7 +167,7 @@ export default function Contact() {
               <form className="space-y-6 relative z-10" onSubmit={handleSubmit}>
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label htmlFor="contact-name" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.name}</label>
+                    <label htmlFor="contact-name" className="block font-bold">{t.contact.form.name}</label>
                     <input
                       type="text"
                       id="contact-name"
@@ -180,11 +175,11 @@ export default function Contact() {
                       value={form.name}
                       onChange={handleChange}
                       required
-                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400"
+                      className="w-full bg-field border border-line-strong rounded px-4 py-3 text-white focus:border-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
                     />
                   </div>
                   <div className="space-y-2">
-                    <label htmlFor="contact-email" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.email}</label>
+                    <label htmlFor="contact-email" className="block font-bold">{t.contact.form.email}</label>
                     <input
                       type="email"
                       id="contact-email"
@@ -192,13 +187,13 @@ export default function Contact() {
                       value={form.email}
                       onChange={handleChange}
                       required
-                      className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400"
+                      className="w-full bg-field border border-line-strong rounded px-4 py-3 text-white focus:border-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <label htmlFor="contact-subject" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.subject}</label>
+                  <label htmlFor="contact-subject" className="block font-bold">{t.contact.form.subject}</label>
                   {/* appearance-none miatt a natív nyíl eltűnik, ezért saját jelzést teszünk be. */}
                   <div className="relative">
                     <select
@@ -207,7 +202,7 @@ export default function Contact() {
                       value={form.subject}
                       onChange={handleChange}
                       required
-                      className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-4 pr-11 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text appearance-none"
+                      className="w-full bg-field border border-line-strong rounded pl-4 pr-11 py-3 text-white focus:border-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 appearance-none"
                     >
                       <option value="">{t.contact.form.choose}</option>
                       {t.contact.form.options.map((opt) => (
@@ -215,14 +210,14 @@ export default function Contact() {
                       ))}
                     </select>
                     <ChevronDown
-                      className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-500"
+                      className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted"
                       aria-hidden="true"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <label htmlFor="contact-message" className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">{t.contact.form.message}</label>
+                  <label htmlFor="contact-message" className="block font-bold">{t.contact.form.message}</label>
                   <textarea
                     id="contact-message"
                     name="message"
@@ -230,25 +225,25 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     rows={4}
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-accent-primary transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-primary-text placeholder:text-slate-400 resize-none"
+                    className="w-full bg-field border border-line-strong rounded px-4 py-3 text-white focus:border-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 resize-none"
                   />
                 </div>
 
                 {status === "error" && (
                   <div
                     role="alert"
-                    className="flex items-center space-x-2 p-3 bg-red-50 border border-red-200 rounded-xl text-red-700 text-sm"
+                    className="flex items-center space-x-2 p-3 bg-red-950 border border-red-700 rounded text-red-200 text-sm"
                   >
                     <AlertCircle className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
                     <span>{errorMsg}</span>
                   </div>
                 )}
 
-                <p className="text-xs text-slate-500 leading-relaxed">
+                <p className="text-sm text-muted leading-relaxed">
                   {t.contact.form.privacy_notice_before}
                   <Link
                     href={pathFor("privacy_policy", locale)}
-                    className="font-semibold text-accent-primary-text hover:underline"
+                    className="font-semibold text-accent hover:underline"
                   >
                     {t.contact.form.privacy_notice_link}
                   </Link>
@@ -258,7 +253,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={status === "loading"}
-                  className="w-full py-4 bg-gradient-to-r from-accent-primary to-accent-secondary text-white font-black rounded-xl flex items-center justify-center space-x-2 hover:opacity-90 transition-all shadow-lg shadow-accent-primary/20 disabled:opacity-60 disabled:cursor-not-allowed"
+                  className={`${primaryButton} ${largeButton} w-full disabled:opacity-60 disabled:cursor-not-allowed`}
                 >
                   {status === "loading" ? (
                     <>

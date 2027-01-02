@@ -23,19 +23,19 @@ export default function NumberedSteps({ steps }: { steps: NumberedStep[] }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: i * 0.08 }}
-          className="h-full p-8 rounded-3xl bg-white border border-black/5 shadow-sm flex gap-5 items-start"
+          className="h-full p-8 rounded bg-card border border-line flex gap-5 items-start"
         >
           <span
             aria-hidden="true"
-            className="flex-shrink-0 w-11 h-11 rounded-2xl bg-slate-900 text-white font-black flex items-center justify-center text-lg"
+            className="flex-shrink-0 w-11 h-11 rounded bg-accent text-black font-black flex items-center justify-center text-lg"
           >
             {step.number}
           </span>
           <div className="min-w-0">
-            <h3 className="text-lg font-bold text-slate-900 mb-2 text-balance">
+            <h3 className="text-lg font-bold text-white mb-2 text-balance">
               {step.title}
             </h3>
-            <p className="text-slate-600 leading-relaxed max-w-prose">{step.desc}</p>
+            <p className="text-muted leading-relaxed max-w-prose">{step.desc}</p>
           </div>
         </motion.li>
       ))}
