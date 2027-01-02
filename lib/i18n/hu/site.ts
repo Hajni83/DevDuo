@@ -519,6 +519,42 @@ export const huSite = {
     result_title: "Az eredmény",
     tech_title: "Technikai megvalósítás",
     items: {
+      dikorn: {
+        title: "Dikorn",
+        category: "Weboldal",
+        summary:
+          "Egy dunakeszi korfballműhely kétnyelvű weboldala, ahol a csapat, a mérések, a kutatás és az innováció egy helyen érhető el.",
+        task: [
+          "A DIKORN (Dunakeszi International Korfball Research Network) nyitott, nemzetközi sporttudományos és szakmai hálózat, amely a korfball fejlődéséért dolgozik.",
+          "Az oldal egyszerre szól a szülőknek és a játékosoknak, akik edzést keresnek, és a szakmának, amelyet a kutatások érdekelnek. Mindez magyarul és angolul is elérhető.",
+        ],
+        features: [
+          {
+            title: "Mars42 kihívás",
+            desc: "Az edzéseken lefutott sprintek távja összeadódik, és egy útvonalon látszik, hol tart a csapat a Dunakeszi és Drachten közötti 1392 kilométeren.",
+          },
+          {
+            title: "Kutatási anyagok",
+            desc: "A kutatási témák áttekintése, az első tanulmány pedig PDF-ben letölthető.",
+          },
+          {
+            title: "KORFPROOF társasjáték",
+            desc: "Letölthető társasjáték a sérülések megelőzéséről, mellette 12 terület gyakorlatokkal és tanácsokkal.",
+          },
+          {
+            title: "Csapat és edzésidők",
+            desc: "Korosztályonként látszik, mikor és hol van edzés, az U9-től a szülői korfballig.",
+          },
+          {
+            title: "Adatvédelem",
+            desc: "Az oldal nem használ sütiket és látogatáselemzést, a térkép pedig csak kattintásra töltődik be.",
+          },
+        ],
+        result: [
+          "Az oldal elkészült és elérhető a dikorn.hu címen, magyar és angol nyelven.",
+        ],
+        tech: [] as string[],
+      },
       "vibe-vaults": {
         title: "Vibe-Vaults",
         category: "Saját SaaS termék",

@@ -516,6 +516,42 @@ export const enSite: SiteDictionary = {
     result_title: "The outcome",
     tech_title: "Technical implementation",
     items: {
+      dikorn: {
+        title: "Dikorn",
+        category: "Website",
+        summary:
+          "A bilingual website for a korfball workshop in Dunakeszi, Hungary, bringing its team, measurements, research and innovation together in one place.",
+        task: [
+          "DIKORN (Dunakeszi International Korfball Research Network) is an open, international sports science and professional network working to develop korfball.",
+          "The site speaks to parents and players looking for a training session, and to professionals interested in the research. All of it is available in Hungarian and in English.",
+        ],
+        features: [
+          {
+            title: "Mars42 challenge",
+            desc: "The sprints run at training add up, and a route shows how far the team has got on the 1,392 kilometres between Dunakeszi and Drachten.",
+          },
+          {
+            title: "Research material",
+            desc: "An overview of the research topics, with the first study available to download as a PDF.",
+          },
+          {
+            title: "KORFPROOF board game",
+            desc: "A downloadable board game about preventing injuries, alongside 12 areas with exercises and advice.",
+          },
+          {
+            title: "Team and training times",
+            desc: "When and where each age group trains, from U9 to korfball for parents.",
+          },
+          {
+            title: "Privacy",
+            desc: "The site uses no cookies or visitor analytics, and the map only loads on click.",
+          },
+        ],
+        result: [
+          "The site is built and live at dikorn.hu, in Hungarian and in English.",
+        ],
+        tech: [] as string[],
+      },
       "vibe-vaults": {
         title: "Vibe-Vaults",
         category: "Our own SaaS product",

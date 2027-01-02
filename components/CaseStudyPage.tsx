@@ -8,11 +8,16 @@ import { ArrowLeft, ExternalLink } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import type { Locale } from "@/lib/i18n/config";
 import { pathFor, type CaseStudySlug } from "@/lib/i18n/routes";
 import type { CaseStudiesDictionary, CaseStudyContent } from "@/lib/i18n/types";
 
 // Kép és külső cím: adat, nem fordítandó szöveg.
-const assets: Record<CaseStudySlug, { image: string; url: string }> = {
+const assets: Record<CaseStudySlug, { image: string; url: string | Record<Locale, string> }> = {
+  dikorn: {
+    image: "/portfolio/dikorn.jpg",
+    url: { hu: "https://dikorn.hu/hu/", en: "https://dikorn.hu/en/" },
+  },
   "vibe-vaults": {
     image: "/portfolio/vibevaults.png",
     url: "https://www.vibe-vaults.com/",
@@ -71,6 +76,7 @@ export default function CaseStudyPage({
 }) {
   const { locale } = useDictionary();
   const asset = assets[slug];
+  const siteUrl = typeof asset.url === "string" ? asset.url : asset.url[locale];
 
   const home = pathFor("home", locale);
   const backHref = home === "/" ? "/#portfolio" : `${home}#portfolio`;
@@ -105,7 +111,7 @@ export default function CaseStudyPage({
             </p>
 
             <a
-              href={asset.url}
+              href={siteUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 font-semibold text-accent hover:underline mb-12"
@@ -125,7 +131,7 @@ export default function CaseStudyPage({
             </div>
           </motion.div>
 
-          <Prose title={labels.task_title} paragraphs={study.task} url={asset.url} />
+          <Prose title={labels.task_title} paragraphs={study.task} url={siteUrl} />
 
           {study.features.length > 0 && (
             <section className="mb-14">
@@ -148,7 +154,7 @@ export default function CaseStudyPage({
             </section>
           )}
 
-          <Prose title={labels.result_title} paragraphs={study.result} url={asset.url} />
+          <Prose title={labels.result_title} paragraphs={study.result} url={siteUrl} />
 
           {/* A technikai lista addig nem jelenik meg, amíg nincs kitöltve. */}
           {study.tech.length > 0 && (
